@@ -39,20 +39,34 @@
       if (!v) return 'Enter your postcode.';
       return POSTCODE_RE.test(v) ? '' : 'Enter a valid UK postcode, for example SW1A 1AA.';
     },
+    email: function (el) {
+      var v = el.value.trim();
+      if (!v) return 'Enter your email address.';
+      return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) ? '' : 'Enter a valid email address.';
+    },
+    flooring: function (el) {
+      return el.value.trim() ? '' : 'Tell us the type of flooring or work.';
+    },
+    rooms: function (el) {
+      return el.value.trim() ? '' : 'Tell us which rooms or areas.';
+    },
     body: function (el) {
-      return el.value.trim() ? '' : 'Tell us briefly what needs doing.';
+      return el.value.trim().length >= 10 ? '' : 'Tell us briefly what needs doing (at least 10 characters).';
     },
     consent: function (el) {
       return el.checked ? '' : 'Tick the box to agree before sending your enquiry.';
     }
   };
 
-  var order = ['name', 'phone', 'postcode', 'body', 'consent'];
+  var order = ['name', 'phone', 'email', 'postcode', 'flooring', 'rooms', 'body', 'consent'];
   var labels = {
     name: 'Name',
     phone: 'Phone',
+    email: 'Email',
     postcode: 'Postcode',
-    body: 'What needs doing',
+    flooring: 'Type of flooring or work',
+    rooms: 'Rooms or areas',
+    body: 'Brief description',
     consent: 'Consent'
   };
 
@@ -132,14 +146,26 @@
     var flooring = new URLSearchParams(window.location.search).get('flooring');
     if (flooring) {
       flooring = flooring.replace(/\s+/g, ' ').trim().slice(0, 100);
-      var bodyField = field('body');
-      if (bodyField && !bodyField.value.trim() && flooring) {
-        bodyField.value = 'I am interested in ' + flooring + '.';
-      }
+      var typeField = field('flooring');
+      if (typeField && !typeField.value.trim() && flooring) typeField.value = flooring;
     }
   } catch (e) {
     /* URLSearchParams unavailable: leave the form as it is. */
   }
+
+  // Appointment day: tomorrow onwards.
+  var day = document.getElementById('TfBooking-day');
+  if (day) {
+    var d = new Date(); d.setDate(d.getDate() + 1);
+    day.min = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+  }
+
+  // Get started toggle: swaps the hint line.
+  form.querySelectorAll('[data-tf-start]').forEach(function (r) {
+    r.addEventListener('change', function () {
+      form.querySelectorAll('[data-tf-start-hint]').forEach(function (h) { h.hidden = h.dataset.tfStartHint !== r.dataset.tfStart; });
+    });
+  });
 
   // After a failed server-side submission, move focus to Shopify's error summary.
   var serverErrors = document.getElementById('TfBookingErrors');

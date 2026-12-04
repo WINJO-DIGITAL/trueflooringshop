@@ -3,7 +3,7 @@
     "main": {
       "type": "tf-booking-form",
       "settings": {
-        "heading": "Book a free visit",
+        "heading": "Book An Appointment",
         "intro": "Name, phone, postcode and what needs doing. We’ll call you to confirm.",
         "success_message": "We’ll be in touch shortly to arrange your visit. You can also call 07396 984948.",
         "color_scheme": "scheme-1"

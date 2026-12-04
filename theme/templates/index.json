@@ -1,209 +1,75 @@
 {
   "sections": {
     "hero": {
-      "type": "tf-hero-carousel",
+      "type": "tf-room-hero",
       "blocks": {
-        "s1": {
-          "type": "slide",
+        "r1": {
+          "type": "room",
           "settings": {
-            "fallback": "tf-room-living.webp",
-            "alt": "Example living room, not a finished job",
-            "caption": "Living room"
+            "title": "Living Room",
+            "floor": "Honey Oak",
+            "fallback": "tf-room-living.webp"
           }
         },
-        "s2": {
-          "type": "slide",
+        "r2": {
+          "type": "room",
           "settings": {
-            "fallback": "tf-room-hall.webp",
-            "alt": "Example hall, not a finished job",
-            "caption": "Hall"
+            "title": "Hall",
+            "floor": "Pale Oak",
+            "fallback": "tf-room-hall.webp"
           }
         },
-        "s3": {
-          "type": "slide",
+        "r3": {
+          "type": "room",
           "settings": {
-            "fallback": "tf-room-bedroom.webp",
-            "alt": "Example bedroom, not a finished job",
-            "caption": "Bedroom"
+            "title": "Bedroom",
+            "floor": "Greige Oak",
+            "fallback": "tf-room-bedroom.webp"
           }
         },
-        "s4": {
-          "type": "slide",
+        "r4": {
+          "type": "room",
           "settings": {
-            "fallback": "tf-room-kitchen.webp",
-            "alt": "Example kitchen, not a finished job",
-            "caption": "Kitchen"
+            "title": "Kitchen",
+            "floor": "Grey Herringbone",
+            "fallback": "tf-room-kitchen.webp"
           }
         }
       },
       "block_order": [
-        "s1",
-        "s2",
-        "s3",
-        "s4"
+        "r1",
+        "r2",
+        "r3",
+        "r4"
       ],
       "settings": {
-        "eyebrow": "Example room, not a finished job",
-        "heading": "Book a free flooring visit",
-        "subheading": "<p>We measure up and quote on the day. Call us, or send a quick enquiry and we will call you back.</p>",
-        "primary_label": "Book a free visit",
-        "primary_url": "#booking",
-        "secondary_label": "Call 07396 984948",
-        "secondary_url": "tel:07396984948",
-        "image_position": "right",
+        "eyebrow": "Example Room, Not a Finished Job",
+        "heading": "See It in the Room",
+        "button_label": "Book An Appointment",
+        "button_url": "#booking",
         "autoplay": true,
-        "autoplay_seconds": 6,
-        "color_scheme": "scheme-1",
-        "padding_top": 16,
-        "padding_bottom": 16
+        "autoplay_seconds": 6
       }
     },
     "range": {
-      "type": "featured-collection",
+      "type": "tf-range-picks",
       "settings": {
-        "title": "Our range",
-        "heading_size": "h1",
-        "description": "",
-        "show_description": false,
-        "description_style": "body",
+        "heading": "Range",
         "collection": "range",
-        "products_to_show": 8,
-        "columns_desktop": 4,
-        "full_width": false,
-        "show_view_all": true,
-        "view_all_style": "outline",
-        "enable_desktop_slider": true,
-        "color_scheme": "scheme-1",
-        "image_ratio": "adapt",
-        "image_shape": "default",
-        "show_secondary_image": false,
-        "show_vendor": false,
-        "show_rating": false,
-        "quick_add": "none",
-        "columns_mobile": "2",
-        "swipe_on_mobile": true,
-        "padding_top": 32,
-        "padding_bottom": 32
-      }
-    },
-    "usp": {
-      "type": "tf-usp",
-      "blocks": {
-        "u1": {
-          "type": "item",
-          "settings": {
-            "text": "Free visit"
-          }
-        },
-        "u2": {
-          "type": "item",
-          "settings": {
-            "text": "Measured and quoted on the day"
-          }
-        },
-        "u3": {
-          "type": "item",
-          "settings": {
-            "text": "50% deposit confirms your fitting"
-          }
-        }
-      },
-      "block_order": [
-        "u1",
-        "u2",
-        "u3"
-      ],
-      "settings": {
-        "color_scheme": "scheme-2"
+        "limit": 8,
+        "browse_label": "Browse All",
+        "color_scheme": "scheme-1"
       }
     },
     "booking": {
       "type": "tf-booking-form",
       "settings": {
-        "heading": "Book a free visit",
+        "heading": "Book An Appointment",
         "intro": "Name, phone, postcode and what needs doing. We’ll call you to confirm.",
         "success_message": "We’ll be in touch shortly to arrange your visit. You can also call 07396 984948.",
         "color_scheme": "scheme-1",
         "aside_heading": "",
         "aside_text": ""
-      }
-    },
-    "tiles": {
-      "type": "tf-look-tiles",
-      "blocks": {
-        "t0": {
-          "type": "tile",
-          "settings": {
-            "title": "Straight Plank",
-            "url": "/collections/range/straight-plank",
-            "fallback": "tf-look-natural-oak.webp"
-          }
-        },
-        "t1": {
-          "type": "tile",
-          "settings": {
-            "title": "Herringbone",
-            "url": "/collections/range/herringbone",
-            "fallback": "tf-look-honey-herringbone.webp"
-          }
-        },
-        "t2": {
-          "type": "tile",
-          "settings": {
-            "title": "Light",
-            "url": "/collections/range/light",
-            "fallback": "tf-look-pale-oak.webp"
-          }
-        },
-        "t3": {
-          "type": "tile",
-          "settings": {
-            "title": "Warm",
-            "url": "/collections/range/warm",
-            "fallback": "tf-look-honey-oak.webp"
-          }
-        },
-        "t4": {
-          "type": "tile",
-          "settings": {
-            "title": "Grey",
-            "url": "/collections/range/grey",
-            "fallback": "tf-look-slate-grey.webp"
-          }
-        },
-        "t5": {
-          "type": "tile",
-          "settings": {
-            "title": "Dark",
-            "url": "/collections/range/dark",
-            "fallback": "tf-look-smoked-oak.webp"
-          }
-        }
-      },
-      "block_order": [
-        "t0",
-        "t1",
-        "t2",
-        "t3",
-        "t4",
-        "t5"
-      ],
-      "settings": {
-        "heading": "Browse by look",
-        "padding_top": 32,
-        "padding_bottom": 16
-      }
-    },
-    "honest-quotes": {
-      "type": "tf-image-text",
-      "settings": {
-        "image_alt": "Bright hallway with a light oak plank floor",
-        "image_position": "left",
-        "heading": "Honest, simple quotes",
-        "text": "<p>Every quote is itemised, with VAT shown only if we are registered.</p>",
-        "color_scheme": "scheme-2",
-        "padding_top": 32,
-        "padding_bottom": 32
       }
     },
     "contact": {
@@ -220,11 +86,8 @@
   },
   "order": [
     "hero",
-    "usp",
-    "tiles",
     "range",
     "booking",
-    "honest-quotes",
     "contact"
   ]
 }
