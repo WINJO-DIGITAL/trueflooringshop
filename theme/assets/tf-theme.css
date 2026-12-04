@@ -425,29 +425,6 @@
   color: rgb(var(--color-link));
 }
 
-/* ---------- Trust strip ---------- */
-.tf-usp-wrap {
-  border-bottom: 0.1rem solid rgba(var(--color-foreground), 0.12);
-}
-.tf-usp {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0.6rem 3.2rem;
-  margin: 0;
-  padding-top: 1.2rem;
-  padding-bottom: 1.2rem;
-  list-style: none;
-  font-size: 1.4rem;
-  font-weight: 600;
-  text-align: center;
-}
-.tf-usp__link {
-  color: inherit;
-  text-decoration: underline;
-  text-underline-offset: 0.3rem;
-}
-
 /* ---------- Look tiles ---------- */
 .tf-tiles__heading {
   margin: 0 0 2.4rem;
@@ -493,4 +470,189 @@
 .tf-tiles__link:focus-visible .tf-tiles__label {
   text-decoration: underline;
   text-underline-offset: 0.3rem;
+}
+
+/* ---------- Hero carousel ---------- */
+.tf-carousel__track {
+  position: relative;
+  margin: 0;
+  padding: 0;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  list-style: none;
+  border-radius: var(--media-radius, 0.8rem);
+}
+.tf-carousel__slide {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.8s ease, visibility 0.8s;
+}
+.tf-carousel__slide.is-active {
+  opacity: 1;
+  visibility: visible;
+}
+.tf-carousel__figure {
+  position: relative;
+  height: 100%;
+  margin: 0;
+}
+.tf-carousel__image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.tf-carousel__caption {
+  position: absolute;
+  left: 1.2rem;
+  bottom: 1.2rem;
+  margin: 0;
+  padding: 0.4rem 1.2rem;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.55);
+  color: #fff;
+  font-size: 1.3rem;
+}
+.tf-carousel__controls {
+  display: none;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1.2rem;
+}
+.tf-carousel--js .tf-carousel__controls {
+  display: flex;
+}
+.tf-carousel__btn {
+  min-height: 4.4rem;
+  min-width: 4.4rem;
+  padding: 0 1.4rem;
+  border: 0.1rem solid rgba(var(--color-foreground), 0.35);
+  border-radius: 999px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+.tf-carousel__dots {
+  display: flex;
+  flex: 1 1 auto;
+  justify-content: center;
+  gap: 0.4rem;
+}
+.tf-carousel__dot {
+  width: 2.4rem;
+  height: 2.4rem;
+  padding: 0.9rem;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(var(--color-foreground), 0.6);
+  background-clip: content-box;
+  cursor: pointer;
+}
+.tf-carousel__dot[aria-current="true"] {
+  background: rgb(var(--color-foreground));
+  background-clip: content-box;
+}
+.tf-carousel__btn:focus-visible,
+.tf-carousel__dot:focus-visible {
+  outline: 0.2rem solid rgb(var(--color-foreground));
+  outline-offset: 0.2rem;
+}
+@media (prefers-reduced-motion: reduce) {
+  .tf-carousel__slide {
+    transition: none;
+  }
+}
+@media screen and (min-width: 990px) {
+  .tf-carousel__track {
+    aspect-ratio: 4 / 3;
+  }
+}
+
+/* ---------- Trust strip ---------- */
+.tf-usp-wrap {
+  border-bottom: 0.1rem solid rgba(var(--color-foreground), 0.12);
+}
+.tf-usp {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  margin: 0;
+  padding: 0.4rem 0;
+  list-style: none;
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: center;
+}
+.tf-usp__item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem 1.2rem;
+}
+.tf-usp__item + .tf-usp__item {
+  border-top: 0.1rem solid rgba(var(--color-foreground), 0.12);
+}
+.tf-usp__link {
+  color: inherit;
+  text-decoration: none;
+}
+.tf-usp__link:hover,
+.tf-usp__link:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 0.3rem;
+}
+@media screen and (min-width: 750px) {
+  .tf-usp {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    padding: 1.6rem 0;
+    font-size: 1.6rem;
+  }
+  .tf-usp__item + .tf-usp__item {
+    border-top: 0;
+    border-left: 0.1rem solid rgba(var(--color-foreground), 0.15);
+  }
+}
+
+/* ---------- Home page range row: name and format only ---------- */
+[id$="range"] .tf-card-meta__blurb {
+  display: none;
+}
+
+/* ---------- Announcement bar: calmer type, less letter-spacing ---------- */
+.announcement-bar__message {
+  font-size: 1.4rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  line-height: 1.4;
+}
+
+/* ---------- Hero photo placeholder (until real job photos are added) ---------- */
+.tf-carousel__placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  padding: 2.4rem;
+  background: rgb(230, 211, 184);
+  border: 0.2rem dashed rgba(var(--color-foreground), 0.5);
+  text-align: center;
+  font-size: 1.6rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+/* ---------- Booking: jump target and single-column rhythm ---------- */
+.tf-booking-anchor {
+  scroll-margin-top: 8rem;
+}
+.tf-booking__aside .rte p {
+  margin: 0;
+  font-size: 1.6rem;
+  line-height: 1.6;
 }

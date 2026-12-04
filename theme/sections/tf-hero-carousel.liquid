@@ -1,0 +1,140 @@
+{{ 'tf-theme.css' | asset_url | stylesheet_tag }}
+<script src="{{ 'tf-hero-carousel.js' | asset_url }}" defer></script>
+
+{%- style -%}
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+  @media screen and (min-width: 750px) {
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+{%- endstyle -%}
+
+{%- assign tf_many = false -%}
+{%- if section.blocks.size > 1 -%}{%- assign tf_many = true -%}{%- endif -%}
+
+<div class="color-{{ section.settings.color_scheme }} gradient">
+  <div class="tf-hero tf-hero--image-{{ section.settings.image_position }} page-width section-{{ section.id }}-padding">
+    <div class="tf-hero__content">
+      {%- if section.settings.eyebrow != blank -%}
+        <p class="tf-eyebrow">{{ section.settings.eyebrow | escape }}</p>
+      {%- endif -%}
+      {%- if section.settings.heading != blank -%}
+        <h2 class="tf-hero__heading h0">{{ section.settings.heading | escape }}</h2>
+      {%- endif -%}
+      {%- if section.settings.subheading != blank -%}
+        <div class="tf-hero__text rte">{{ section.settings.subheading }}</div>
+      {%- endif -%}
+      {%- if section.settings.primary_label != blank or section.settings.secondary_label != blank -%}
+        <div class="tf-hero__buttons">
+          {%- if section.settings.primary_label != blank and section.settings.primary_url != blank -%}
+            <a href="{{ section.settings.primary_url }}" class="button">{{ section.settings.primary_label | escape }}</a>
+          {%- endif -%}
+          {%- if section.settings.secondary_label != blank and section.settings.secondary_url != blank -%}
+            <a href="{{ section.settings.secondary_url }}" class="button button--secondary">{{ section.settings.secondary_label | escape }}</a>
+          {%- endif -%}
+        </div>
+      {%- endif -%}
+    </div>
+
+    <div class="tf-hero__media tf-carousel" data-tf-carousel data-autoplay="{% if section.settings.autoplay and tf_many %}{{ section.settings.autoplay_seconds }}{% else %}0{% endif %}"{% if tf_many %} role="region" aria-roledescription="carousel" aria-label="Photos of our work"{% endif %}>
+      <ul class="tf-carousel__track" role="list">
+        {%- for block in section.blocks -%}
+          <li class="tf-carousel__slide{% if forloop.first %} is-active{% endif %}"{% if tf_many %} role="group" aria-roledescription="slide" aria-label="{{ forloop.index }} of {{ section.blocks.size }}"{% endif %} data-index="{{ forloop.index0 }}" {{ block.shopify_attributes }}>
+            {%- assign slide_loading = 'lazy' -%}{%- if forloop.first -%}{%- assign slide_loading = 'eager' -%}{%- endif -%}
+            <figure class="tf-carousel__figure">
+              {%- if block.settings.image == blank and block.settings.fallback == blank -%}
+                <div class="tf-carousel__placeholder" role="img" aria-label="Placeholder: a photo of a finished job will go here">
+                  <span>Photo of a finished job to come</span>
+                </div>
+              {%- else -%}
+                {%- render 'tf-image',
+                  image: block.settings.image,
+                  fallback: block.settings.fallback,
+                  fallback_width: 1200,
+                  fallback_height: 800,
+                  alt: block.settings.alt,
+                  sizes: '(min-width: 990px) 60vw, 100vw',
+                  loading: slide_loading,
+                  class: 'tf-carousel__image'
+                -%}
+              {%- endif -%}
+              {%- if block.settings.caption != blank -%}
+                <figcaption class="tf-carousel__caption">{{ block.settings.caption | escape }}</figcaption>
+              {%- endif -%}
+            </figure>
+          </li>
+        {%- endfor -%}
+      </ul>
+      {%- if tf_many -%}
+        <div class="tf-carousel__controls">
+          <button type="button" class="tf-carousel__btn" data-tf-prev aria-label="Previous slide">&larr;</button>
+          <div class="tf-carousel__dots">
+            {%- for block in section.blocks -%}
+              <button type="button" class="tf-carousel__dot" data-tf-dot aria-label="Show slide {{ forloop.index }}"{% if forloop.first %} aria-current="true"{% endif %}></button>
+            {%- endfor -%}
+          </div>
+          <button type="button" class="tf-carousel__btn" data-tf-toggle>Pause slideshow</button>
+          <button type="button" class="tf-carousel__btn" data-tf-next aria-label="Next slide">&rarr;</button>
+        </div>
+      {%- endif -%}
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "True Fit hero carousel",
+  "tag": "section",
+  "class": "section",
+  "max_blocks": 6,
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Book a free flooring visit" },
+    { "type": "richtext", "id": "subheading", "label": "Text", "default": "<p>We measure up and quote on the day. Call us, or send a quick enquiry and we will call you back.</p>" },
+    { "type": "text", "id": "primary_label", "label": "Primary button text", "default": "Book a free visit" },
+    { "type": "url", "id": "primary_url", "label": "Primary button link" },
+    { "type": "text", "id": "secondary_label", "label": "Secondary button text", "default": "Call us" },
+    { "type": "url", "id": "secondary_url", "label": "Secondary button link" },
+    {
+      "type": "select",
+      "id": "image_position",
+      "label": "Image position",
+      "default": "right",
+      "options": [
+        { "value": "right", "label": "Right" },
+        { "value": "left", "label": "Left" }
+      ]
+    },
+    { "type": "checkbox", "id": "autoplay", "label": "Move between slides automatically", "default": true },
+    { "type": "range", "id": "autoplay_seconds", "min": 3, "max": 12, "step": 1, "unit": "s", "label": "Seconds per slide", "default": 6 },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" },
+    { "type": "range", "id": "padding_top", "min": 0, "max": 100, "step": 4, "unit": "px", "label": "Top padding", "default": 24 },
+    { "type": "range", "id": "padding_bottom", "min": 0, "max": 100, "step": 4, "unit": "px", "label": "Bottom padding", "default": 24 }
+  ],
+  "blocks": [
+    {
+      "type": "slide",
+      "name": "Slide",
+      "settings": [
+        { "type": "image_picker", "id": "image", "label": "Photo of a finished job", "info": "Leave empty to show a placeholder." },
+        { "type": "text", "id": "fallback", "label": "Bundled image file", "info": "Used only when no image is chosen. Leave empty for the placeholder." },
+        { "type": "text", "id": "alt", "label": "Image description (alt text)" },
+        { "type": "text", "id": "caption", "label": "Caption" }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "True Fit hero carousel",
+      "blocks": [
+        { "type": "slide" }
+      ]
+    }
+  ]
+}
+{% endschema %}
