@@ -326,8 +326,10 @@
     <div class="footer__content-bottom-wrapper page-width{% if section.settings.enable_country_selector == false and section.settings.enable_language_selector == false %} footer__content-bottom-wrapper--center{% endif %}">
       <div class="footer__copyright caption">
         <small class="copyright__content"
-          >&copy; {{ 'now' | date: '%Y' }}, {{ shop.name | link_to: routes.root_url -}}
+          >&copy; {{ 'now' | date: '%Y' }}, {{ 'True Fit Flooring' | link_to: routes.root_url -}}
         </small>
+        <small class="copyright__content">All rights reserved.</small>
+        <small class="copyright__content"><a href="{{ routes.root_url }}policies/privacy-policy">Privacy policy</a></small>
         <small class="copyright__content">{{ powered_by_link }}</small>
         {%- if section.settings.show_policy -%}
           <ul class="policies list-unstyled">

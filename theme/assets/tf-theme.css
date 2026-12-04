@@ -727,3 +727,262 @@ a.tf-contact__card--primary:focus-visible {
     gap: 1.6rem;
   }
 }
+
+/* ---------- Footer: brand colours, bold headings, centred social icons ---------- */
+.footer-block__heading {
+  font-family: var(--font-body-family);
+  font-size: 1.8rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.footer-block__details-content,
+.footer-block__details-content .list-menu__item--link {
+  font-size: 1.6rem;
+  line-height: 1.7;
+}
+.footer-block__details-content .rte p {
+  margin: 0;
+  max-width: 44rem;
+}
+.footer .footer__list-social {
+  justify-content: center;
+  gap: 0.8rem;
+}
+.footer .footer__list-social .list-social__link {
+  min-width: 4.4rem;
+  min-height: 4.4rem;
+}
+.footer .footer__list-social .icon {
+  width: 2.4rem;
+  height: 2.4rem;
+}
+.footer .copyright__content a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.3rem;
+}
+.footer__copyright {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.4rem 1.6rem;
+}
+
+/* =====================================================================
+   Compact layout: same content, far less scrolling.
+   ===================================================================== */
+
+/* Trust strip: three short claims in one row on every screen. */
+.tf-usp {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  padding: 0.4rem 0;
+  font-size: 1.25rem;
+  line-height: 1.3;
+}
+.tf-usp__item {
+  padding: 0.8rem 0.6rem;
+}
+.tf-usp__item + .tf-usp__item {
+  border-top: 0;
+  border-left: 0.1rem solid rgba(var(--color-foreground), 0.15);
+}
+@media screen and (min-width: 750px) {
+  .tf-usp {
+    padding: 1rem 0;
+    font-size: 1.5rem;
+  }
+}
+
+/* Browse by look: three small tiles across on phones, all six in one row on desktop. */
+.tf-tiles__heading {
+  margin-bottom: 1.4rem;
+}
+.tf-tiles__grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+.tf-tiles__media {
+  aspect-ratio: 1 / 1;
+}
+.tf-tiles__label {
+  margin-top: 0.4rem;
+  font-size: 1.3rem;
+  line-height: 1.3;
+}
+.tf-tiles__label span {
+  display: none;
+}
+@media screen and (min-width: 750px) {
+  .tf-tiles__grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 1.6rem;
+  }
+  .tf-tiles__media {
+    aspect-ratio: 4 / 3;
+  }
+  .tf-tiles__label {
+    font-size: 1.5rem;
+  }
+}
+
+/* Range row: one swipeable row, so eight products take one row of height. */
+#shopify-section-template--index__range .title-wrapper-with-link,
+[id$="range"] .title-wrapper-with-link {
+  margin-bottom: 1.6rem;
+}
+
+/* Booking form: tighter rhythm, three fields across on desktop. */
+.tf-booking {
+  padding-top: 2.4rem;
+  padding-bottom: 3.2rem;
+  gap: 2.4rem;
+}
+.tf-booking__title {
+  margin-bottom: 0.8rem;
+}
+.tf-booking__intro {
+  margin-bottom: 1.6rem;
+  font-size: 1.6rem;
+}
+.tf-form__grid {
+  gap: 1.4rem 2rem;
+}
+.tf-field__label {
+  margin-bottom: 0.4rem;
+}
+.tf-field__hint {
+  margin-top: 0.4rem;
+  line-height: 1.4;
+}
+.tf-form textarea.field__input {
+  min-height: 8rem;
+}
+.tf-form__submit {
+  margin-top: 1.8rem;
+}
+@media screen and (min-width: 990px) {
+  .tf-form__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .tf-field--wide {
+    grid-column: 1 / -1;
+  }
+  .tf-field--third {
+    grid-column: auto;
+  }
+}
+
+/* Quotes section: a slim image on phones. */
+@media screen and (max-width: 749px) {
+  .tf-imagetext {
+    gap: 1.4rem;
+  }
+  .tf-imagetext__image {
+    aspect-ratio: 3 / 1;
+  }
+}
+
+/* Contact cards: call and email full width, Instagram and Facebook side by side on phones;
+   all four in one row on desktop. */
+.tf-contact__heading {
+  margin-bottom: 1.4rem;
+}
+.tf-contact__list {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+.tf-contact__list > li:nth-child(-n + 2) {
+  grid-column: 1 / -1;
+}
+.tf-contact__card {
+  min-height: 5.6rem;
+  padding: 0.8rem 1.4rem;
+  gap: 1.2rem;
+}
+.tf-contact__icon {
+  width: 2.6rem;
+  height: 2.6rem;
+}
+.tf-contact__value {
+  font-size: 1.6rem;
+}
+@media screen and (min-width: 990px) {
+  .tf-contact__list {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .tf-contact__list > li:nth-child(-n + 2) {
+    grid-column: auto;
+  }
+  .tf-contact__value {
+    font-size: 1.7rem;
+  }
+}
+
+/* Footer: description full width, contact and information side by side on phones. */
+.footer__content-top {
+  padding-bottom: 1.6rem;
+}
+.footer__blocks-wrapper {
+  row-gap: 2rem;
+}
+@media screen and (max-width: 749px) {
+  .footer__blocks-wrapper .footer-block:first-child {
+    grid-column: 1 / -1;
+    width: 100%;
+  }
+  .footer__blocks-wrapper .footer-block {
+    min-width: 0;
+  }
+  .footer-block__heading {
+    margin-bottom: 0.8rem;
+    font-size: 1.5rem;
+  }
+  .footer-block__details-content,
+  .footer-block__details-content .list-menu__item--link {
+    font-size: 1.4rem;
+    line-height: 1.6;
+    word-break: break-word;
+  }
+}
+
+/* Compact layout, round two. */
+
+/* Form takes the full width now that the side note is gone, and name, phone and postcode sit in one row. */
+@media screen and (min-width: 990px) {
+  .tf-booking {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .tf-booking__main {
+    max-width: 80rem;
+  }
+}
+
+/* Contact cards: one per row on phones, 2 across on tablets, 4 across on desktop. */
+.tf-contact__list {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.8rem;
+}
+.tf-contact__list > li:nth-child(-n + 2) {
+  grid-column: auto;
+}
+.tf-contact__card {
+  min-height: 5rem;
+  padding: 0.6rem 1.4rem;
+}
+@media screen and (min-width: 750px) {
+  .tf-contact__list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.2rem;
+  }
+}
+@media screen and (min-width: 990px) {
+  .tf-contact__list {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+@media screen and (min-width: 990px) {
+  .tf-contact__value {
+    font-size: 1.5rem;
+  }
+}

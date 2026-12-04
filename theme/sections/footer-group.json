@@ -5,10 +5,17 @@
     "footer": {
       "type": "footer",
       "blocks": {
+        "about": {
+          "type": "text",
+          "settings": {
+            "heading": "True Fit Flooring",
+            "subtext": "<p>Free visits, measured and quoted on the day. Call us or send a quick enquiry and we will call you back.</p>"
+          }
+        },
         "contact": {
           "type": "tf_contact",
           "settings": {
-            "heading": "True Fit Flooring"
+            "heading": "Get in touch"
           }
         },
         "legal": {
@@ -19,11 +26,12 @@
         }
       },
       "block_order": [
+        "about",
         "contact",
         "legal"
       ],
       "settings": {
-        "color_scheme": "scheme-2",
+        "color_scheme": "scheme-3",
         "newsletter_enable": false,
         "newsletter_heading": "Subscribe to our emails",
         "enable_follow_on_shop": false,
@@ -33,8 +41,8 @@
         "payment_enable": false,
         "show_policy": false,
         "margin_top": 0,
-        "padding_top": 36,
-        "padding_bottom": 36
+        "padding_top": 48,
+        "padding_bottom": 40
       }
     }
   },

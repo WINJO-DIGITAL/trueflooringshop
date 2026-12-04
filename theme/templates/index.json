@@ -54,8 +54,8 @@
         "autoplay": true,
         "autoplay_seconds": 6,
         "color_scheme": "scheme-1",
-        "padding_top": 24,
-        "padding_bottom": 24
+        "padding_top": 16,
+        "padding_bottom": 16
       }
     },
     "range": {
@@ -72,7 +72,7 @@
         "full_width": false,
         "show_view_all": true,
         "view_all_style": "outline",
-        "enable_desktop_slider": false,
+        "enable_desktop_slider": true,
         "color_scheme": "scheme-1",
         "image_ratio": "adapt",
         "image_shape": "default",
@@ -81,9 +81,9 @@
         "show_rating": false,
         "quick_add": "none",
         "columns_mobile": "2",
-        "swipe_on_mobile": false,
-        "padding_top": 48,
-        "padding_bottom": 48
+        "swipe_on_mobile": true,
+        "padding_top": 32,
+        "padding_bottom": 32
       }
     },
     "usp": {
@@ -189,7 +189,9 @@
         "t5"
       ],
       "settings": {
-        "heading": "Browse by look"
+        "heading": "Browse by look",
+        "padding_top": 32,
+        "padding_bottom": 16
       }
     },
     "honest-quotes": {
@@ -200,8 +202,8 @@
         "heading": "Honest, simple quotes",
         "text": "<p>Every quote is itemised, with VAT shown only if we are registered.</p>",
         "color_scheme": "scheme-2",
-        "padding_top": 48,
-        "padding_bottom": 48
+        "padding_top": 32,
+        "padding_bottom": 32
       }
     },
     "contact": {
@@ -210,7 +212,9 @@
         "heading": "Get in touch",
         "instagram_name": "Truefitflooring1969",
         "facebook_name": "True Fit Flooring",
-        "color_scheme": "scheme-1"
+        "color_scheme": "scheme-1",
+        "padding_top": 32,
+        "padding_bottom": 32
       }
     }
   },

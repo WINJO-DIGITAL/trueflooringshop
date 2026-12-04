@@ -34,3 +34,15 @@ Moved to the callback: address, start timing, type of flooring, rooms, preferred
 ## Needed from the owner
 
 Real job photos with customer permission, wording for the service and guarantee, product list with prices and stock, enquiry data and old-site analytics, and confirmation of the claims (free visit, quoted on the day, 50% deposit, itemised quotes and VAT wording, phone number, email address).
+
+## Update: compact, not bare
+
+"Tidy" means a shorter page with the same content, not less content. The restored layout keeps the room images, look tiles, quotes image and contact cards, and cuts length instead:
+
+- Trust strip: three claims in one row.
+- Browse by look: three small tiles across on phones, six in one row on desktop.
+- Our range: one swipeable row (all eight products) instead of a grid.
+- Booking form: tighter spacing, name, phone and postcode in one row on desktop.
+- Contact cards (call, email, Instagram, Facebook) above a footer in the brand brown, with bold headings, a short description, contact and information columns, social icons and a copyright line.
+
+Page height at 1440px: about 4,260px down to about 3,170px. At 390px: about 5,020px down to about 3,860px.
