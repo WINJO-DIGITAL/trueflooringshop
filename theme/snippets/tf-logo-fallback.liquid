@@ -1,0 +1,19 @@
+{%- comment -%}
+  Bundled True Fit Flooring logo, used by the header when no logo has been uploaded in theme settings.
+  The image is 1594x657 (aspect ratio 2.43); width and height attributes keep it from stretching.
+{%- endcomment -%}
+{%- liquid
+  assign tf_logo_width = settings.logo_width
+  assign tf_logo_height = tf_logo_width | times: 657 | divided_by: 1594
+-%}
+<div class="header__heading-logo-wrapper">
+  <img
+    src="{{ 'tf-logo.jpg' | asset_url }}"
+    alt="{{ settings.tf_business_name | default: shop.name | escape }}"
+    class="header__heading-logo tf-logo"
+    width="{{ tf_logo_width }}"
+    height="{{ tf_logo_height }}"
+    decoding="async"
+    fetchpriority="high"
+  >
+</div>

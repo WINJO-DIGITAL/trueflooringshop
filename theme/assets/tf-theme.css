@@ -1,0 +1,426 @@
+/* True Fit Flooring brand layer on top of Dawn. Mobile first. 1rem = 10px in Dawn. */
+
+/* ---------- Shared ---------- */
+.tf-eyebrow {
+  margin: 0 0 1.2rem;
+  font-size: 1.3rem;
+  font-weight: 600;
+  letter-spacing: 0.12rem;
+  text-transform: uppercase;
+  color: rgba(var(--color-foreground), 0.8);
+}
+
+/* Hide "Sold out" badges: flooring is quoted by visit, so products carry no stock. */
+.card__badge .badge {
+  display: none;
+}
+
+/* Header logo: never stretch, keep a sensible mobile size. */
+.header__heading-logo.tf-logo {
+  display: block;
+  height: auto;
+  max-width: 100%;
+}
+@media screen and (max-width: 749px) {
+  .header__heading-logo-wrapper {
+    max-width: 12rem;
+  }
+}
+
+/* ---------- Hero ---------- */
+.tf-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2.4rem;
+  align-items: center;
+}
+.tf-hero__media {
+  order: -1;
+  margin: 0;
+}
+.tf-hero__image {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+.tf-hero__caption {
+  margin-top: 0.8rem;
+  font-size: 1.3rem;
+  color: rgba(var(--color-foreground), 0.75);
+}
+.tf-hero__heading {
+  margin: 0 0 1.6rem;
+}
+.tf-hero__text {
+  max-width: 52rem;
+  font-size: 1.7rem;
+  line-height: 1.6;
+}
+.tf-hero__text p {
+  margin: 0;
+}
+.tf-hero__buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+  margin-top: 2.4rem;
+}
+@media screen and (max-width: 749px) {
+  .tf-hero__buttons .button {
+    flex: 1 1 100%;
+  }
+}
+@media screen and (min-width: 990px) {
+  .tf-hero {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: 5rem;
+  }
+  .tf-hero__media {
+    order: 0;
+  }
+  .tf-hero--image-left .tf-hero__media {
+    order: -1;
+  }
+  .tf-hero__image {
+    aspect-ratio: 4 / 3;
+  }
+}
+
+/* ---------- How it works ---------- */
+.tf-steps__heading {
+  margin: 0 0 3.2rem;
+}
+.tf-steps__list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+  gap: 3.2rem 2.8rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.tf-steps__item {
+  padding-top: 1.6rem;
+  border-top: 0.2rem solid rgb(var(--color-foreground));
+}
+.tf-steps__number {
+  display: block;
+  margin-bottom: 0.8rem;
+  font-family: var(--font-heading-family);
+  font-size: 4rem;
+  font-weight: var(--font-heading-weight);
+  line-height: 1;
+}
+.tf-steps__title {
+  margin: 0 0 0.6rem;
+  font-size: 1.8rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+.tf-steps__text {
+  margin: 0;
+  font-size: 1.6rem;
+  line-height: 1.5;
+  color: rgba(var(--color-foreground), 0.85);
+}
+
+/* ---------- Image with text ---------- */
+.tf-imagetext {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2.4rem;
+  align-items: center;
+}
+.tf-imagetext__image {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+.tf-imagetext__content h2 {
+  margin: 0 0 1.2rem;
+}
+.tf-imagetext__content .rte {
+  max-width: 52rem;
+  font-size: 1.7rem;
+  line-height: 1.6;
+}
+.tf-imagetext__content .rte p {
+  margin: 0;
+}
+.tf-imagetext__content .button {
+  margin-top: 2rem;
+}
+@media screen and (min-width: 750px) {
+  .tf-imagetext {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 4.8rem;
+  }
+  .tf-imagetext--image-right .tf-imagetext__media {
+    order: 2;
+  }
+}
+
+/* ---------- Product cards and product page ---------- */
+.tf-card-meta {
+  margin-top: 0.4rem;
+}
+.tf-card-meta p {
+  margin: 0;
+}
+.tf-card-meta__spec {
+  font-size: 1.3rem;
+  font-weight: 600;
+  letter-spacing: 0.06rem;
+  text-transform: uppercase;
+  color: rgba(var(--color-foreground), 0.75);
+}
+.tf-card-meta__blurb {
+  margin-top: 0.4rem !important;
+  font-size: 1.4rem;
+  line-height: 1.4;
+  color: rgba(var(--color-foreground), 0.85);
+}
+.tf-spec {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2rem 3.2rem;
+  margin: 0 0 1.6rem;
+  padding: 1.2rem 0;
+  border-top: 0.1rem solid rgba(var(--color-foreground), 0.25);
+  border-bottom: 0.1rem solid rgba(var(--color-foreground), 0.25);
+}
+.tf-spec__row dt {
+  font-size: 1.2rem;
+  letter-spacing: 0.1rem;
+  text-transform: uppercase;
+  color: rgba(var(--color-foreground), 0.75);
+}
+.tf-spec__row dd {
+  margin: 0.2rem 0 0;
+  font-size: 1.7rem;
+  font-weight: 600;
+}
+.tf-book-visit {
+  margin: 2rem 0 0;
+}
+.tf-book-visit__note {
+  margin: 1rem 0 0;
+  font-size: 1.4rem;
+  color: rgba(var(--color-foreground), 0.8);
+}
+
+/* ---------- Footer ---------- */
+.tf-footer-contact a {
+  word-break: break-word;
+}
+
+/* ---------- Booking form ---------- */
+.tf-booking {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 3.2rem;
+  padding-top: 3.2rem;
+  padding-bottom: 4.8rem;
+}
+.tf-booking__title {
+  margin: 0 0 1.2rem;
+}
+.tf-booking__intro {
+  max-width: 56rem;
+  margin: 0 0 2.8rem;
+  font-size: 1.7rem;
+  line-height: 1.6;
+}
+.tf-booking__aside {
+  align-self: start;
+  padding: 2.4rem;
+  background: rgb(255, 250, 242);
+  border: 0.1rem solid rgb(230, 211, 184);
+  border-radius: 1.2rem;
+}
+.tf-booking__aside-title {
+  margin: 0 0 1.2rem;
+}
+.tf-booking__aside p {
+  margin: 0 0 0.8rem;
+}
+.tf-booking__link {
+  font-size: 1.7rem;
+  font-weight: 600;
+  word-break: break-word;
+}
+.tf-booking__success {
+  padding: 2.4rem;
+  background: rgb(255, 250, 242);
+  border: 0.1rem solid rgb(230, 211, 184);
+  border-radius: 1.2rem;
+  font-size: 1.7rem;
+  line-height: 1.6;
+}
+.tf-booking__success:focus {
+  outline: 0.2rem solid rgb(var(--color-foreground));
+  outline-offset: 0.2rem;
+}
+.tf-booking__success-title {
+  margin: 0 0 0.4rem;
+  font-family: var(--font-heading-family);
+  font-size: 2.6rem;
+  font-weight: var(--font-heading-weight);
+}
+.tf-form__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2rem 2.4rem;
+}
+.tf-field {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.tf-field__label {
+  display: block;
+  margin-bottom: 0.6rem;
+  padding: 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+.tf-field__req {
+  color: #a12a1b;
+}
+.tf-field__opt {
+  font-weight: 400;
+  color: rgba(var(--color-foreground), 0.75);
+}
+.tf-field__hint {
+  margin: 0.6rem 0 0;
+  font-size: 1.3rem;
+  color: rgba(var(--color-foreground), 0.75);
+}
+.tf-field__error {
+  margin: 0.6rem 0 0;
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #a12a1b;
+}
+.tf-form .field__input,
+.tf-form .select__select {
+  margin: 0;
+  background-color: rgb(255, 250, 242);
+  border: 0.1rem solid rgba(var(--color-foreground), 0.6);
+  border-radius: var(--inputs-radius);
+  font-size: 1.6rem;
+}
+.tf-form .select__select {
+  padding: 0 4rem 0 1.5rem;
+}
+.tf-form textarea.field__input {
+  height: auto;
+  min-height: 12rem;
+  padding: 1.2rem 1.5rem;
+  resize: vertical;
+}
+.tf-form .field__input[aria-invalid='true'],
+.tf-form .select__select[aria-invalid='true'] {
+  border-color: #a12a1b;
+  box-shadow: 0 0 0 0.1rem #a12a1b;
+}
+.tf-form input:focus-visible,
+.tf-form select:focus-visible,
+.tf-form textarea:focus-visible {
+  outline: 0.2rem solid rgb(var(--color-foreground));
+  outline-offset: 0.3rem;
+  box-shadow: none;
+}
+.tf-choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 2.4rem;
+}
+.tf-choice {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  font-size: 1.6rem;
+  line-height: 1.5;
+  cursor: pointer;
+}
+.tf-choice input {
+  flex: none;
+  width: 2rem;
+  height: 2rem;
+  margin: 0.2rem 0 0;
+  accent-color: rgb(var(--color-button));
+}
+.tf-choice--consent {
+  font-size: 1.5rem;
+}
+.tf-choice--consent a {
+  text-decoration: underline;
+}
+.tf-form__summary {
+  margin-bottom: 2.4rem;
+  padding: 1.6rem 2rem;
+  background: #fff;
+  border: 0.2rem solid #a12a1b;
+  border-radius: 1.2rem;
+  font-size: 1.5rem;
+}
+.tf-form__summary[hidden] {
+  display: none;
+}
+.tf-form__summary:focus {
+  outline: 0.2rem solid rgb(var(--color-foreground));
+  outline-offset: 0.2rem;
+}
+.tf-form__summary-title {
+  margin: 0 0 0.6rem;
+  font-weight: 600;
+  color: #a12a1b;
+}
+.tf-form__summary ul {
+  margin: 0;
+  padding-left: 2rem;
+}
+.tf-form__summary a {
+  color: #a12a1b;
+  text-decoration: underline;
+}
+.tf-form__submit {
+  width: 100%;
+  margin-top: 2.8rem;
+}
+@media screen and (min-width: 750px) {
+  .tf-form__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .tf-field--wide {
+    grid-column: 1 / -1;
+  }
+  .tf-form__submit {
+    width: auto;
+    min-width: 22rem;
+  }
+}
+@media screen and (min-width: 990px) {
+  .tf-booking {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    gap: 5rem;
+    padding-top: 4.8rem;
+  }
+}
+
+/* Secondary buttons: a clear outline so they read as buttons on the cream background. */
+.tf-hero .button--secondary,
+.tf-imagetext .button--secondary,
+.tf-booking .button--secondary {
+  --alpha-button-border: 1;
+}
+
+/* Links inside the booking form and its side panel follow the theme link colour. */
+.tf-booking a:not(.button) {
+  color: rgb(var(--color-link));
+}

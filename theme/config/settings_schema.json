@@ -1466,5 +1466,71 @@
         "label": "t:settings_schema.customer_accounts.settings.customer_account_menu.label"
       }
     ]
+  },
+  {
+    "name": "True Fit Flooring",
+    "settings": [
+      {
+        "type": "header",
+        "content": "Business details"
+      },
+      {
+        "type": "text",
+        "id": "tf_business_name",
+        "label": "Business name",
+        "default": "True Fit Flooring"
+      },
+      {
+        "type": "text",
+        "id": "tf_phone_display",
+        "label": "Phone number (as displayed)",
+        "default": "07396 984948"
+      },
+      {
+        "type": "text",
+        "id": "tf_phone_tel",
+        "label": "Phone number (for tap-to-call link)",
+        "default": "07396984948",
+        "info": "Digits only, no spaces. Used for tel: links."
+      },
+      {
+        "type": "text",
+        "id": "tf_email",
+        "label": "Email address",
+        "default": "Truefitflooring@proton.me"
+      },
+      {
+        "type": "header",
+        "content": "Staff sign-in"
+      },
+      {
+        "type": "url",
+        "id": "tf_staff_signin_url",
+        "label": "Staff sign-in link",
+        "info": "Link to the existing staff login used on the current True Fit Flooring website. Clear this field to hide the footer link."
+      },
+      {
+        "type": "header",
+        "content": "Cart"
+      },
+      {
+        "type": "checkbox",
+        "id": "tf_show_cart",
+        "label": "Show cart icon in the header",
+        "default": false,
+        "info": "Flooring is quoted and booked by visit, so the cart icon is hidden by default."
+      },
+      {
+        "type": "header",
+        "content": "Prices"
+      },
+      {
+        "type": "checkbox",
+        "id": "tf_show_prices",
+        "label": "Show product prices on product cards",
+        "default": false,
+        "info": "Flooring is priced by quote after a free visit, so prices are hidden by default."
+      }
+    ]
   }
 ]

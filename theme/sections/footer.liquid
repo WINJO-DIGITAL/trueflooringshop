@@ -82,6 +82,32 @@
                 {%- case block.type -%}
                   {%- when '@app' -%}
                     {% render block %}
+                  {%- when 'tf_contact' -%}
+                    <ul class="footer-block__details-content list-unstyled tf-footer-contact">
+                      {%- if settings.tf_phone_tel != blank -%}
+                        <li><a class="link link--text list-menu__item list-menu__item--link" href="tel:{{ settings.tf_phone_tel | escape }}">{{ settings.tf_phone_display | escape }}</a></li>
+                      {%- endif -%}
+                      {%- if settings.tf_email != blank -%}
+                        <li><a class="link link--text list-menu__item list-menu__item--link" href="mailto:{{ settings.tf_email | escape }}">{{ settings.tf_email | escape }}</a></li>
+                      {%- endif -%}
+                    </ul>
+                  {%- when 'tf_legal' -%}
+                    {%- liquid
+                      assign tf_privacy_url = shop.privacy_policy.url
+                      if tf_privacy_url == blank
+                        assign tf_privacy_url = routes.root_url | append: 'policies/privacy-policy'
+                      endif
+                    -%}
+                    <ul class="footer-block__details-content list-unstyled">
+                      <li>
+                        <a class="link link--text list-menu__item list-menu__item--link" href="{{ tf_privacy_url }}">Privacy Policy</a>
+                      </li>
+                      {%- if settings.tf_staff_signin_url != blank -%}
+                        <li>
+                          <a class="link link--text list-menu__item list-menu__item--link" href="{{ settings.tf_staff_signin_url }}" rel="noopener">Staff Sign-In</a>
+                        </li>
+                      {%- endif -%}
+                    </ul>
                   {%- when 'text' -%}
                     <div class="footer-block__details-content rte">
                       {{ block.settings.subtext }}
@@ -327,6 +353,40 @@
   "blocks": [
     {
       "type": "@app"
+    },
+    {
+      "type": "tf_contact",
+      "name": "True Fit contact details",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "inline_richtext",
+          "id": "heading",
+          "default": "True Fit Flooring",
+          "label": "Heading"
+        },
+        {
+          "type": "paragraph",
+          "content": "Phone and email come from Theme settings > True Fit Flooring."
+        }
+      ]
+    },
+    {
+      "type": "tf_legal",
+      "name": "True Fit legal links",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "inline_richtext",
+          "id": "heading",
+          "default": "Information",
+          "label": "Heading"
+        },
+        {
+          "type": "paragraph",
+          "content": "Links to the privacy policy and, if set in Theme settings > True Fit Flooring, the staff sign-in."
+        }
+      ]
     },
     {
       "type": "link_list",

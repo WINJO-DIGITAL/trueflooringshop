@@ -1,30 +1,19 @@
-# True Flooring Shop
+# True Fit Flooring
 
-Storefront for True Flooring Shop, built on Shopify's open-source **Dawn** theme
-(the free default Shopify theme, MIT licensed; see `theme/LICENSE.md`).
-
-## Layout
+Shopify storefront for True Fit Flooring, built on Shopify's open-source **Dawn** theme (MIT, see
+`theme/LICENSE.md`) with the existing True Fit Flooring branding, photography and customer journey.
 
 - `theme/` - the Shopify theme (Liquid, JSON templates, assets, config, locales).
-- `theme/templates/index.json` - homepage; hero heading is set to "True Flooring Shop".
+- `shopify-setup/` - merchant data to load into the store: `products.csv`, metafield/collection GraphQL,
+  `privacy-policy.html`.
+- `docs/SETUP.md` - install, store configuration, architecture, privacy-policy review list, deposits and limitations.
 
-## Run it locally
-
-Requires Node.js 18+ and the Shopify CLI.
-
-```bash
-npm i -g @shopify/cli@latest
-cd theme
-shopify theme dev --store <your-store>.myshopify.com
-```
-
-## Publish to your store
+Quick start (needs the Shopify CLI):
 
 ```bash
 cd theme
-shopify theme push --store <your-store>.myshopify.com            # upload as unpublished theme
-shopify theme push --store <your-store>.myshopify.com --unpublished
-shopify theme publish --store <your-store>.myshopify.com         # make it live (confirm when prompted)
+shopify theme check
+shopify theme dev --store <store>.myshopify.com
 ```
 
-Products, collections, and pages are managed in the Shopify admin, not in this repo.
+Status: linted and browser-tested locally; not yet uploaded to a live store. See `docs/SETUP.md`.

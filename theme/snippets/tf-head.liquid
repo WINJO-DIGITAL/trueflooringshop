@@ -1,0 +1,29 @@
+{%- comment -%}
+  True Fit Flooring brand layer: self-hosted Outfit and Fraunces fonts, brand stylesheet,
+  and the optional cart-icon hide. Rendered from layout/theme.liquid after base.css.
+{%- endcomment -%}
+<style>
+  @font-face {
+    font-family: 'Outfit';
+    src: url({{ 'tf-font-outfit.woff2' | asset_url }}) format('woff2');
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'Fraunces';
+    src: url({{ 'tf-font-fraunces.woff2' | asset_url }}) format('woff2');
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+  }
+  :root {
+    --font-body-family: 'Outfit', 'Avenir Next', 'Segoe UI', sans-serif;
+    --font-heading-family: 'Fraunces', 'Iowan Old Style', Georgia, serif;
+    --font-heading-weight: 600;
+  }
+  {%- unless settings.tf_show_cart %}
+  #cart-icon-bubble { display: none; }
+  {%- endunless %}
+</style>
+{{ 'tf-theme.css' | asset_url | stylesheet_tag }}

@@ -2,62 +2,62 @@
   "current": "Dawn",
   "presets": {
     "Dawn": {
-      "logo_width": 90,
+      "logo_width": 150,
       "customer_account_menu": "customer-account-main-menu",
       "color_schemes": {
         "scheme-1": {
           "settings": {
-            "background": "#FFFFFF",
+            "background": "#FBEFD7",
             "background_gradient": "",
-            "text": "#121212",
-            "button": "#121212",
-            "button_label": "#FFFFFF",
-            "secondary_button_label": "#121212",
-            "shadow": "#121212"
+            "text": "#2C241E",
+            "button": "#4A3126",
+            "button_label": "#FBEFD7",
+            "secondary_button_label": "#4A3126",
+            "shadow": "#2C241E"
           }
         },
         "scheme-2": {
           "settings": {
-            "background": "#F3F3F3",
+            "background": "#FFFAF2",
             "background_gradient": "",
-            "text": "#121212",
-            "button": "#121212",
-            "button_label": "#F3F3F3",
-            "secondary_button_label": "#121212",
-            "shadow": "#121212"
+            "text": "#2C241E",
+            "button": "#4A3126",
+            "button_label": "#FFFAF2",
+            "secondary_button_label": "#4A3126",
+            "shadow": "#2C241E"
           }
         },
         "scheme-3": {
           "settings": {
-            "background": "#242833",
+            "background": "#4A3126",
             "background_gradient": "",
-            "text": "#FFFFFF",
-            "button": "#FFFFFF",
-            "button_label": "#000000",
-            "secondary_button_label": "#FFFFFF",
-            "shadow": "#121212"
+            "text": "#FBEFD7",
+            "button": "#FBEFD7",
+            "button_label": "#4A3126",
+            "secondary_button_label": "#FBEFD7",
+            "shadow": "#FBEFD7"
           }
         },
         "scheme-4": {
           "settings": {
-            "background": "#121212",
+            "background": "#2C241E",
             "background_gradient": "",
-            "text": "#FFFFFF",
-            "button": "#FFFFFF",
-            "button_label": "#121212",
-            "secondary_button_label": "#FFFFFF",
-            "shadow": "#121212"
+            "text": "#FBEFD7",
+            "button": "#FBEFD7",
+            "button_label": "#2C241E",
+            "secondary_button_label": "#FBEFD7",
+            "shadow": "#FBEFD7"
           }
         },
         "scheme-5": {
           "settings": {
-            "background": "#334FB4",
+            "background": "#E6D3B8",
             "background_gradient": "",
-            "text": "#FFFFFF",
-            "button": "#FFFFFF",
-            "button_label": "#334FB4",
-            "secondary_button_label": "#FFFFFF",
-            "shadow": "#121212"
+            "text": "#2C241E",
+            "button": "#4A3126",
+            "button_label": "#FBEFD7",
+            "secondary_button_label": "#4A3126",
+            "shadow": "#2C241E"
           }
         }
       },
@@ -69,7 +69,7 @@
       "spacing_sections": 0,
       "spacing_grid_horizontal": 8,
       "spacing_grid_vertical": 8,
-      "animations_reveal_on_scroll": true,
+      "animations_reveal_on_scroll": false,
       "animations_hover_elements": "none",
       "buttons_border_thickness": 1,
       "buttons_border_opacity": 100,
@@ -86,13 +86,13 @@
       "variant_pills_shadow_vertical_offset": 4,
       "variant_pills_shadow_blur": 5,
       "inputs_border_thickness": 1,
-      "inputs_border_opacity": 55,
-      "inputs_radius": 0,
+      "inputs_border_opacity": 70,
+      "inputs_radius": 12,
       "inputs_shadow_opacity": 0,
       "inputs_shadow_horizontal_offset": 0,
       "inputs_shadow_vertical_offset": 4,
       "inputs_shadow_blur": 5,
-      "card_style": "standard",
+      "card_style": "card",
       "card_image_padding": 0,
       "card_text_alignment": "left",
       "card_color_scheme": "scheme-2",
@@ -162,7 +162,7 @@
       "social_twitter_link": "",
       "social_facebook_link": "",
       "social_pinterest_link": "",
-      "social_instagram_link": "",
+      "social_instagram_link": "https://www.instagram.com/truefitflooring1969/",
       "social_tiktok_link": "",
       "social_tumblr_link": "",
       "social_snapchat_link": "",
@@ -190,7 +190,8 @@
             "color_scheme": "scheme-1"
           }
         }
-      }
+      },
+      "tf_staff_signin_url": "https://true-fit-flooring.vercel.app/login"
     }
   }
 }

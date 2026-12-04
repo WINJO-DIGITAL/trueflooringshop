@@ -1,75 +1,111 @@
 {
   "sections": {
-    "image_banner": {
-      "type": "image-banner",
+    "hero": {
+      "type": "tf-hero",
+      "settings": {
+        "image_alt": "Living room with a honey oak plank floor",
+        "caption": "Living room, Honey Oak",
+        "image_position": "right",
+        "eyebrow": "Example room, not a finished job",
+        "heading": "See It in the Room",
+        "subheading": "<p>Example room, not a finished job. Look at a hall, living room, bedroom or kitchen with our floors, then book a free visit.</p>",
+        "primary_label": "Book An Appointment",
+        "primary_url": "/pages/book",
+        "secondary_label": "Browse the Range",
+        "secondary_url": "/collections/range",
+        "color_scheme": "scheme-1",
+        "padding_top": 24,
+        "padding_bottom": 24
+      }
+    },
+    "steps": {
+      "type": "tf-steps",
       "blocks": {
-        "heading": {
-          "type": "heading",
+        "step-1": {
+          "type": "step",
           "settings": {
-            "heading": "True Flooring Shop",
-            "heading_size": "h0"
+            "title": "Choose a floor from the range."
           }
         },
-        "button": {
-          "type": "buttons",
+        "step-2": {
+          "type": "step",
           "settings": {
-            "button_label_1": "Shop all",
-            "button_link_1": "shopify://collections/all",
-            "button_style_secondary_1": true,
-            "button_label_2": "",
-            "button_link_2": "",
-            "button_style_secondary_2": false
+            "title": "Book a free visit.",
+            "text": "We measure and quote on the day."
+          }
+        },
+        "step-3": {
+          "type": "step",
+          "settings": {
+            "title": "Accept the quote and pay a 50% deposit to confirm your fitting.",
+            "text": "Klarna and Clearpay are paid in full."
+          }
+        },
+        "step-4": {
+          "type": "step",
+          "settings": {
+            "title": "We fit it, and you pay the rest when the work is finished."
           }
         }
       },
       "block_order": [
-        "heading",
-        "button"
+        "step-1",
+        "step-2",
+        "step-3",
+        "step-4"
       ],
       "settings": {
-        "image_overlay_opacity": 40,
-        "image_height": "large",
-        "desktop_content_position": "bottom-center",
-        "show_text_box": false,
-        "image_behavior": "none",
-        "desktop_content_alignment": "center",
-        "color_scheme": "scheme-3",
-        "mobile_content_alignment": "center",
-        "stack_images_on_mobile": false,
-        "show_text_below": false
+        "heading": "How it works",
+        "color_scheme": "scheme-2",
+        "padding_top": 48,
+        "padding_bottom": 48
       }
     },
-    "featured_collection": {
+    "range": {
       "type": "featured-collection",
       "settings": {
-        "title": "Featured products",
-        "heading_size": "h2",
+        "title": "Our Range",
+        "heading_size": "h1",
         "description": "",
         "show_description": false,
         "description_style": "body",
-        "collection": "all",
+        "collection": "range",
         "products_to_show": 8,
         "columns_desktop": 4,
-        "color_scheme": "scheme-1",
         "full_width": false,
         "show_view_all": true,
-        "view_all_style": "solid",
+        "view_all_style": "outline",
         "enable_desktop_slider": false,
-        "swipe_on_mobile": false,
+        "color_scheme": "scheme-1",
         "image_ratio": "adapt",
         "image_shape": "default",
-        "show_secondary_image": true,
+        "show_secondary_image": false,
         "show_vendor": false,
         "show_rating": false,
         "quick_add": "none",
         "columns_mobile": "2",
-        "padding_top": 44,
-        "padding_bottom": 36
+        "swipe_on_mobile": false,
+        "padding_top": 48,
+        "padding_bottom": 48
+      }
+    },
+    "honest-quotes": {
+      "type": "tf-image-text",
+      "settings": {
+        "image_alt": "Bright hallway with a light oak plank floor",
+        "image_position": "left",
+        "heading": "Honest, simple quotes",
+        "text": "<p>Every quote is itemised, with VAT shown only if we are registered. You can accept it online, or call us first.</p>",
+        "color_scheme": "scheme-2",
+        "padding_top": 48,
+        "padding_bottom": 48
       }
     }
   },
   "order": [
-    "image_banner",
-    "featured_collection"
+    "hero",
+    "steps",
+    "range",
+    "honest-quotes"
   ]
 }

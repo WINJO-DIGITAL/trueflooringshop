@@ -1,0 +1,68 @@
+# Run these in the Shopify admin GraphiQL app (or via the Admin API), ONE operation at a time.
+# NOT YET RUN: no Shopify store was connected when this was written. Run step 1 BEFORE importing products.csv.
+# Alternative with no code: Settings > Custom data > Products > Add definition (see SETUP.md).
+
+# ---- 1a. Flooring format ------------------------------------------------------
+mutation {
+  metafieldDefinitionCreate(definition: {
+    name: "Flooring format"
+    namespace: "custom"
+    key: "flooring_format"
+    description: "Straight plank or Herringbone"
+    type: "single_line_text_field"
+    ownerType: PRODUCT
+    pin: true
+  }) {
+    createdDefinition { id name }
+    userErrors { field message code }
+  }
+}
+
+# ---- 1b. Colour tone ----------------------------------------------------------
+mutation {
+  metafieldDefinitionCreate(definition: {
+    name: "Colour tone"
+    namespace: "custom"
+    key: "colour_tone"
+    description: "Light, Warm, Dark or Grey"
+    type: "single_line_text_field"
+    ownerType: PRODUCT
+    pin: true
+  }) {
+    createdDefinition { id name }
+    userErrors { field message code }
+  }
+}
+
+# ---- 1c. Short description (shown on product cards) ---------------------------
+mutation {
+  metafieldDefinitionCreate(definition: {
+    name: "Short description"
+    namespace: "custom"
+    key: "short_description"
+    description: "One-line description shown on product cards"
+    type: "single_line_text_field"
+    ownerType: PRODUCT
+    pin: true
+  }) {
+    createdDefinition { id name }
+    userErrors { field message code }
+  }
+}
+
+# ---- 2. The "range" collection (run AFTER importing products.csv) -------------
+# Automated collection: every product tagged "range". Handle becomes /collections/range.
+mutation {
+  collectionCreate(input: {
+    title: "Our Range"
+    handle: "range"
+    descriptionHtml: "<p>Eight floors in straight plank and herringbone, from pale oak to dark grey. Ask for a sample visit or book a free visit to see them in your room.</p>"
+    ruleSet: {
+      appliedDisjunctively: false
+      rules: [{ column: TAG, relation: EQUALS, condition: "range" }]
+    }
+  }) {
+    collection { id handle title }
+    userErrors { field message }
+  }
+}

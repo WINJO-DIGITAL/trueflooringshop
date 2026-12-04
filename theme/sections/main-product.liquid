@@ -106,6 +106,39 @@
                       </h2>
                     </a>
                   </div>
+                {%- when 'flooring_details' -%}
+                  {%- liquid
+                    assign tf_format = product.metafields.custom.flooring_format.value
+                    assign tf_tone = product.metafields.custom.colour_tone.value
+                  -%}
+                  {%- if tf_format != blank or tf_tone != blank -%}
+                    <dl class="tf-spec" {{ block.shopify_attributes }}>
+                      {%- if tf_format != blank -%}
+                        <div class="tf-spec__row"><dt>Format</dt><dd>{{ tf_format | escape }}</dd></div>
+                      {%- endif -%}
+                      {%- if tf_tone != blank -%}
+                        <div class="tf-spec__row"><dt>Tone</dt><dd>{{ tf_tone | escape }}</dd></div>
+                      {%- endif -%}
+                    </dl>
+                  {%- endif -%}
+                {%- when 'book_visit' -%}
+                  {%- liquid
+                    assign tf_book_url = block.settings.url
+                    if tf_book_url == blank
+                      assign tf_book_url = routes.root_url | append: 'pages/book'
+                    endif
+                    assign tf_join = '?'
+                    if tf_book_url contains '?'
+                      assign tf_join = '&'
+                    endif
+                    assign tf_flooring_param = product.title | url_encode | replace: '+', '%20'
+                  -%}
+                  <div class="tf-book-visit" {{ block.shopify_attributes }}>
+                    <a class="button button--full-width" href="{{ tf_book_url }}{{ tf_join }}flooring={{ tf_flooring_param }}">{{ block.settings.label | escape }}</a>
+                    {%- if block.settings.note != blank -%}
+                      <p class="tf-book-visit__note">{{ block.settings.note | escape }}</p>
+                    {%- endif -%}
+                  </div>
                 {%- when 'price' -%}
                   <div id="price-{{ section.id }}" role="status" {{ block.shopify_attributes }}>
                     {%- render 'price',
@@ -916,6 +949,42 @@
             }
           ],
           "default": "circle"
+        }
+      ]
+    },
+    {
+      "type": "flooring_details",
+      "name": "Flooring format and tone",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "paragraph",
+          "content": "Shows the product metafields custom.flooring_format and custom.colour_tone."
+        }
+      ]
+    },
+    {
+      "type": "book_visit",
+      "name": "Book a visit button",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "text",
+          "id": "label",
+          "label": "Button label",
+          "default": "Book a visit"
+        },
+        {
+          "type": "url",
+          "id": "url",
+          "label": "Booking page link",
+          "info": "Leave empty to use /pages/book. The product name is added as ?flooring=."
+        },
+        {
+          "type": "text",
+          "id": "note",
+          "label": "Note under the button",
+          "default": "Free visit. We measure and quote on the day."
         }
       ]
     },

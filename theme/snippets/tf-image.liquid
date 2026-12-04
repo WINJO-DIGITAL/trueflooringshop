@@ -1,0 +1,58 @@
+{%- comment -%}
+  Renders a merchant-selected image, or a bundled theme-asset image when none is chosen.
+  Accepts:
+  - image: image_picker object (optional)
+  - fallback: asset filename used when image is blank (e.g. 'tf-room-living.webp')
+  - fallback_width / fallback_height: intrinsic size of the fallback asset
+  - alt: alt text (used for the fallback, and as an override for the picked image)
+  - sizes: responsive sizes attribute
+  - loading: 'lazy' (default) or 'eager'
+  - class: CSS class
+{%- endcomment -%}
+{%- liquid
+  assign tf_loading = loading | default: 'lazy'
+  assign tf_sizes = sizes | default: '100vw'
+  assign tf_alt = alt
+  if image != blank and tf_alt == blank
+    assign tf_alt = image.alt
+  endif
+  assign tf_alt = tf_alt | escape
+-%}
+{%- if image != blank -%}
+  {%- if tf_loading == 'eager' -%}
+    {{
+      image
+      | image_url: width: 1600
+      | image_tag:
+        class: class,
+        widths: '400, 600, 800, 1000, 1200, 1600',
+        sizes: tf_sizes,
+        alt: tf_alt,
+        loading: 'eager',
+        fetchpriority: 'high'
+    }}
+  {%- else -%}
+    {{
+      image
+      | image_url: width: 1600
+      | image_tag:
+        class: class,
+        widths: '400, 600, 800, 1000, 1200, 1600',
+        sizes: tf_sizes,
+        alt: tf_alt,
+        loading: 'lazy'
+    }}
+  {%- endif -%}
+{%- elsif fallback != blank -%}
+  <img
+    src="{{ fallback | asset_url }}"
+    alt="{{ tf_alt }}"
+    width="{{ fallback_width }}"
+    height="{{ fallback_height }}"
+    sizes="{{ tf_sizes }}"
+    loading="{{ tf_loading }}"
+    {% if tf_loading == 'eager' %}fetchpriority="high"{% endif %}
+    decoding="async"
+    {% if class != blank %}class="{{ class }}"{% endif %}
+  >
+{%- endif -%}

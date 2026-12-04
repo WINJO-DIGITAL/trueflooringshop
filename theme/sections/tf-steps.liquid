@@ -1,0 +1,111 @@
+{{ 'tf-theme.css' | asset_url | stylesheet_tag }}
+
+{%- style -%}
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+  @media screen and (min-width: 750px) {
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+{%- endstyle -%}
+
+<div class="color-{{ section.settings.color_scheme }} gradient">
+  <div class="tf-steps page-width section-{{ section.id }}-padding">
+    {%- if section.settings.heading != blank -%}
+      <h2 class="tf-steps__heading h1">{{ section.settings.heading | escape }}</h2>
+    {%- endif -%}
+    {%- if section.blocks.size > 0 -%}
+      <ol class="tf-steps__list" style="--tf-steps-count: {{ section.blocks.size }};">
+        {%- for block in section.blocks -%}
+          <li class="tf-steps__item" {{ block.shopify_attributes }}>
+            <span class="tf-steps__number" aria-hidden="true">{{ forloop.index }}</span>
+            <span class="visually-hidden">Step {{ forloop.index }}:</span>
+            {%- if block.settings.title != blank -%}
+              <p class="tf-steps__title">{{ block.settings.title | escape }}</p>
+            {%- endif -%}
+            {%- if block.settings.text != blank -%}
+              <p class="tf-steps__text">{{ block.settings.text | escape }}</p>
+            {%- endif -%}
+          </li>
+        {%- endfor -%}
+      </ol>
+    {%- endif -%}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "True Fit steps",
+  "tag": "section",
+  "class": "section",
+  "max_blocks": 6,
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "How it works"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "Color scheme",
+      "default": "scheme-2"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Top padding",
+      "default": 48
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Bottom padding",
+      "default": 48
+    }
+  ],
+  "blocks": [
+    {
+      "type": "step",
+      "name": "Step",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Step title",
+          "default": "Choose a floor from the range."
+        },
+        {
+          "type": "textarea",
+          "id": "text",
+          "label": "Step detail"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "True Fit steps",
+      "blocks": [
+        { "type": "step", "settings": { "title": "Choose a floor from the range." } },
+        { "type": "step", "settings": { "title": "Book a free visit.", "text": "We measure and quote on the day." } },
+        { "type": "step", "settings": { "title": "Accept the quote and pay a 50% deposit to confirm your fitting.", "text": "Klarna and Clearpay are paid in full." } },
+        { "type": "step", "settings": { "title": "We fit it, and you pay the rest when the work is finished." } }
+      ]
+    }
+  ]
+}
+{% endschema %}

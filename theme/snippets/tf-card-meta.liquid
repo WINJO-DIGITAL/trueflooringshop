@@ -1,0 +1,23 @@
+{%- comment -%}
+  Flooring format, tone and short description shown on product cards.
+  Accepts: product
+{%- endcomment -%}
+{%- liquid
+  assign tf_format = product.metafields.custom.flooring_format.value
+  assign tf_tone = product.metafields.custom.colour_tone.value
+  assign tf_blurb = product.metafields.custom.short_description.value
+-%}
+{%- if tf_format != blank or tf_tone != blank or tf_blurb != blank -%}
+  <div class="tf-card-meta">
+    {%- if tf_format != blank or tf_tone != blank -%}
+      <p class="tf-card-meta__spec">
+        {{- tf_format | escape -}}
+        {%- if tf_format != blank and tf_tone != blank %} &middot; {% endif -%}
+        {{- tf_tone | escape -}}
+      </p>
+    {%- endif -%}
+    {%- if tf_blurb != blank -%}
+      <p class="tf-card-meta__blurb">{{ tf_blurb | escape }}</p>
+    {%- endif -%}
+  </div>
+{%- endif -%}
