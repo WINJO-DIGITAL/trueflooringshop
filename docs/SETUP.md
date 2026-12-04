@@ -3,8 +3,12 @@
 The theme in `theme/` is Shopify's open-source **Dawn** theme (MIT) with a True Fit Flooring brand layer. This
 guide covers installing it and the store configuration that lives in the Shopify admin rather than in code.
 
-**Status:** the theme has been linted and browser-tested locally (see "Testing performed" in the final summary).
-It has **not** been uploaded to, or tested against, a live Shopify store: no store was connected when it was built.
+**Status:** the theme was linted and browser-tested locally, then uploaded as an **unpublished** theme ("True Fit
+Flooring") to the connected store, where the content below was loaded from the live site
+(https://true-fit-flooring.vercel.app): 3 metafield definitions, 8 products, the `range` collection, the `book` page
+and a `true-fit-main` menu (the theme header uses it; the store's own `main-menu` is untouched). The theme has not been
+published. The privacy policy could not be set by the connector (missing `write_legal_policies` scope): paste
+`shopify-setup/privacy-policy.html` in Settings > Policies.
 
 ## 1. Preview and install the theme
 
