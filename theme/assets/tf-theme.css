@@ -424,3 +424,73 @@
 .tf-booking a:not(.button) {
   color: rgb(var(--color-link));
 }
+
+/* ---------- Trust strip ---------- */
+.tf-usp-wrap {
+  border-bottom: 0.1rem solid rgba(var(--color-foreground), 0.12);
+}
+.tf-usp {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem 3.2rem;
+  margin: 0;
+  padding-top: 1.2rem;
+  padding-bottom: 1.2rem;
+  list-style: none;
+  font-size: 1.4rem;
+  font-weight: 600;
+  text-align: center;
+}
+.tf-usp__link {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.3rem;
+}
+
+/* ---------- Look tiles ---------- */
+.tf-tiles__heading {
+  margin: 0 0 2.4rem;
+}
+.tf-tiles__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.6rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+@media screen and (min-width: 750px) {
+  .tf-tiles__grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2.4rem;
+  }
+}
+.tf-tiles__link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+.tf-tiles__media {
+  display: block;
+  overflow: hidden;
+  border-radius: var(--media-radius, 0.8rem);
+  aspect-ratio: 3 / 2;
+}
+.tf-tiles__img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.tf-tiles__label {
+  display: block;
+  margin-top: 0.8rem;
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+.tf-tiles__link:hover .tf-tiles__label,
+.tf-tiles__link:focus-visible .tf-tiles__label {
+  text-decoration: underline;
+  text-underline-offset: 0.3rem;
+}

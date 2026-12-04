@@ -1,4 +1,11 @@
-# Quote, text link and deposit flow: design decision (for approval, no code written yet)
+# Quote, text link and deposit flow: design decision
+
+> **Update 2026-12-04:** the owner is keeping the old website (Vercel + Supabase + Stripe) as the real system and
+> built the Shopify site as an experiment. So: **the old app, its database and its Stripe setup are not being
+> changed**, and the gaps listed below are for the old app's owner to schedule if they ever go live with it. The
+> Shopify build applies only the layout recommendations (see LAYOUT-ANALYSIS.md). Everything below is retained as
+> the analysis that led to that decision.
+
 
 Evidence base (read directly, 2026-12-04): Supabase project `true-fit-flooring-demo` (schema and row counts),
 Vercel project `true-fit-flooring`, and source repo `WINJO-DIGITAL/true-fit-flooring` (commit f419934), plus

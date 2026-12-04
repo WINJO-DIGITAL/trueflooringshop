@@ -64,7 +64,7 @@
     "range": {
       "type": "featured-collection",
       "settings": {
-        "title": "Our Range",
+        "title": "Start with a look",
         "heading_size": "h1",
         "description": "",
         "show_description": false,
@@ -100,12 +100,120 @@
         "padding_top": 48,
         "padding_bottom": 48
       }
+    },
+    "usp": {
+      "type": "tf-usp",
+      "blocks": {
+        "u1": {
+          "type": "item",
+          "settings": {
+            "text": "Free visit"
+          }
+        },
+        "u2": {
+          "type": "item",
+          "settings": {
+            "text": "Measured and quoted on the day"
+          }
+        },
+        "u3": {
+          "type": "item",
+          "settings": {
+            "text": "50% deposit confirms your fitting"
+          }
+        },
+        "u4": {
+          "type": "item",
+          "settings": {
+            "text": "Call 07396 984948",
+            "url": "tel:07396984948"
+          }
+        }
+      },
+      "block_order": [
+        "u1",
+        "u2",
+        "u3",
+        "u4"
+      ],
+      "settings": {
+        "color_scheme": "scheme-2"
+      }
+    },
+    "tiles": {
+      "type": "tf-look-tiles",
+      "blocks": {
+        "t0": {
+          "type": "tile",
+          "settings": {
+            "title": "Straight Plank",
+            "url": "/collections/range/straight-plank",
+            "fallback": "tf-look-natural-oak.webp"
+          }
+        },
+        "t1": {
+          "type": "tile",
+          "settings": {
+            "title": "Herringbone",
+            "url": "/collections/range/herringbone",
+            "fallback": "tf-look-honey-herringbone.webp"
+          }
+        },
+        "t2": {
+          "type": "tile",
+          "settings": {
+            "title": "Light",
+            "url": "/collections/range/light",
+            "fallback": "tf-look-pale-oak.webp"
+          }
+        },
+        "t3": {
+          "type": "tile",
+          "settings": {
+            "title": "Warm",
+            "url": "/collections/range/warm",
+            "fallback": "tf-look-honey-oak.webp"
+          }
+        },
+        "t4": {
+          "type": "tile",
+          "settings": {
+            "title": "Grey",
+            "url": "/collections/range/grey",
+            "fallback": "tf-look-slate-grey.webp"
+          }
+        },
+        "t5": {
+          "type": "tile",
+          "settings": {
+            "title": "Dark",
+            "url": "/collections/range/dark",
+            "fallback": "tf-look-smoked-oak.webp"
+          }
+        }
+      },
+      "block_order": [
+        "t0",
+        "t1",
+        "t2",
+        "t3",
+        "t4",
+        "t5"
+      ],
+      "settings": {
+        "heading": "Browse by look",
+        "color_scheme": "scheme-1",
+        "padding_top": 48,
+        "padding_bottom": 24
+      }
     }
   },
   "order": [
     "hero",
-    "steps",
+    "usp",
+    "tiles",
     "range",
+    "steps",
     "honest-quotes"
   ]
 }

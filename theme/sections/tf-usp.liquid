@@ -1,0 +1,53 @@
+{{ 'tf-theme.css' | asset_url | stylesheet_tag }}
+
+<div class="color-{{ section.settings.color_scheme }} gradient tf-usp-wrap">
+  <ul class="tf-usp page-width" role="list">
+    {%- for block in section.blocks -%}
+      <li class="tf-usp__item" {{ block.shopify_attributes }}>
+        {%- if block.settings.url != blank -%}
+          <a class="tf-usp__link" href="{{ block.settings.url }}">{{ block.settings.text | escape }}</a>
+        {%- else -%}
+          <span>{{ block.settings.text | escape }}</span>
+        {%- endif -%}
+      </li>
+    {%- endfor -%}
+  </ul>
+</div>
+
+{% schema %}
+{
+  "name": "True Fit trust strip",
+  "tag": "section",
+  "class": "section",
+  "max_blocks": 5,
+  "settings": [
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "Color scheme",
+      "default": "scheme-2"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "item",
+      "name": "Claim",
+      "settings": [
+        { "type": "text", "id": "text", "label": "Text", "default": "Free visit" },
+        { "type": "url", "id": "url", "label": "Link (optional)" }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "True Fit trust strip",
+      "blocks": [
+        { "type": "item", "settings": { "text": "Free visit" } },
+        { "type": "item", "settings": { "text": "Measured and quoted on the day" } },
+        { "type": "item", "settings": { "text": "50% deposit confirms your fitting" } },
+        { "type": "item", "settings": { "text": "Call 07396 984948", "url": "tel:07396984948" } }
+      ]
+    }
+  ]
+}
+{% endschema %}
