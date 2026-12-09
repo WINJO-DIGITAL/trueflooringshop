@@ -8,7 +8,8 @@
           "settings": {
             "floor": "Grey Herringbone",
             "place": "Kitchen",
-            "fallback": "tf-work-herringbone-grey-kitchen.webp"
+            "fallback": "tf-work-herringbone-grey-kitchen.webp",
+            "image": "shopify://shop_images/tf-work-herringbone-grey-kitchen.webp"
           }
         },
         "brown-doors": {
@@ -16,7 +17,8 @@
           "settings": {
             "floor": "Herringbone",
             "place": "Rich Oak Finish",
-            "fallback": "tf-work-herringbone-brown-doors.webp"
+            "fallback": "tf-work-herringbone-brown-doors.webp",
+            "image": "shopify://shop_images/tf-work-herringbone-brown-doors.webp"
           }
         },
         "light-kitchen": {
@@ -24,7 +26,8 @@
           "settings": {
             "floor": "Light Herringbone",
             "place": "Kitchen",
-            "fallback": "tf-work-light-herringbone-kitchen.webp"
+            "fallback": "tf-work-light-herringbone-kitchen.webp",
+            "image": "shopify://shop_images/tf-work-light-herringbone-kitchen.webp"
           }
         },
         "grey-bedroom": {
@@ -32,7 +35,8 @@
           "settings": {
             "floor": "Plank",
             "place": "Bedroom",
-            "fallback": "tf-work-plank-grey-bedroom.webp"
+            "fallback": "tf-work-plank-grey-bedroom.webp",
+            "image": "shopify://shop_images/tf-work-plank-grey-bedroom.webp"
           }
         },
         "warm-hall": {
@@ -40,7 +44,8 @@
           "settings": {
             "floor": "Herringbone",
             "place": "Hall to Conservatory",
-            "fallback": "tf-work-herringbone-warm-hall.webp"
+            "fallback": "tf-work-herringbone-warm-hall.webp",
+            "image": "shopify://shop_images/tf-work-herringbone-warm-hall.webp"
           }
         }
       },
@@ -102,7 +107,8 @@
           "settings": {
             "floor": "Herringbone",
             "place": "Rich Oak Finish",
-            "fallback": "tf-work-herringbone-brown-doors.webp"
+            "fallback": "tf-work-herringbone-brown-doors.webp",
+            "image": "shopify://shop_images/tf-work-herringbone-brown-doors.webp"
           }
         },
         "warm-hall": {
@@ -110,7 +116,8 @@
           "settings": {
             "floor": "Herringbone",
             "place": "Hall to Conservatory",
-            "fallback": "tf-work-herringbone-warm-hall.webp"
+            "fallback": "tf-work-herringbone-warm-hall.webp",
+            "image": "shopify://shop_images/tf-work-herringbone-warm-hall.webp"
           }
         },
         "grey-kitchen": {
@@ -118,7 +125,8 @@
           "settings": {
             "floor": "Grey Herringbone",
             "place": "Kitchen",
-            "fallback": "tf-work-herringbone-grey-kitchen.webp"
+            "fallback": "tf-work-herringbone-grey-kitchen.webp",
+            "image": "shopify://shop_images/tf-work-herringbone-grey-kitchen.webp"
           }
         },
         "light-doors": {
@@ -126,7 +134,8 @@
           "settings": {
             "floor": "Light Herringbone",
             "place": "Patio Doors",
-            "fallback": "tf-work-light-herringbone-doors.webp"
+            "fallback": "tf-work-light-herringbone-doors.webp",
+            "image": "shopify://shop_images/tf-work-light-herringbone-doors.webp"
           }
         },
         "grey-hall": {
@@ -134,7 +143,8 @@
           "settings": {
             "floor": "Grey Herringbone",
             "place": "Hallway",
-            "fallback": "tf-work-herringbone-grey-hall.webp"
+            "fallback": "tf-work-herringbone-grey-hall.webp",
+            "image": "shopify://shop_images/tf-work-herringbone-grey-hall.webp"
           }
         },
         "light-hall": {
@@ -142,7 +152,8 @@
           "settings": {
             "floor": "Light Herringbone",
             "place": "Hallway",
-            "fallback": "tf-work-light-herringbone-hall-stairs.webp"
+            "fallback": "tf-work-light-herringbone-hall-stairs.webp",
+            "image": "shopify://shop_images/tf-work-light-herringbone-hall-stairs.webp"
           }
         },
         "hall-lounge": {
@@ -150,7 +161,8 @@
           "settings": {
             "floor": "Herringbone",
             "place": "Hall and Lounge",
-            "fallback": "tf-work-hall-to-lounge.webp"
+            "fallback": "tf-work-hall-to-lounge.webp",
+            "image": "shopify://shop_images/tf-work-hall-to-lounge.webp"
           }
         },
         "light-hall-kitchen": {
@@ -158,7 +170,8 @@
           "settings": {
             "floor": "Light Herringbone",
             "place": "Hall to Kitchen",
-            "fallback": "tf-work-light-herringbone-hall-kitchen.webp"
+            "fallback": "tf-work-light-herringbone-hall-kitchen.webp",
+            "image": "shopify://shop_images/tf-work-light-herringbone-hall-kitchen.webp"
           }
         },
         "conservatory-view": {
@@ -166,7 +179,8 @@
           "settings": {
             "floor": "Herringbone",
             "place": "Conservatory",
-            "fallback": "tf-work-conservatory-view.webp"
+            "fallback": "tf-work-conservatory-view.webp",
+            "image": "shopify://shop_images/tf-work-conservatory-view.webp"
           }
         },
         "light-kitchen": {
@@ -174,7 +188,8 @@
           "settings": {
             "floor": "Light Herringbone",
             "place": "Kitchen",
-            "fallback": "tf-work-light-herringbone-kitchen.webp"
+            "fallback": "tf-work-light-herringbone-kitchen.webp",
+            "image": "shopify://shop_images/tf-work-light-herringbone-kitchen.webp"
           }
         },
         "grey-bedroom": {
@@ -182,7 +197,8 @@
           "settings": {
             "floor": "Plank",
             "place": "Bedroom",
-            "fallback": "tf-work-plank-grey-bedroom.webp"
+            "fallback": "tf-work-plank-grey-bedroom.webp",
+            "image": "shopify://shop_images/tf-work-plank-grey-bedroom.webp"
           }
         },
         "lounge-through": {
@@ -190,7 +206,8 @@
           "settings": {
             "floor": "One Floor",
             "place": "Lounge to Conservatory",
-            "fallback": "tf-work-lounge-through.webp"
+            "fallback": "tf-work-lounge-through.webp",
+            "image": "shopify://shop_images/tf-work-lounge-through.webp"
           }
         },
         "conservatory-detail": {
@@ -198,7 +215,8 @@
           "settings": {
             "floor": "Herringbone",
             "place": "Close Up",
-            "fallback": "tf-work-conservatory-floor.webp"
+            "fallback": "tf-work-conservatory-floor.webp",
+            "image": "shopify://shop_images/tf-work-conservatory-floor.webp"
           }
         }
       },

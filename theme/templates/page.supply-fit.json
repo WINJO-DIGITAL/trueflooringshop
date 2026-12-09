@@ -21,7 +21,8 @@
           "settings": {
             "floor": "Herringbone",
             "place": "Rich Oak Finish",
-            "fallback": "tf-work-herringbone-brown-doors.webp"
+            "fallback": "tf-work-herringbone-brown-doors.webp",
+            "image": "shopify://shop_images/tf-work-herringbone-brown-doors.webp"
           }
         },
         "light-hall-kitchen": {
@@ -29,7 +30,8 @@
           "settings": {
             "floor": "Light Herringbone",
             "place": "Hall to Kitchen",
-            "fallback": "tf-work-light-herringbone-hall-kitchen.webp"
+            "fallback": "tf-work-light-herringbone-hall-kitchen.webp",
+            "image": "shopify://shop_images/tf-work-light-herringbone-hall-kitchen.webp"
           }
         },
         "warm-hall": {
@@ -37,7 +39,8 @@
           "settings": {
             "floor": "Herringbone",
             "place": "Hall to Conservatory",
-            "fallback": "tf-work-herringbone-warm-hall.webp"
+            "fallback": "tf-work-herringbone-warm-hall.webp",
+            "image": "shopify://shop_images/tf-work-herringbone-warm-hall.webp"
           }
         },
         "light-doors": {
@@ -45,7 +48,8 @@
           "settings": {
             "floor": "Light Herringbone",
             "place": "Patio Doors",
-            "fallback": "tf-work-light-herringbone-doors.webp"
+            "fallback": "tf-work-light-herringbone-doors.webp",
+            "image": "shopify://shop_images/tf-work-light-herringbone-doors.webp"
           }
         }
       },
