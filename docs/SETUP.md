@@ -5,7 +5,7 @@ guide covers installing it and the store configuration that lives in the Shopify
 
 **Status:** the theme was linted and browser-tested locally, then uploaded as an **unpublished** theme ("True Fit
 Flooring") to the connected store, where the content below was loaded from the live site
-(https://true-fit-flooring.vercel.app): 3 metafield definitions, 8 products, the `range` collection, the `book` page
+(https://true-fit-flooring.vercel.app): 3 metafield definitions, 39 products, the `range` collection, the `book` page
 and a `true-fit-main` menu (the theme header uses it; the store's own `main-menu` is untouched). The theme has not been
 published. The privacy policy could not be set by the connector (missing `write_legal_policies` scope): paste
 `shopify-setup/privacy-policy.html` in Settings > Policies.
@@ -29,11 +29,12 @@ contents of `theme/` and use Add theme > Upload zip file.
 
 | # | Task | Where | Notes |
 |---|------|-------|-------|
-| 1 | Create metafield definitions | Settings > Custom data > Products, or run `shopify-setup/metafields-and-collection.graphql` steps 1a-1c | `custom.flooring_format`, `custom.colour_tone`, `custom.short_description`, all "Single line text". **Must exist before the CSV import**. |
-| 2 | Import the eight products | Products > Import > `shopify-setup/products.csv` | Images are fetched from `true-fit-flooring.vercel.app/looks/`, so import while that site is still live. See "Products cannot be bought" below. |
-| 3 | Create the `range` collection | Products > Collections > Create collection, **Automated**, condition *Product tag is equal to* `range`; title **Our Range**; handle `range` | Description text is in `shopify-setup/metafields-and-collection.graphql`. Or run step 2 of that file. |
-| 4 | Create the booking page | Online Store > Pages > Add page | Title **Book An Appointment**, handle `book`, theme template **page.book**. Leave the content empty (the form is the template). |
-| 5 | Main menu | Online Store > Navigation > Main menu | Range `/collections/range`; Book An Appointment `/pages/book`; Privacy Policy `/policies/privacy-policy`; Call 07396 984948 `tel:07396984948`. |
+| 1 | Create metafield definitions | Settings > Custom data > Products, or run `shopify-setup/metafields-and-collection.graphql` steps 1a-1c | `custom.flooring_format`, `custom.colour_tone`, `custom.short_description` ("Single line text") and `custom.specifications` ("Multi-line text"), steps 1a-1d. **Must exist before the CSV import**. |
+| 2 | Import the 39 products | Products > Import > `shopify-setup/products.csv` | Images are fetched from the supplier's image addresses (hot-linked). **Get the supplier's permission to use their photos, or download and upload your own copies**, because those links can change or be removed. See "Products cannot be bought" below. |
+| 3 | Create the `range` collection | Products > Collections > Create collection, **Automated**, condition *Product tag is equal to* `range`; title **Vinyl Flooring**; handle `range` | Description text is in `shopify-setup/metafields-and-collection.graphql`. Or run step 2 of that file. |
+| 3b | Create the `featured` collection | Same as above, condition tag `featured` | Feeds the four floors on the home page (step 3 of the graphql file). |
+| 4 | Create the pages | Online Store > Pages > Add page | Create three: **Book a Free Home Visit** (handle `book`, template **page.book**), **Supply & Fit** (handle `supply-fit`, template **page.supply-fit**), **Guides** (handle `guides`, template **page.guides**), and **Contact** (handle `contact`, template **page.contact**). Leave the content empty; the templates hold everything. |
+| 5 | Main menu | Online Store > Navigation > Main menu | Create a menu with handle `true-fit-nav` (the header uses it): Shop `/collections/range`, Supply & Fit `/pages/supply-fit`, Guides `/pages/guides`, Contact `/pages/contact`. Footer links: Privacy Policy `/policies/privacy-policy`. |
 | 6 | Privacy policy | Settings > Policies > Privacy policy | Paste `shopify-setup/privacy-policy.html` **after** completing section 4 below. |
 | 7 | Contact email | Settings > Notifications > Sender email, and Settings > General > Store contact email | Enquiries are delivered to the **store contact email**. Set this to the address that should receive them (the existing site lists Truefitflooring@proton.me). Send yourself a test enquiry. |
 | 8 | Home page SEO | Online Store > Preferences | Set the home page title and meta description. |
@@ -47,14 +48,18 @@ Theme settings > Logo overrides the bundled one.
 ## 3. Theme architecture
 
 * **Base:** Dawn, with its sections, snippets, cart and checkout left intact.
-* **New sections** (all editable in the theme editor, with bundled images as defaults): `tf-hero`, `tf-steps`
-  (blocks = steps), `tf-image-text`, `tf-booking-form`.
+* **New sections** (all editable in the theme editor, with bundled images as defaults): `tf-hero-jobs` (rotating real
+  jobs), `tf-usp` (trust strip), `tf-work-gallery` (Floors We've Fitted), `tf-range-picks` (home product row with
+  "Add to my looks"), `tf-tiles` (Shop by Floor, round colour swatches), `tf-book-box`, `tf-areas`, `tf-faq`
+  (also the Guides page), `tf-page-hero`, `tf-columns`, `tf-steps`, `tf-collection-filters` (floor and colour chips),
+  `tf-product-enquiry` (ask about this floor), `tf-booking-form`, `tf-contact-cards`. The 13 real job photos are
+  bundled as `tf-work-*.webp`. A phone-only "Book a Free Home Visit" bar is added in `layout/theme.liquid`.
 * **Reused Dawn sections:** `featured-collection` (homepage range grid), `main-collection-*`, `main-product`.
 * **New product blocks** (in `main-product`): *Flooring format and tone* and *Book a visit button*.
 * **New footer blocks:** *True Fit contact details* and *True Fit legal links*.
 * **New snippets:** `tf-head` (self-hosted Outfit/Fraunces fonts + brand CSS), `tf-image`, `tf-card-meta`,
   `tf-logo-fallback`.
-* **Templates:** `index.json`, `collection.json`, `product.json` rewritten; `page.book.json` added.
+* **Templates:** `index.json`, `collection.json`, `product.json`, `page.contact.json` rewritten; `page.book.json`, `page.supply-fit.json`, `page.guides.json` added.
 * **Settings:** Theme settings > *True Fit Flooring* (phone, email, staff sign-in URL, show cart icon, show prices).
   Brand colours are Dawn colour schemes 1-5.
 * **Edits to Dawn files** (small, search for `tf-`): `layout/theme.liquid`, `sections/header.liquid` (logo fallback),
@@ -121,3 +126,11 @@ independently of it.
   guaranteed to be repopulated; the template tries to refill all of them, but this was not verified on a live store.
 * **Facebook** link and **Staff Sign-In** URL are theme settings (see section 2).
 * **Cart icon** is hidden by default (Theme settings > True Fit Flooring > Show cart icon).
+
+## 7. What the Shopify version does not do (compared with the bespoke site)
+
+* **No live diary / slot picker.** Visit requests go in as an enquiry (day and time are a request), and you call to confirm.
+* **No online quote accept or deposit links, no quote builder, no staff portal, no basket or online buying.** The deposit route in section 5 (draft order with payment terms) replaces the bespoke quote link, once confirmed on your plan.
+* **"Saved floors" heart:** replaced by "Add to my looks" on the home row (up to 3, sent with the visit request).
+* Everything customers see (home, shop filters, product pages, Supply & Fit, Guides, Contact, Book) is mirrored.
+* **This preview was built without a live Shopify connection:** it was linted and rendered locally only. Nothing has been uploaded to a store or published.

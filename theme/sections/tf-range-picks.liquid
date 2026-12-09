@@ -1,26 +1,35 @@
-{{ 'tf-theme.css' | asset_url | stylesheet_tag }}
 <script src="{{ 'tf-looks.js' | asset_url }}" defer></script>
 
 <div class="tf-range color-{{ section.settings.color_scheme }} gradient" id="range-picks" data-tf-looks data-max="3">
   <div class="page-width">
     <div class="tf-range__head">
-      <h2 class="tf-range__title h1">{{ section.settings.heading | escape }}</h2>
+      <div class="tf-range__intro">
+        <div class="tf-heading">
+          <h2 class="tf-heading__title">{{ section.settings.heading | escape }}</h2>
+          <span class="tf-heading__rule" aria-hidden="true"></span>
+        </div>
+        {%- if section.settings.intro != blank -%}
+          <p class="tf-range__text">{{ section.settings.intro | escape }}</p>
+        {%- endif -%}
+      </div>
       {%- if section.settings.collection != blank -%}
-        <a class="tf-range__all" href="{{ section.settings.collection.url }}">{{ section.settings.browse_label | escape }}</a>
+        <a class="tf-range__all" href="{{ section.settings.collection.url }}">{{ section.settings.browse_label | escape }} <span aria-hidden="true">&rarr;</span></a>
       {%- endif -%}
     </div>
-    <ul class="tf-range__row" role="list">
+    <ul class="tf-range__grid" role="list">
       {%- for product in section.settings.collection.products limit: section.settings.limit -%}
         <li class="tf-range__item">
           <a class="tf-range__card" href="{{ product.url }}">
             <span class="tf-range__img">
               {%- if product.featured_image != blank -%}
-                {%- assign tf_alt = product.title | append: ' flooring' -%}{{ product.featured_image | image_url: width: 400 | image_tag: widths: '200, 300, 400', sizes: '(min-width: 990px) 150px, 40vw', alt: tf_alt, loading: 'lazy' }}
+                {%- assign tf_alt = product.title | append: ' flooring' -%}{{ product.featured_image | image_url: width: 600 | image_tag: widths: '300, 450, 600', sizes: '(min-width: 990px) 25vw, 50vw', alt: tf_alt, loading: 'lazy' }}
               {%- else -%}
                 <img src="{{ 'tf-look-' | append: product.handle | append: '.webp' | asset_url }}" alt="{{ product.title | escape }} flooring" width="400" height="400" loading="lazy">
               {%- endif -%}
             </span>
             <span class="tf-range__name">{{ product.title | escape }}</span>
+            {%- assign tf_size = product.metafields.custom.short_description.value -%}
+            {%- if tf_size != blank -%}<span class="tf-range__size">{{ tf_size | escape }}</span>{%- endif -%}
           </a>
           <button type="button" class="tf-range__pick" data-tf-pick="{{ product.title | escape }}" aria-pressed="false" hidden>Add to my looks</button>
         </li>
@@ -31,23 +40,24 @@
         <p class="tf-tray__label">Your looks</p>
         <p class="tf-tray__count"><span data-tf-count>0</span> of 3 for the visit<span data-tf-names></span></p>
       </div>
-      <a class="button tf-tray__cta" href="#booking">Book with these looks</a>
+      <a class="button tf-tray__cta" href="{{ routes.root_url }}pages/book">Book with these looks</a>
     </div>
   </div>
 </div>
 
 {% schema %}
 {
-  "name": "True Fit range and looks",
+  "name": "True Fit product row",
   "tag": "section",
   "class": "section",
   "settings": [
-    { "type": "text", "id": "heading", "label": "Heading", "default": "Range" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Click Vinyl Flooring" },
+    { "type": "text", "id": "intro", "label": "Sentence under the heading", "default": "Waterproof SPC click vinyl with the underlay already attached." },
     { "type": "collection", "id": "collection", "label": "Collection" },
-    { "type": "range", "id": "limit", "min": 2, "max": 12, "step": 1, "label": "Products to show", "default": 8 },
-    { "type": "text", "id": "browse_label", "label": "Link text", "default": "Browse All" },
+    { "type": "range", "id": "limit", "min": 2, "max": 12, "step": 2, "label": "Products to show", "default": 4 },
+    { "type": "text", "id": "browse_label", "label": "Link text", "default": "Shop Vinyl" },
     { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" }
   ],
-  "presets": [{ "name": "True Fit range and looks" }]
+  "presets": [{ "name": "True Fit product row" }]
 }
 {% endschema %}

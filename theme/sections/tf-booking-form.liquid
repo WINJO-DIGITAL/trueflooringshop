@@ -62,18 +62,6 @@
           <input type="hidden" name="contact[Enquiry type]" value="True Fit Flooring booking enquiry">
 
           <div class="tf-form__grid">
-            <fieldset class="tf-field tf-field--wide tf-start">
-              <legend class="tf-field__label">Get started</legend>
-              <div class="tf-start__opts">
-                <label class="tf-start__opt"><input type="radio" name="contact[Get started]" value="I have my floor already" data-tf-start="have"><span>I Have My Floor Already</span></label>
-                <label class="tf-start__opt"><input type="radio" name="contact[Get started]" value="I need my flooring" data-tf-start="need" checked><span>I Need My Flooring</span></label>
-              </div>
-              <p class="tf-field__hint" data-tf-start-hint="have" hidden>We fit the floor you already have. Tell us what it is and where it goes.</p>
-              <p class="tf-field__hint" data-tf-start-hint="need">We help you choose, supply and fit it. Pick looks from the range or tell us what you want.</p>
-              <p class="tf-field__hint" id="TfBooking-looks-note" hidden></p>
-              <input type="hidden" id="TfBooking-looks" name="contact[Looks for the visit]" value="">
-            </fieldset>
-
             <div class="tf-field tf-field--wide">
               <label class="tf-field__label" for="TfBooking-name">Your name <span class="tf-field__req" aria-hidden="true">*</span></label>
               <input class="field__input" type="text" id="TfBooking-name" name="contact[name]" value="{{ form.name }}" autocomplete="name" required aria-required="true" aria-describedby="TfBooking-name-error">
@@ -92,40 +80,14 @@
               <p class="tf-field__error" id="TfBooking-email-error" hidden></p>
             </div>
 
-            <div class="tf-field">
+            <div class="tf-field tf-field--wide">
               <label class="tf-field__label" for="TfBooking-postcode">Postcode <span class="tf-field__req" aria-hidden="true">*</span></label>
               <input class="field__input" type="text" id="TfBooking-postcode" name="contact[Postcode]" value="{{ form['Postcode'] }}" autocomplete="postal-code" autocapitalize="characters" required aria-required="true" aria-describedby="TfBooking-postcode-error">
               <p class="tf-field__error" id="TfBooking-postcode-error" hidden></p>
             </div>
 
-            <div class="tf-field">
-              <label class="tf-field__label" for="TfBooking-address">Address <span class="tf-field__opt">(optional)</span></label>
-              <input class="field__input" type="text" id="TfBooking-address" name="contact[Address]" value="{{ form['Address'] }}" autocomplete="street-address" aria-describedby="TfBooking-address-hint">
-              <p class="tf-field__hint" id="TfBooking-address-hint">Only if the postcode is not enough.</p>
-            </div>
-
-            <div class="tf-field">
-              <label class="tf-field__label" for="TfBooking-flooring">Type of flooring or work <span class="tf-field__req" aria-hidden="true">*</span></label>
-              <input class="field__input" type="text" id="TfBooking-flooring" name="contact[Type of flooring or work]" value="{{ form['Type of flooring or work'] }}" required aria-required="true" aria-describedby="TfBooking-flooring-hint TfBooking-flooring-error">
-              <p class="tf-field__hint" id="TfBooking-flooring-hint">In your own words. For example, what you want fitted or replaced.</p>
-              <p class="tf-field__error" id="TfBooking-flooring-error" hidden></p>
-            </div>
-
-            <div class="tf-field">
-              <label class="tf-field__label" for="TfBooking-rooms">Rooms or areas <span class="tf-field__req" aria-hidden="true">*</span></label>
-              <input class="field__input" type="text" id="TfBooking-rooms" name="contact[Rooms or areas]" value="{{ form['Rooms or areas'] }}" placeholder="Hall and lounge" required aria-required="true" aria-describedby="TfBooking-rooms-error">
-              <p class="tf-field__error" id="TfBooking-rooms-error" hidden></p>
-            </div>
-
-            <div class="tf-field tf-field--wide">
-              <label class="tf-field__label" for="TfBooking-body">Brief description <span class="tf-field__req" aria-hidden="true">*</span></label>
-              <textarea class="text-area field__input" id="TfBooking-body" name="contact[body]" rows="3" required aria-required="true" placeholder="What needs doing, and anything we should know before a visit." aria-describedby="TfBooking-body-error">{{ form.body }}</textarea>
-              <p class="tf-field__error" id="TfBooking-body-error" hidden></p>
-            </div>
-
             <fieldset class="tf-field tf-field--wide tf-appt">
-              <legend class="tf-field__label">Appointment</legend>
-              <p class="tf-field__hint">Choose a day and a time. UK time. This is a request, and we will call to confirm it.</p>
+              <legend class="tf-field__label">Pick a day and time <span class="tf-field__opt">(optional)</span></legend>
               <div class="tf-appt__row">
                 <div>
                   <label class="tf-field__label" for="TfBooking-day">Day</label>
@@ -139,46 +101,68 @@
                   </select>
                 </div>
               </div>
+              <p class="tf-field__hint">UK time. This is a request, and we will call to confirm it.</p>
             </fieldset>
 
-            <div class="tf-field">
-              <label class="tf-field__label" for="TfBooking-contact">Preferred contact</label>
-              <select class="field__input" id="TfBooking-contact" name="contact[Preferred contact]">
-                <option value="Phone">Phone</option>
-                <option value="Email">Email</option>
-                <option value="Either">Either</option>
-              </select>
+            <fieldset class="tf-field tf-field--wide tf-start">
+              <legend class="visually-hidden">Do you have your floor already?</legend>
+              <div class="tf-start__opts">
+                <label class="tf-start__opt"><input type="radio" name="contact[Get started]" value="I need my flooring" data-tf-start="need" checked><span>I Need My Flooring</span></label>
+                <label class="tf-start__opt"><input type="radio" name="contact[Get started]" value="I have my floor already" data-tf-start="have"><span>I Have My Floor</span></label>
+              </div>
+              <p class="tf-field__hint" id="TfBooking-looks-note" hidden></p>
+              <input type="hidden" id="TfBooking-looks" name="contact[Looks for the visit]" value="">
+            </fieldset>
+
+            <div class="tf-field tf-field--wide">
+              <label class="tf-field__label" for="TfBooking-body">What needs doing? <span class="tf-field__req" aria-hidden="true">*</span></label>
+              <textarea class="text-area field__input" id="TfBooking-body" name="contact[body]" rows="3" required aria-required="true" placeholder="e.g. New LVT for the hall and kitchen" aria-describedby="TfBooking-body-error">{{ form.body }}</textarea>
+              <p class="tf-field__error" id="TfBooking-body-error" hidden></p>
             </div>
 
-            <div class="tf-field">
-              <span class="tf-field__label">Photos <span class="tf-field__opt">(optional)</span></span>
-              <p class="tf-field__hint">{% if settings.tf_email != blank %}After sending, email up to 3 photos to <a href="mailto:{{ settings.tf_email }}">{{ settings.tf_email }}</a> and we will keep them with your enquiry.{% else %}Email up to 3 photos after sending and we will keep them with your enquiry.{% endif %}</p>
-            </div>
+            <details class="tf-field tf-field--wide tf-more">
+              <summary>Add photos or more detail (optional)</summary>
+              <div class="tf-more__grid">
+                <div class="tf-field">
+                  <label class="tf-field__label" for="TfBooking-address">Address</label>
+                  <input class="field__input" type="text" id="TfBooking-address" name="contact[Address]" value="{{ form['Address'] }}" autocomplete="street-address">
+                </div>
+                <div class="tf-field">
+                  <label class="tf-field__label" for="TfBooking-rooms">Rooms or areas</label>
+                  <input class="field__input" type="text" id="TfBooking-rooms" name="contact[Rooms or areas]" value="{{ form['Rooms or areas'] }}" placeholder="Hall and lounge">
+                </div>
+                <div class="tf-field">
+                  <label class="tf-field__label" for="TfBooking-contact">Best way to reach you</label>
+                  <select class="field__input" id="TfBooking-contact" name="contact[Preferred contact]">
+                    <option value="Phone">Phone</option>
+                    <option value="Email">Email</option>
+                    <option value="Either">Either</option>
+                  </select>
+                </div>
+                <p class="tf-field__hint">{% if settings.tf_email != blank %}Email up to 3 photos to <a href="mailto:{{ settings.tf_email }}">{{ settings.tf_email }}</a> after sending and we will keep them with your enquiry.{% else %}Email up to 3 photos after sending and we will keep them with your enquiry.{% endif %}</p>
+              </div>
+            </details>
 
             <div class="tf-field tf-field--wide">
               <label class="tf-choice tf-choice--consent" for="TfBooking-consent">
                 <input type="checkbox" id="TfBooking-consent" name="contact[Consent]" value="Agreed" required aria-required="true" aria-describedby="TfBooking-consent-error">
-                <span>I agree that True Fit Flooring can use these details to reply to this enquiry, arrange a visit and prepare a quote. See the <a href="{{ tf_privacy_url }}">privacy policy</a>.</span>
+                <span>I agree True Fit Flooring can contact me about this visit. <a href="{{ tf_privacy_url }}">Privacy Policy</a>.</span>
               </label>
               <p class="tf-field__error" id="TfBooking-consent-error" hidden></p>
             </div>
           </div>
 
-          <button type="submit" class="button tf-form__submit">Book An Appointment</button>
+          <button type="submit" class="button tf-form__submit">{{ section.settings.button_label | escape }}</button>
       {%- endif -%}
       {%- endform -%}
     </div>
 
-    {%- if section.settings.aside_heading != blank or section.settings.aside_text != blank -%}
-      <aside class="tf-booking__aside" aria-label="About our quotes">
-        {%- if section.settings.aside_heading != blank -%}
-          <h2 class="tf-booking__aside-title h3">{{ section.settings.aside_heading | escape }}</h2>
-        {%- endif -%}
-        {%- if section.settings.aside_text != blank -%}
-          <div class="rte">{{ section.settings.aside_text }}</div>
-        {%- endif -%}
-      </aside>
-    {%- endif -%}
+    <aside class="tf-booking__aside" aria-label="Prefer to talk">
+      <p class="tf-booking__aside-title">{{ section.settings.aside_heading | escape }}</p>
+      {%- if tf_phone_tel != blank -%}
+        <a class="tf-booking__call" href="tel:{{ tf_phone_tel | escape }}"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></svg>{{ tf_phone_display | escape }}</a>
+      {%- endif -%}
+    </aside>
   </div>
 </div>
 
@@ -194,13 +178,13 @@
       "type": "text",
       "id": "heading",
       "label": "Heading",
-      "default": "Book a free visit"
+      "default": "Book a Free Home Visit"
     },
     {
       "type": "textarea",
       "id": "intro",
       "label": "Introduction",
-      "default": "Name, phone, postcode and what needs doing."
+      "default": "We measure, check the subfloor and give you a written quote."
     },
     {
       "type": "textarea",
@@ -210,15 +194,15 @@
     },
     {
       "type": "text",
-      "id": "aside_heading",
-      "label": "Side note heading",
-      "default": "Honest, simple quotes"
+      "id": "button_label",
+      "label": "Button text",
+      "default": "Book My Free Visit"
     },
     {
-      "type": "richtext",
-      "id": "aside_text",
-      "label": "Side note text",
-      "default": "<p>Every quote is itemised, with VAT shown only if we are registered.</p>"
+      "type": "text",
+      "id": "aside_heading",
+      "label": "Phone box heading",
+      "default": "Prefer to Talk?"
     },
     {
       "type": "color_scheme",

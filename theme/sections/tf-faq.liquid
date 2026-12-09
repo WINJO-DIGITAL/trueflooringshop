@@ -1,0 +1,80 @@
+<div class="tf-faq color-{{ section.settings.color_scheme }} gradient">
+  <div class="page-width tf-faq__wrap">
+    {%- if section.settings.heading != blank -%}
+      <div class="tf-heading">
+        {%- if request.page_type == 'page' and section.settings.page_title -%}
+          <h1 class="tf-heading__title tf-heading__title--page">{{ section.settings.heading | escape }}</h1>
+        {%- else -%}
+          <h2 class="tf-heading__title">{{ section.settings.heading | escape }}</h2>
+        {%- endif -%}
+        <span class="tf-heading__rule" aria-hidden="true"></span>
+      </div>
+    {%- endif -%}
+    {%- if section.settings.intro != blank -%}
+      <p class="tf-faq__intro">{{ section.settings.intro | escape }}</p>
+    {%- endif -%}
+    {% comment %}theme-check-disable UnclosedHTMLElement{% endcomment %}
+    {%- liquid
+      assign tf_open = false
+      assign tf_group_size = 'h2'
+      if section.settings.heading != blank
+        assign tf_group_size = 'h3'
+      endif
+    -%}
+    {%- for block in section.blocks -%}
+      {%- if block.type == 'group' -%}
+        {%- if tf_open -%}</div>{%- assign tf_open = false -%}{%- endif -%}
+        <div class="tf-faq__group-head" {{ block.shopify_attributes }}>
+          <{{ tf_group_size }} class="tf-faq__group">{{ block.settings.title | escape }}</{{ tf_group_size }}>
+          {%- if block.settings.intro != blank -%}<p class="tf-faq__group-intro">{{ block.settings.intro | escape }}</p>{%- endif -%}
+        </div>
+      {%- else -%}
+        {%- unless tf_open -%}<div class="tf-faq__list">{%- assign tf_open = true -%}{%- endunless -%}
+        <details class="tf-faq__item" {{ block.shopify_attributes }}>
+          <summary class="tf-faq__q"><span>{{ block.settings.question | escape }}</span><span class="tf-faq__plus" aria-hidden="true">+</span></summary>
+          <div class="tf-faq__a rte">{{ block.settings.answer }}</div>
+        </details>
+      {%- endif -%}
+    {%- endfor -%}
+    {%- if tf_open -%}</div>{%- endif -%}
+    {% comment %}theme-check-enable UnclosedHTMLElement{% endcomment %}
+    {%- if section.settings.link_label != blank -%}
+      <a class="tf-faq__more" href="{{ section.settings.link_url | default: routes.root_url }}">{{ section.settings.link_label | escape }} <span aria-hidden="true">&rarr;</span></a>
+    {%- endif -%}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "True Fit questions",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Common Questions" },
+    { "type": "checkbox", "id": "page_title", "label": "Use as the page title (h1) on a page", "default": false },
+    { "type": "textarea", "id": "intro", "label": "Sentence under the heading" },
+    { "type": "text", "id": "link_label", "label": "Link text at the bottom" },
+    { "type": "url", "id": "link_url", "label": "Link at the bottom" },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" }
+  ],
+  "blocks": [
+    {
+      "type": "group",
+      "name": "Group heading",
+      "settings": [
+        { "type": "text", "id": "title", "label": "Heading", "default": "Choosing Your Floor" },
+        { "type": "textarea", "id": "intro", "label": "Sentence under the heading" }
+      ]
+    },
+    {
+      "type": "faq",
+      "name": "Question",
+      "settings": [
+        { "type": "text", "id": "question", "label": "Question", "default": "What is LVT Flooring?" },
+        { "type": "richtext", "id": "answer", "label": "Answer", "default": "<p>Write the answer here.</p>" }
+      ]
+    }
+  ],
+  "presets": [{ "name": "True Fit questions", "blocks": [{ "type": "faq" }, { "type": "faq" }] }]
+}
+{% endschema %}

@@ -1,0 +1,78 @@
+{%- liquid
+  assign tf_count = section.blocks.size
+-%}
+<div class="tf-gallery color-{{ section.settings.color_scheme }} gradient" data-tf-gallery>
+  <div class="page-width tf-gallery__wrap">
+    <div class="tf-heading">
+      <h2 class="tf-heading__title"{% if section.settings.anchor != blank %} id="{{ section.settings.anchor | escape }}"{% endif %}>{{ section.settings.heading | escape }}</h2>
+      <span class="tf-heading__rule" aria-hidden="true"></span>
+    </div>
+    {%- if tf_count > 0 -%}
+      <div class="tf-gallery__frame">
+        <ul class="tf-gallery__list" role="list" data-tf-gallery-list aria-label="Photos of floors we have fitted. Swipe sideways to see more.">
+          {%- for block in section.blocks -%}
+            {%- liquid
+              assign tf_alt = block.settings.alt
+              if tf_alt == blank
+                assign tf_alt = block.settings.floor | append: ', ' | append: block.settings.place
+              endif
+              assign tf_loading = 'lazy'
+              if forloop.first
+                assign tf_loading = 'eager'
+              endif
+            -%}
+            <li class="tf-gallery__slide" data-tf-slide {{ block.shopify_attributes }}>
+              <div class="tf-gallery__photo">
+                {%- render 'tf-image', image: block.settings.image, fallback: block.settings.fallback, fallback_width: 1200, fallback_height: 1200, alt: tf_alt, sizes: '(min-width: 750px) 44vw, 84vw', loading: tf_loading, class: 'tf-gallery__img' -%}
+              </div>
+              <p class="tf-gallery__caption">
+                <span class="tf-gallery__floor">{{ block.settings.floor | escape }}</span>
+                <span class="tf-gallery__room">{{ block.settings.place | escape }}</span>
+              </p>
+            </li>
+          {%- endfor -%}
+        </ul>
+        {%- if tf_count > 1 -%}
+          <button type="button" class="tf-gallery__arrow tf-gallery__arrow--prev" data-tf-prev aria-label="Previous photo" disabled><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M15 5l-7 7 7 7"/></svg></button>
+          <button type="button" class="tf-gallery__arrow tf-gallery__arrow--next" data-tf-next aria-label="Next photo"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg></button>
+        {%- endif -%}
+      </div>
+      {%- if tf_count > 1 -%}
+        <p class="visually-hidden" aria-live="polite" data-tf-live></p>
+        <div class="tf-gallery__dots" aria-hidden="true">
+          {%- for block in section.blocks -%}
+            <button type="button" class="tf-gallery__dot{% if forloop.first %} is-current{% endif %}" data-tf-dot tabindex="-1"><span></span></button>
+          {%- endfor -%}
+        </div>
+      {%- endif -%}
+    {%- endif -%}
+  </div>
+</div>
+<script src="{{ 'tf-gallery.js' | asset_url }}" defer></script>
+
+{% schema %}
+{
+  "name": "True Fit job gallery",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Floors We’ve Fitted" },
+    { "type": "text", "id": "anchor", "label": "Link anchor (id)", "default": "recent-fits" },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" }
+  ],
+  "blocks": [
+    {
+      "type": "photo",
+      "name": "Photo",
+      "settings": [
+        { "type": "text", "id": "floor", "label": "Floor (small label)", "default": "Herringbone" },
+        { "type": "text", "id": "place", "label": "Room (caption)", "default": "Hall" },
+        { "type": "text", "id": "alt", "label": "Describe the photo (for screen readers)" },
+        { "type": "image_picker", "id": "image", "label": "Photo" },
+        { "type": "text", "id": "fallback", "label": "Bundled image file", "info": "Used only when no photo is chosen." }
+      ]
+    }
+  ],
+  "presets": [{ "name": "True Fit job gallery", "blocks": [{ "type": "photo" }] }]
+}
+{% endschema %}

@@ -58,7 +58,7 @@
     }
   };
 
-  var order = ['name', 'phone', 'email', 'postcode', 'flooring', 'rooms', 'body', 'consent'];
+  var order = ['name', 'phone', 'email', 'postcode', 'body', 'consent'];
   var labels = {
     name: 'Name',
     phone: 'Phone',
@@ -66,7 +66,7 @@
     postcode: 'Postcode',
     flooring: 'Type of flooring or work',
     rooms: 'Rooms or areas',
-    body: 'Brief description',
+    body: 'What needs doing',
     consent: 'Consent'
   };
 
@@ -146,8 +146,8 @@
     var flooring = new URLSearchParams(window.location.search).get('flooring');
     if (flooring) {
       flooring = flooring.replace(/\s+/g, ' ').trim().slice(0, 100);
-      var typeField = field('flooring');
-      if (typeField && !typeField.value.trim() && flooring) typeField.value = flooring;
+      var typeField = field('body');
+      if (typeField && !typeField.value.trim() && flooring) typeField.value = 'Interested in ' + flooring + '.';
     }
   } catch (e) {
     /* URLSearchParams unavailable: leave the form as it is. */

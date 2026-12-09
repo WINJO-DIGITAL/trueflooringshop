@@ -8,6 +8,14 @@
         "color_scheme": "scheme-1"
       }
     },
+    "filters": {
+      "type": "tf-collection-filters",
+      "settings": {
+        "floor_tags": "Herringbone, Straight Plank, Duratek",
+        "colour_tags": "Light, Warm, Grey, Dark",
+        "color_scheme": "scheme-1"
+      }
+    },
     "product-grid": {
       "type": "main-collection-product-grid",
       "settings": {
@@ -31,6 +39,7 @@
   },
   "order": [
     "banner",
+    "filters",
     "product-grid"
   ]
 }

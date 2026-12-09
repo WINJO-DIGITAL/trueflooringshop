@@ -1,0 +1,25 @@
+<div class="tf-areas color-{{ section.settings.color_scheme }} gradient" id="areas-we-cover">
+  <div class="page-width">
+    <div class="tf-heading">
+      <h2 class="tf-heading__title">{{ section.settings.heading | escape }}</h2>
+      <span class="tf-heading__rule" aria-hidden="true"></span>
+    </div>
+    <p class="tf-areas__lead">{{ section.settings.intro | escape }}</p>
+    <p class="tf-areas__towns">{{ section.settings.towns | escape }}</p>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "True Fit areas we cover",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Areas We Cover" },
+    { "type": "text", "id": "intro", "label": "Sentence before the list", "default": "We supply and fit click vinyl and SPC flooring across Blackpool and the Fylde Coast, including:" },
+    { "type": "textarea", "id": "towns", "label": "Towns", "default": "Blackpool, Bispham, Marton, Lytham, St Annes, Fleetwood, Cleveleys, Thornton, Poulton-le-Fylde, Carleton, Staining, Kirkham, Wesham, Freckleton, Warton, Wrea Green, Elswick, Great Eccleston, Singleton, Hambleton, Preesall, Knott End-on-Sea." },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" }
+  ],
+  "presets": [{ "name": "True Fit areas we cover" }]
+}
+{% endschema %}

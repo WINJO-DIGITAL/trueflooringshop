@@ -1,25 +1,41 @@
 {
   "sections": {
-    "main": {
-      "type": "main-page",
+    "hero": {
+      "type": "tf-page-hero",
       "settings": {
-        "padding_top": 36,
-        "padding_bottom": 36
+        "eyebrow": "Contact",
+        "heading": "Ask a Question or Get a Quote",
+        "text": "Tell us about the room and we will come back to you.",
+        "button_label": "Book a Free Home Visit",
+        "button_url": "/pages/book",
+        "color_scheme": "scheme-3"
       }
     },
     "form": {
       "type": "contact-form",
       "settings": {
         "heading": "",
-        "heading_size": "h1",
+        "heading_size": "h2",
         "color_scheme": "scheme-1",
         "padding_top": 36,
         "padding_bottom": 36
       }
+    },
+    "cards": {
+      "type": "tf-contact-cards",
+      "settings": {
+        "heading": "Get in touch",
+        "instagram_name": "Truefitflooring1969",
+        "facebook_name": "True Fit Flooring",
+        "color_scheme": "scheme-1",
+        "padding_top": 48,
+        "padding_bottom": 48
+      }
     }
   },
   "order": [
-    "main",
-    "form"
+    "hero",
+    "form",
+    "cards"
   ]
 }

@@ -1,9 +1,459 @@
-Handle,Title,Body (HTML),Vendor,Type,Tags,Published,Option1 Name,Option1 Value,Variant Grams,Variant Inventory Tracker,Variant Inventory Qty,Variant Inventory Policy,Variant Fulfillment Service,Variant Price,Variant Requires Shipping,Variant Taxable,Image Src,Image Position,Image Alt Text,SEO Title,SEO Description,Status,Flooring format (product.metafields.custom.flooring_format),Colour tone (product.metafields.custom.colour_tone),Short description (product.metafields.custom.short_description)
-pale-oak,Pale Oak,"<p>A light oak plank. Useful when a hall or bedroom needs to feel brighter.</p><p>Often talked about for hall, bedroom, living room. True Fit confirms what can be fitted, and the price, on a visit. Nothing here is a quote.</p>",True Fit Flooring,Flooring,"range, Straight Plank, Light",TRUE,Title,Default Title,0,shopify,0,deny,manual,0.00,FALSE,TRUE,https://true-fit-flooring.vercel.app/looks/pale-oak.webp,1,Pale Oak straight plank flooring,Pale Oak · True Fit Flooring,A light oak plank. Useful when a hall or bedroom needs to feel brighter.,active,Straight Plank,Light,A light oak plank. Useful when a hall or bedroom needs to feel brighter.
-natural-oak,Natural Oak,"<p>A familiar light oak, a bit warmer than the pale one.</p><p>Often talked about for living room, hall, bedroom. True Fit confirms what can be fitted, and the price, on a visit. Nothing here is a quote.</p>",True Fit Flooring,Flooring,"range, Straight Plank, Light",TRUE,Title,Default Title,0,shopify,0,deny,manual,0.00,FALSE,TRUE,https://true-fit-flooring.vercel.app/looks/natural-oak.webp,1,Natural Oak straight plank flooring,Natural Oak · True Fit Flooring,"A familiar light oak, a bit warmer than the pale one.",active,Straight Plank,Light,"A familiar light oak, a bit warmer than the pale one."
-honey-oak,Honey Oak,"<p>A golden oak plank for rooms that should feel warmer.</p><p>Often talked about for living room, bedroom. True Fit confirms what can be fitted, and the price, on a visit. Nothing here is a quote.</p>",True Fit Flooring,Flooring,"range, Straight Plank, Warm",TRUE,Title,Default Title,0,shopify,0,deny,manual,0.00,FALSE,TRUE,https://true-fit-flooring.vercel.app/looks/honey-oak.webp,1,Honey Oak straight plank flooring,Honey Oak · True Fit Flooring,A golden oak plank for rooms that should feel warmer.,active,Straight Plank,Warm,A golden oak plank for rooms that should feel warmer.
-smoked-oak,Smoked Oak,"<p>A dark oak plank. It shows dust more, and it grounds a larger room.</p><p>Often talked about for living room, bedroom. True Fit confirms what can be fitted, and the price, on a visit. Nothing here is a quote.</p>",True Fit Flooring,Flooring,"range, Straight Plank, Dark",TRUE,Title,Default Title,0,shopify,0,deny,manual,0.00,FALSE,TRUE,https://true-fit-flooring.vercel.app/looks/smoked-oak.webp,1,Smoked Oak straight plank flooring,Smoked Oak · True Fit Flooring,"A dark oak plank. It shows dust more, and it grounds a larger room.",active,Straight Plank,Dark,"A dark oak plank. It shows dust more, and it grounds a larger room."
-greige-oak,Greige Oak,"<p>A grey-beige oak. Quieter than a yellow oak, warmer than a cool grey.</p><p>Often talked about for bedroom, living room, hall. True Fit confirms what can be fitted, and the price, on a visit. Nothing here is a quote.</p>",True Fit Flooring,Flooring,"range, Straight Plank, Grey",TRUE,Title,Default Title,0,shopify,0,deny,manual,0.00,FALSE,TRUE,https://true-fit-flooring.vercel.app/looks/greige-oak.webp,1,Greige Oak straight plank flooring,Greige Oak · True Fit Flooring,"A grey-beige oak. Quieter than a yellow oak, warmer than a cool grey.",active,Straight Plank,Grey,"A grey-beige oak. Quieter than a yellow oak, warmer than a cool grey."
-slate-grey,Slate Grey,"<p>A cool grey plank. Often chosen when the kitchen already has grey cabinets.</p><p>Often talked about for kitchen, hall, living room. True Fit confirms what can be fitted, and the price, on a visit. Nothing here is a quote.</p>",True Fit Flooring,Flooring,"range, Straight Plank, Grey",TRUE,Title,Default Title,0,shopify,0,deny,manual,0.00,FALSE,TRUE,https://true-fit-flooring.vercel.app/looks/slate-grey.webp,1,Slate Grey straight plank flooring,Slate Grey · True Fit Flooring,A cool grey plank. Often chosen when the kitchen already has grey cabinets.,active,Straight Plank,Grey,A cool grey plank. Often chosen when the kitchen already has grey cabinets.
-honey-herringbone,Honey Herringbone,"<p>A warm herringbone. More cuts and more fitting time than a straight lay.</p><p>Often talked about for hall, living room. True Fit confirms what can be fitted, and the price, on a visit. Nothing here is a quote.</p>",True Fit Flooring,Flooring,"range, Herringbone, Warm",TRUE,Title,Default Title,0,shopify,0,deny,manual,0.00,FALSE,TRUE,https://true-fit-flooring.vercel.app/looks/honey-herringbone.webp,1,Honey Herringbone herringbone flooring,Honey Herringbone · True Fit Flooring,A warm herringbone. More cuts and more fitting time than a straight lay.,active,Herringbone,Warm,A warm herringbone. More cuts and more fitting time than a straight lay.
-grey-herringbone,Grey Herringbone,"<p>A grey herringbone. The pattern reads clearly in a kitchen or hall.</p><p>Often talked about for kitchen, hall, living room. True Fit confirms what can be fitted, and the price, on a visit. Nothing here is a quote.</p>",True Fit Flooring,Flooring,"range, Herringbone, Grey",TRUE,Title,Default Title,0,shopify,0,deny,manual,0.00,FALSE,TRUE,https://true-fit-flooring.vercel.app/looks/grey-herringbone.webp,1,Grey Herringbone herringbone flooring,Grey Herringbone · True Fit Flooring,A grey herringbone. The pattern reads clearly in a kitchen or hall.,active,Herringbone,Grey,A grey herringbone. The pattern reads clearly in a kitchen or hall.
+Handle,Title,Body (HTML),Vendor,Type,Tags,Published,Option1 Name,Option1 Value,Variant Grams,Variant Inventory Tracker,Variant Inventory Qty,Variant Inventory Policy,Variant Fulfillment Service,Variant Price,Variant Requires Shipping,Variant Taxable,Image Src,Image Position,Image Alt Text,SEO Title,SEO Description,Status,Flooring format (product.metafields.custom.flooring_format),Colour tone (product.metafields.custom.colour_tone),Short description (product.metafields.custom.short_description),Specifications (product.metafields.custom.specifications)
+hawkshead-oak,Hawkshead Oak,"<p>Hawkshead Oak is a Duratek rigid-core SPC click vinyl floor. The underlay is already attached to the back, and the planks click together. Each one is 181 × 1219 mm, 5 mm thick.</p>",True Fit Flooring,Flooring,"range, Straight Plank, Duratek, featured",TRUE,Title,Default Title,0,shopify,0,deny,manual,0.00,FALSE,TRUE,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Hawkshead_Oak_Luxury_Click_Vinyl_Flooring_5mm_Lifestyle_Updated.png?v=1781641423,1,Hawkshead Oak golden-brown click vinyl flooring with dark grain and muddy pawprints in a kitchen,Hawkshead Oak · True Fit Flooring,Hawkshead Oak is a Duratek rigid-core SPC click vinyl floor.,active,Straight Plank,,181 × 1219 mm · 5 mm,"Pattern: Straight plank
+Plank size: 181 × 1219 mm
+Thickness: 5 mm
+Wear layer: 0.55 mm
+Core: Waterproof rigid SPC
+Surface: Scratch Shield protection
+Fitting: Click-lock, fitted as a floating floor
+Underlay: Attached to the back
+Click system: Unilin"
+hawkshead-oak,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Hawkshead_Kitchen.png?v=1780240104,2,Hawkshead Oak warm brown click vinyl planks with varied grain and dark knots in a kitchen,,,,,,,
+hawkshead-oak,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Hawkshead_Oak_Real_Homes.png?v=1781641950,3,Hawkshead Oak warm brown click vinyl flooring with rustic oak grain beside a grey sofa,,,,,,,
+hawkshead-oak,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Hawkshead_Oak_Swatch.png?v=1780293050,4,"Hawkshead Oak click vinyl close-up showing rich golden-brown tones, long grain and dark knots",,,,,,,
+keswick-oak,Keswick Oak,"<p>Keswick Oak is a Duratek rigid-core SPC click vinyl floor. The underlay is already attached to the back, and the planks click together. Each one is 181 × 1219 mm, 5 mm thick.</p>",True Fit Flooring,Flooring,"range, Straight Plank, Duratek, featured",TRUE,Title,Default Title,0,shopify,0,deny,manual,0.00,FALSE,TRUE,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Keswick_Oak_Kids.png?v=1777495045,1,Keswick Oak pale honey-beige click vinyl planks with fine grain in a children's playroom,Keswick Oak · True Fit Flooring,Keswick Oak is a Duratek rigid-core SPC click vinyl floor.,active,Straight Plank,,181 × 1219 mm · 5 mm,"Pattern: Straight plank
+Plank size: 181 × 1219 mm
+Thickness: 5 mm
+Wear layer: 0.55 mm
+Core: Waterproof rigid SPC
+Surface: Scratch Shield protection
+Fitting: Click-lock, fitted as a floating floor
+Underlay: Attached to the back
+Click system: Unilin"
+keswick-oak,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Keswick_Oak_Kitchen.png?v=1777495044,2,Keswick Oak light golden-beige click vinyl flooring with subtle knots in a sage green kitchen,,,,,,,
+keswick-oak,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Keswick_Oak_Bathroom.png?v=1777495045,3,Keswick Oak pale golden click vinyl planks with oak-effect grain in a green-tiled bathroom,,,,,,,
+keswick-oak,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Keswick_Oak.png?v=1781645334,4,Keswick Oak light honey-brown click vinyl flooring with fine grain in a kitchen,,,,,,,
+keswick-oak,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Keswick_Oak_Real_Homes_1.jpg?v=1784659001,5,Keswick Oak warm beige-brown click vinyl planks with subtle grain in a shower room,,,,,,,
+keswick-oak,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Keswick_Oak_Real_Homes_2.jpg?v=1784659001,6,Keswick Oak light brown click vinyl flooring with varied oak grain beside a shower enclosure,,,,,,,
+keswick-oak,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Keswick_Oak_4.jpg?v=1790684910,7,Keswick Oak pale beige-brown click vinyl close-up showing flowing oak grain beside kitchen units,,,,,,,
+keswick-oak,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Keswick_Oak_7.jpg?v=1790684910,8,Keswick Oak light beige click vinyl flooring close-up showing oak grain around a kitchen island,,,,,,,
+cartmel-oak,Cartmel Oak,"<p>Cartmel Oak is a Duratek rigid-core SPC click vinyl floor. The underlay is already attached to the back, and the planks click together. Each one is 181 × 1219 mm, 5 mm thick.</p>",True Fit Flooring,Flooring,"range, Straight Plank, Duratek",TRUE,Title,Default Title,0,shopify,0,deny,manual,0.00,FALSE,TRUE,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Cartmel_Oak_Luxury_Click_Vinyl_Flooring_5mm_new_bathroom_set.png?v=1788464139,1,Cartmel Oak pale beige-grey click vinyl flooring with darker grain in a compact bathroom,Cartmel Oak · True Fit Flooring,Cartmel Oak is a Duratek rigid-core SPC click vinyl floor.,active,Straight Plank,,181 × 1219 mm · 5 mm,"Pattern: Straight plank
+Plank size: 181 × 1219 mm
+Thickness: 5 mm
+Wear layer: 0.55 mm
+Core: Waterproof rigid SPC
+Surface: Scratch Shield protection
+Fitting: Click-lock, fitted as a floating floor
+Underlay: Attached to the back
+Click system: Unilin"
+cartmel-oak,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Cartmel_Oak_Lounge.png?v=1777495270,2,Cartmel Oak light grey-beige click vinyl planks with rustic dark grain in a living room,,,,,,,
+cartmel-oak,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Cartmel_Oak_Bathroom.png?v=1777495272,3,Cartmel Oak pale beige click vinyl flooring with weathered grey grain in a bathroom,,,,,,,
+cartmel-oak,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Cartmel_Oak_Kithcen_jpg.png?v=1777495270,4,Cartmel Oak light beige-brown click vinyl flooring with grey streaks and knots in a kitchen,,,,,,,
+cartmel-oak,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/CartmelOak2641-3close.jpg?v=1776853257,5,Cartmel Oak click vinyl close-up showing pale beige planks with weathered grey grain and dark knots,,,,,,,
+honister-slate-grey,Honister Slate Grey,"<p>Honister Slate Grey is a Duratek rigid-core SPC click vinyl floor. The underlay is already attached to the back, and the planks click together. Each one is 181 × 1219 mm, 5 mm thick.</p>",True Fit Flooring,Flooring,"range, Straight Plank, Grey, Duratek, featured",TRUE,Title,Default Title,0,shopify,0,deny,manual,0.00,FALSE,TRUE,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Honnister_Slate_Grey_lounge.png?v=1777497266,1,Honister Slate Grey charcoal-grey click vinyl flooring with contrasting wood grain in a living room,Honister Slate Grey · True Fit Flooring,Honister Slate Grey is a Duratek rigid-core SPC click vinyl floor.,active,Straight Plank,Grey,181 × 1219 mm · 5 mm,"Pattern: Straight plank
+Plank size: 181 × 1219 mm
+Thickness: 5 mm
+Wear layer: 0.55 mm
+Core: Waterproof rigid SPC
+Surface: Scratch Shield protection
+Fitting: Click-lock, fitted as a floating floor
+Underlay: Attached to the back
+Click system: Unilin"
+honister-slate-grey,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Honnister_Slate_Grey_kitchen.png?v=1777497266,2,Honister Slate Grey dark grey click vinyl planks with lighter grain in a kitchen,,,,,,,
+honister-slate-grey,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Honnister_Slate_Grey_kids.png?v=1777497269,3,Honister Slate Grey charcoal click vinyl flooring with varied grain in a child's bedroom,,,,,,,
+honister-slate-grey,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Honnister_Slate_Grey.png?v=1784658659,4,Honister Slate Grey dark grey click vinyl planks with lighter streaks in a room,,,,,,,
+honister-slate-grey,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Honnister_Slate_Grey_2.png?v=1784658663,5,Honister Slate Grey charcoal-grey click vinyl flooring with varied grain beside patio doors,,,,,,,
+honister-slate-grey,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/HonisterSlateGreyclose29045-6.jpg?v=1776853236,6,"Honister Slate Grey click vinyl close-up showing dark grey planks, lighter grain and knots",,,,,,,
+kirkstone-grey-oak,Kirkstone Grey Oak,"<p>Kirkstone Grey Oak is a Duratek rigid-core SPC click vinyl floor. The underlay is already attached to the back, and the planks click together. Each one is 181 × 1219 mm, 5 mm thick.</p>",True Fit Flooring,Flooring,"range, Straight Plank, Grey, Duratek",TRUE,Title,Default Title,0,shopify,0,deny,manual,0.00,FALSE,TRUE,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Kirkstone_Grey_Oak_Luxury_Click_Vinyl_Flooring_5mm_bathoom_image_new.png?v=1788467201,1,Kirkstone Grey Oak pale silver-grey click vinyl flooring with darker wood grain in a bathroom,Kirkstone Grey Oak · True Fit Flooring,Kirkstone Grey Oak is a Duratek rigid-core SPC click vinyl floor.,active,Straight Plank,Grey,181 × 1219 mm · 5 mm,"Pattern: Straight plank
+Plank size: 181 × 1219 mm
+Thickness: 5 mm
+Wear layer: 0.55 mm
+Core: Waterproof rigid SPC
+Surface: Scratch Shield protection
+Fitting: Click-lock, fitted as a floating floor
+Underlay: Attached to the back
+Click system: Unilin"
+kirkstone-grey-oak,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Kirkstone_Grey_Oak_Luxury_Click_Vinyl_Flooring_5mm_hallway_image.png?v=1788467938,2,Kirkstone Grey Oak light grey click vinyl planks with soft wood grain in a panelled hallway,,,,,,,
+kirkstone-grey-oak,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Kirkstone_Grey_Oak_Luxury_Click_Vinyl_Flooring_5mm_kitchen_image.png?v=1788468528,3,Kirkstone Grey Oak pale grey click vinyl flooring with darker grain in a navy kitchen,,,,,,,
+kirkstone-grey-oak,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Kirkstone_Grey_Oak_Luxury_Click_Vinyl_Flooring_5mm_bathoom_image_new_2.png?v=1788467599,4,Kirkstone Grey Oak pale white-grey click vinyl planks with dark knots and fine grain in a bathroom,,,,,,,
+kirkstone-grey-oak,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/29036-15_jpg.webp?v=1788456266,5,Kirkstone Grey Oak silver-grey click vinyl flooring with varied wood grain in a modern bathroom,,,,,,,
+kirkstone-grey-oak,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/29036-15_png.webp?v=1788456266,6,Kirkstone Grey Oak click vinyl close-up showing white-grey planks with grey grain and darker knots,,,,,,,
+ambleside-oak,Ambleside Oak,"<p>Ambleside Oak is a Duratek rigid-core SPC click vinyl floor. The underlay is already attached to the back, and the planks click together. Each one is 181 × 1219 mm, 5 mm thick.</p>",True Fit Flooring,Flooring,"range, Straight Plank, Duratek",TRUE,Title,Default Title,0,shopify,0,deny,manual,0.00,FALSE,TRUE,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Ambleside_Oak_Luxury_Click_Vinyl_Flooring_5mmbathroom.png?v=1788470355,1,Ambleside Oak muted golden-beige click vinyl planks with rustic darker grain in a bathroom,Ambleside Oak · True Fit Flooring,Ambleside Oak is a Duratek rigid-core SPC click vinyl floor.,active,Straight Plank,,181 × 1219 mm · 5 mm,"Pattern: Straight plank
+Plank size: 181 × 1219 mm
+Thickness: 5 mm
+Wear layer: 0.55 mm
+Core: Waterproof rigid SPC
+Surface: Scratch Shield protection
+Fitting: Click-lock, fitted as a floating floor
+Underlay: Attached to the back
+Click system: Unilin"
+ambleside-oak,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Ambleside_Oak_Luxury_Click_Vinyl_Flooring_5mm_kitchen_image.png?v=1788474762,2,Ambleside Oak beige-brown click vinyl flooring with weathered wood grain in a white kitchen,,,,,,,
+ambleside-oak,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Ambleside_Oak_Luxury_Click_Vinyl_Flooring_5mm_close_up_bathroom_shower_room.png?v=1788471404,3,Ambleside Oak warm beige click vinyl flooring with darker grain beside a tiled shower,,,,,,,
+ambleside-oak,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/29036-1_jpg.webp?v=1788456266,4,Ambleside Oak muted beige-brown click vinyl planks with dark grain and knots in a bedroom,,,,,,,
+ambleside-oak,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/29036-1.jpg?v=1788456259,5,Ambleside Oak click vinyl close-up showing warm beige-brown tones with weathered grain and dark knots,,,,,,,
+conniston-oak,Conniston Oak,"<p>Conniston Oak is a Duratek rigid-core SPC click vinyl floor. The underlay is already attached to the back, and the planks click together. Each one is 181 × 1219 mm, 5 mm thick.</p>",True Fit Flooring,Flooring,"range, Straight Plank, Duratek",TRUE,Title,Default Title,0,shopify,0,deny,manual,0.00,FALSE,TRUE,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Coniston_Oak_Luxury_Click_Vinyl_Flooring_5mm_kitchen.png?v=1788475013,1,Conniston Oak rich golden-brown click vinyl flooring with dark knots and oak grain in a kitchen,Conniston Oak · True Fit Flooring,Conniston Oak is a Duratek rigid-core SPC click vinyl floor.,active,Straight Plank,,181 × 1219 mm · 5 mm,"Pattern: Straight plank
+Plank size: 181 × 1219 mm
+Thickness: 5 mm
+Wear layer: 0.55 mm
+Core: Waterproof rigid SPC
+Surface: Scratch Shield protection
+Fitting: Click-lock, fitted as a floating floor
+Underlay: Attached to the back
+Click system: Unilin"
+conniston-oak,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Coniston_Oak_Luxury_Click_Vinyl_Flooring_5mm_hallway.png?v=1788476695,2,Conniston Oak golden-brown click vinyl planks with darker knots in a narrow hallway,,,,,,,
+conniston-oak,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/29036_5-4.1920x1200.jpg?v=1788456556,3,Conniston Oak warm golden-brown click vinyl flooring with dark rustic grain in a living room,,,,,,,
+conniston-oak,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/29036_5-2.1920x1200.jpg?v=1788456556,4,"Conniston Oak click vinyl close-up showing golden-brown tones, darker knots and flowing oak grain",,,,,,,
+conniston-oak,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/29036-5.jpg?v=1788456259,5,Conniston Oak straight-plank click vinyl flooring swatch showing rich brown tones and rustic grain,,,,,,,
+skiddaw-smoked-oak,Skiddaw Smoked Oak,"<p>Skiddaw Smoked Oak is a Duratek rigid-core SPC click vinyl floor. The underlay is already attached to the back, and the planks click together. Each one is 181 × 1219 mm, 5 mm thick.</p>",True Fit Flooring,Flooring,"range, Straight Plank, Dark, Duratek",TRUE,Title,Default Title,0,shopify,0,deny,manual,0.00,FALSE,TRUE,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Skiddaw_Smoked_Oak_Luxury_Click_Vinyl_Flooring_5mm_living_room_image.png?v=1788464699,1,Skiddaw Smoked Oak grey-beige click vinyl flooring with weathered dark grain in a living and dining room,Skiddaw Smoked Oak · True Fit Flooring,Skiddaw Smoked Oak is a Duratek rigid-core SPC click vinyl floor.,active,Straight Plank,Dark,181 × 1219 mm · 5 mm,"Pattern: Straight plank
+Plank size: 181 × 1219 mm
+Thickness: 5 mm
+Wear layer: 0.55 mm
+Core: Waterproof rigid SPC
+Surface: Scratch Shield protection
+Fitting: Click-lock, fitted as a floating floor
+Underlay: Attached to the back
+Click system: Unilin"
+skiddaw-smoked-oak,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Skiddaw_Smoked_Oak_Luxury_Click_Vinyl_Flooring_5mm_bathroomimage.png?v=1788465955,2,Skiddaw Smoked Oak muted grey-beige click vinyl planks with darker grain in a cloakroom,,,,,,,
+skiddaw-smoked-oak,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/29036-6.jpg?v=1788455975,3,Skiddaw Smoked Oak click vinyl close-up showing pale grey-brown planks with dark knots and rustic grain,,,,,,,
+grizedale-aged-oak,Grizedale Aged Oak,"<p>Grizedale Aged Oak is a Duratek rigid-core SPC click vinyl floor. The underlay is already attached to the back, and the planks click together. Each one is 228 × 1492 mm, 7 mm thick.</p>",True Fit Flooring,Flooring,"range, Straight Plank, Duratek",TRUE,Title,Default Title,0,shopify,0,deny,manual,0.00,FALSE,TRUE,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/33E5781C-8969-488F-A30E-53D48143953D.png?v=1795974580,1,Grizedale Aged Oak golden-brown click vinyl planks with dark knots beside a dog and Christmas tree,Grizedale Aged Oak · True Fit Flooring,Grizedale Aged Oak is a Duratek rigid-core SPC click vinyl floor.,active,Straight Plank,,228 × 1492 mm · 7 mm,"Pattern: Straight plank
+Plank size: 228 × 1492 mm
+Thickness: 7 mm
+Wear layer: 0.55 mm
+Core: Waterproof rigid SPC
+Surface: Scratch Shield protection
+Fitting: Click-lock, fitted as a floating floor
+Underlay: Attached to the back
+Click system: Unilin"
+grizedale-aged-oak,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/IMG-6714.png?v=1792348441,2,Grizedale Aged Oak warm golden-brown click vinyl flooring with rustic grain in a hallway,,,,,,,
+grizedale-aged-oak,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Close-up_of_Grizedale_Aged_Oak_XL_flooring.png?v=1783084673,3,"Grizedale Aged Oak click vinyl close-up showing golden beige-brown tones, dark knots and pronounced grain",,,,,,,
+windermere-oak,Windermere Oak,"<p>Windermere Oak is a Duratek rigid-core SPC click vinyl floor. The underlay is already attached to the back, and the planks click together. Each one is 228 × 1492 mm, 7 mm thick.</p>",True Fit Flooring,Flooring,"range, Straight Plank, Duratek",TRUE,Title,Default Title,0,shopify,0,deny,manual,0.00,FALSE,TRUE,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Windermere_Oak_XL_Luxury_Click_Vinyl_Flooring_7mm_hallway.png?v=1783083718,1,Windermere Oak beige-grey click vinyl planks with fine wood grain in a hallway,Windermere Oak · True Fit Flooring,Windermere Oak is a Duratek rigid-core SPC click vinyl floor.,active,Straight Plank,,228 × 1492 mm · 7 mm,"Pattern: Straight plank
+Plank size: 228 × 1492 mm
+Thickness: 7 mm
+Wear layer: 0.55 mm
+Core: Waterproof rigid SPC
+Surface: Scratch Shield protection
+Fitting: Click-lock, fitted as a floating floor
+Underlay: Attached to the back
+Click system: Unilin"
+windermere-oak,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Windermere_Oak_XL_Luxury_Click_Vinyl_Flooring_7mm_bathroom_v2.png?v=1783090109,2,Windermere Oak muted grey-brown click vinyl flooring with subtle grain in a bathroom,,,,,,,
+windermere-oak,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/fc29167b-8.jpg?v=1782314783,3,Windermere Oak click vinyl close-up showing taupe-brown planks with soft grey grain and small knots,,,,,,,
+fellside-oak,Fellside Oak,"<p>Fellside Oak is a Duratek rigid-core SPC click vinyl floor. The underlay is already attached to the back, and the planks click together. Each one is 228 × 1492 mm, 7 mm thick.</p>",True Fit Flooring,Flooring,"range, Straight Plank, Duratek",TRUE,Title,Default Title,0,shopify,0,deny,manual,0.00,FALSE,TRUE,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/F884F746-8538-4CDE-A269-649AE4C71952.png?v=1795975792,1,Fellside Oak mid-brown click vinyl flooring with rich oak grain and dark knots in a living room,Fellside Oak · True Fit Flooring,Fellside Oak is a Duratek rigid-core SPC click vinyl floor.,active,Straight Plank,,228 × 1492 mm · 7 mm,"Pattern: Straight plank
+Plank size: 228 × 1492 mm
+Thickness: 7 mm
+Wear layer: 0.55 mm
+Core: Waterproof rigid SPC
+Surface: Scratch Shield protection
+Fitting: Click-lock, fitted as a floating floor
+Underlay: Attached to the back
+Click system: Unilin"
+fellside-oak,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/8723E084-E83A-4CFD-9F96-F009B47A2B2C.png?v=1795975792,2,Fellside Oak warm mid-brown click vinyl planks with darker grain and knots in a kitchen,,,,,,,
+fellside-oak,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/D4F53565-BB6B-4968-BE16-8FB76886E134.jpg?v=1784576333,3,Fellside Oak mid-brown click vinyl flooring close-up showing textured-looking oak grain beside a sofa,,,,,,,
+fellside-oak,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Fellside_Oak_XL_Luxury_Click_Vinyl_Flooring_7mm_flooring_detail_close_up.png?v=1783084459,4,"Fellside Oak click vinyl close-up showing warm brown tones, darker knots and flowing oak grain",,,,,,,
+honey-oak-herringbone,Honey Oak Herringbone,"<p>Honey Oak Herringbone is a Duratek rigid-core SPC click vinyl floor. The underlay is already attached to the back, and the herringbone blocks click together. Each one is 122 × 610 mm, 6.5 mm thick.</p>",True Fit Flooring,Flooring,"range, Herringbone, Warm, Duratek",TRUE,Title,Default Title,0,shopify,0,deny,manual,0.00,FALSE,TRUE,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Warm_Honey_Oak_Herringbone_Interior.png?v=1793724338,1,Honey Oak golden-brown herringbone click vinyl flooring with fine grain and knots beside a window,Honey Oak Herringbone · True Fit Flooring,Honey Oak Herringbone is a Duratek rigid-core SPC click vinyl floor.,active,Herringbone,Warm,122 × 610 mm · 6.5 mm,"Pattern: Herringbone
+Plank size: 122 × 610 mm
+Thickness: 6.5 mm
+Wear layer: 0.55 mm
+Core: Waterproof rigid SPC
+Surface: Scratch Shield protection
+Fitting: Click-lock, fitted as a floating floor
+Underlay: Attached to the back
+Click system: Unilin"
+honey-oak-herringbone,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Golden_Oak_Herringbone_Luxury_Click_Vinyl_Flooring_6.5mm_roomset_new.png?v=1793724614,2,Honey Oak warm golden-brown herringbone click vinyl flooring with oak grain across a living and dining room,,,,,,,
+honey-oak-herringbone,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Golden_Oak_Herringbone_Kitchen.png?v=1793725054,3,Honey Oak golden-brown herringbone click vinyl flooring with fine oak grain in a wood-fronted kitchen,,,,,,,
+honey-oak-herringbone,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Warm_Golden_Oak_Herringbone_Bathroom.png?v=1793725293,4,Honey Oak warm honey-brown herringbone click vinyl flooring with subtle oak grain in a compact bathroom,,,,,,,
+honey-oak-herringbone,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/CBDA0691-3856-4245-8405-ACBC2A0349AF.png?v=1796585393,5,Honey Oak Herringbone fitted in a home,,,,,,,
+heritage-oak-herringbone,Heritage Oak Herringbone,"<p>Heritage Oak Herringbone is a Duratek rigid-core SPC click vinyl floor. The underlay is already attached to the back, and the herringbone blocks click together. Each one is 122 × 610 mm, 6.5 mm thick.</p>",True Fit Flooring,Flooring,"range, Herringbone, Warm, Duratek, featured",TRUE,Title,Default Title,0,shopify,0,deny,manual,0.00,FALSE,TRUE,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Warm_Oak_Spa_Bathroom_Retreat.png?v=1793717001,1,Heritage Oak honey-brown herringbone click vinyl flooring with darker grain in a warm-toned bathroom,Heritage Oak Herringbone · True Fit Flooring,Heritage Oak Herringbone is a Duratek rigid-core SPC click vinyl floor.,active,Herringbone,Warm,122 × 610 mm · 6.5 mm,"Pattern: Herringbone
+Plank size: 122 × 610 mm
+Thickness: 6.5 mm
+Wear layer: 0.55 mm
+Core: Waterproof rigid SPC
+Surface: Scratch Shield protection
+Fitting: Click-lock, fitted as a floating floor
+Underlay: Attached to the back
+Click system: Unilin"
+heritage-oak-herringbone,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Warm_Herringbone_Hallway_Interior.png?v=1793717002,2,Heritage Oak warm golden-brown herringbone click vinyl flooring with fine oak grain in a hallway,,,,,,,
+heritage-oak-herringbone,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Warm_Terracotta_Kitchen_with_Herringbone_Floors.png?v=1793717004,3,Heritage Oak golden-brown herringbone click vinyl flooring with darker knots in a terracotta kitchen,,,,,,,
+heritage-oak-herringbone,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/31A6FF86-2901-462D-824B-E44A11E4CF32.jpg?v=1795975870,4,Heritage Oak brown herringbone click vinyl flooring with lighter streaks in a room by French doors,,,,,,,
+heritage-oak-herringbone,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Modern_Navy_Kitchen_Bag-Free.png?v=1794252973,5,Heritage Oak beige-brown herringbone click vinyl flooring with grey undertones in a navy kitchen,,,,,,,
+heritage-oak-herringbone,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/D5D45C06-C59E-490C-96ED-2704BE695246.png?v=1796585425,6,Heritage Oak Herringbone fitted in a home,,,,,,,
+biscuit-oak-herringbone,Biscuit Oak Herringbone,"<p>Biscuit Oak Herringbone is a Duratek rigid-core SPC click vinyl floor. The underlay is already attached to the back, and the herringbone blocks click together. Each one is 122 × 610 mm, 6.5 mm thick.</p>",True Fit Flooring,Flooring,"range, Herringbone, Duratek",TRUE,Title,Default Title,0,shopify,0,deny,manual,0.00,FALSE,TRUE,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Cozy_Sideboard_with_Herringbone_Flooring.png?v=1793723520,1,Biscuit Oak pale golden-beige herringbone click vinyl flooring with soft oak grain beside a sideboard,Biscuit Oak Herringbone · True Fit Flooring,Biscuit Oak Herringbone is a Duratek rigid-core SPC click vinyl floor.,active,Herringbone,,122 × 610 mm · 6.5 mm,"Pattern: Herringbone
+Plank size: 122 × 610 mm
+Thickness: 6.5 mm
+Wear layer: 0.55 mm
+Core: Waterproof rigid SPC
+Surface: Scratch Shield protection
+Fitting: Click-lock, fitted as a floating floor
+Underlay: Attached to the back
+Click system: Unilin"
+biscuit-oak-herringbone,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Fluffy_Dog_in_a_Sunny_Teal_Living_Room.png?v=1793723522,2,Biscuit Oak honey-beige herringbone click vinyl flooring with subtle grain beneath a white dog in a living room,,,,,,,
+biscuit-oak-herringbone,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Warm_Bedroom_with_Biscuit_Oak_Herringbone_Floor.png?v=1793723517,3,Biscuit Oak pale honey-beige herringbone click vinyl flooring with fine grain in a bedroom,,,,,,,
+biscuit-oak-herringbone,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/CC040918-6113-4DB1-BEF6-B45CDF9F7200.png?v=1796585327,4,Biscuit Oak Herringbone fitted in a home,,,,,,,
+biscuit-oak-herringbone,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Warm_Biscuit_Oak_Herringbone_Floor.png?v=1793723521,5,Biscuit Oak light honey-beige herringbone click vinyl close-up showing fine oak grain and small knots,,,,,,,
+truffle-oak-herringbone,Truffle Oak Herringbone,"<p>Truffle Oak Herringbone is a Duratek rigid-core SPC click vinyl floor. The underlay is already attached to the back, and the herringbone blocks click together. Each one is 122 × 610 mm, 6.5 mm thick.</p>",True Fit Flooring,Flooring,"range, Herringbone, Duratek",TRUE,Title,Default Title,0,shopify,0,deny,manual,0.00,FALSE,TRUE,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Warm_Scandinavian_Reading_Nook.png?v=1793720609,1,Truffle Oak rich dark brown herringbone click vinyl flooring with fine oak grain beside a woven chair,Truffle Oak Herringbone · True Fit Flooring,Truffle Oak Herringbone is a Duratek rigid-core SPC click vinyl floor.,active,Herringbone,,122 × 610 mm · 6.5 mm,"Pattern: Herringbone
+Plank size: 122 × 610 mm
+Thickness: 6.5 mm
+Wear layer: 0.55 mm
+Core: Waterproof rigid SPC
+Surface: Scratch Shield protection
+Fitting: Click-lock, fitted as a floating floor
+Underlay: Attached to the back
+Click system: Unilin"
+truffle-oak-herringbone,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Sage_Green_Herringbone_Kitchen_Retreat.png?v=1793721995,2,Truffle Oak chocolate-brown herringbone click vinyl flooring with subtle oak grain in a green kitchen,,,,,,,
+truffle-oak-herringbone,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/Warm_Herringbone_Credenza_Interior_copy.png?v=1793725997,3,Truffle Oak dark brown herringbone click vinyl flooring with oak grain around a black sideboard,,,,,,,
+truffle-oak-herringbone,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/1032/3902/4989/files/77D39209-6C70-41FA-B1EA-EBDDD60BD2C9.png?v=1796585361,4,Truffle Oak Herringbone fitted in a home,,,,,,,
+sugar-oak,Sugar Oak,"<p>Sugar Oak is a rigid-core SPC click vinyl floor with a warm honey oak look. The underlay is already attached to the back, and the planks click together. Each one is 182 × 1220 mm, 5 mm thick.</p>",True Fit Flooring,Flooring,"range, Straight Plank, Warm",TRUE,Title,Default Title,0,shopify,0,deny,manual,0.00,FALSE,TRUE,https://www.kwikfloors.co.uk/cdn/shop/files/unwatermarked_Gemini_Generated_Image_2zeiqu2zeiqu2zei.png?v=1769085241&width=1400,1,Sugar Oak warm mid-brown click vinyl flooring with dark knots and varied oak grain in a living room,Sugar Oak · True Fit Flooring,Sugar Oak is a rigid-core SPC click vinyl floor with a warm honey oak look.,active,Straight Plank,Warm,182 × 1220 mm · 5 mm,"Pattern: Straight plank
+Plank size: 182 × 1220 mm
+Thickness: 5 mm
+Wear layer: 0.3 mm
+Core: Waterproof rigid SPC
+Fitting: Click-lock, fitted as a floating floor
+Underlay: Attached to the back
+Click system: Unilin UniClic"
+sugar-oak,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/unwatermarked_Gemini_Generated_Image_qjipz4qjipz4qjip.png?v=1769085241&width=1400,2,Sugar Oak mid-brown click vinyl planks with warm golden undertones in a traditional living room,,,,,,,
+sugar-oak,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/unwatermarked_Gemini_Generated_Image_wux52owux52owux5.png?v=1769085148&width=1400,3,Sugar Oak warm brown click vinyl flooring with darker grain in a cream kitchen,,,,,,,
+sugar-oak,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/sugar_oak_real_homes_1.jpg?v=1784658888&width=1400,4,Sugar Oak golden-brown click vinyl planks with contrasting dark grain in a customer's room,,,,,,,
+sugar-oak,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/sugar_oak_real_homes_2.jpg?v=1784658889&width=1400,5,Sugar Oak warm mid-brown click vinyl flooring showing oak grain and knots beside a radiator,,,,,,,
+sugar-oak,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/sugar_oak_real_homes_5.jpg?v=1784658889&width=1400,6,Sugar Oak brown wood-effect click vinyl planks with golden highlights in a customer's kitchen,,,,,,,
+sugar-oak,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/cognac-oak-ac-506-pl-image-1_3f16bc3c-1e7f-46c5-ac17-e90fd4ab80db.jpg?v=1778348430&width=1400,7,Sugar Oak close-up showing golden-brown click vinyl planks with dark oak grain and knots,,,,,,,
+sugar-oak-herringbone,Sugar Oak Herringbone,"<p>Sugar Oak Herringbone is a rigid-core SPC click vinyl floor with a warm honey oak look. The underlay is already attached to the back, and the herringbone blocks click together. Each one is 150 × 750 mm, 5 mm thick.</p>",True Fit Flooring,Flooring,"range, Herringbone, Warm",TRUE,Title,Default Title,0,shopify,0,deny,manual,0.00,FALSE,TRUE,https://www.kwikfloors.co.uk/cdn/shop/files/Sugar_Oak_Herringbone_Luxury_Click_Vinyl_Flooring_5mm_Lifestyle_Image_New_3_Bedroom.png?v=1781113469&width=1400,1,Sugar Oak golden-brown herringbone click vinyl flooring with darker knots in a bedroom,Sugar Oak Herringbone · True Fit Flooring,Sugar Oak Herringbone is a rigid-core SPC click vinyl floor with a warm honey oak look.,active,Herringbone,Warm,150 × 750 mm · 5 mm,"Pattern: Herringbone
+Plank size: 150 × 750 mm
+Thickness: 5 mm
+Wear layer: 0.3 mm
+Core: Waterproof rigid SPC
+Fitting: Click-lock, fitted as a floating floor
+Underlay: Attached to the back
+Click system: Unilin UniClic"
+sugar-oak-herringbone,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/Sugar_Oak_Herringbone_Luxury_Click_Vinyl_Flooring_5mm_Lifestyle_Image_New_2_Bathroom.png?v=1781113561&width=1400,2,Sugar Oak warm brown herringbone click vinyl flooring with pronounced oak grain in a bathroom,,,,,,,
+sugar-oak-herringbone,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/Sugar_Oak_Herringbone_Luxury_Click_Vinyl_Flooring_5mm_Lifestyle_Image_New.png?v=1781113632&width=1400,3,Sugar Oak golden-brown herringbone click vinyl flooring with dark knots in a hallway,,,,,,,
+sugar-oak-herringbone,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/cognac-oak-ac-506-hb-image-1_aad8e9c3-8edd-4511-ab32-f88be0c8fe5e.jpg?v=1778350614&width=1400,4,Sugar Oak herringbone click vinyl close-up showing warm brown tones and contrasting dark grain,,,,,,,
+light-oak,Light Oak,"<p>Light Oak is a rigid-core SPC click vinyl floor with a light natural oak look. The underlay is already attached to the back, and the planks click together. Each one is 182 × 1220 mm, 5 mm thick.</p>",True Fit Flooring,Flooring,"range, Straight Plank, Light",TRUE,Title,Default Title,0,shopify,0,deny,manual,0.00,FALSE,TRUE,https://www.kwikfloors.co.uk/cdn/shop/files/IMG-5805.png?v=1789148398&width=1400,1,Light Oak beige-brown click vinyl planks with soft oak grain in a customer's hallway,Light Oak · True Fit Flooring,Light Oak is a rigid-core SPC click vinyl floor with a light natural oak look.,active,Straight Plank,Light,182 × 1220 mm · 5 mm,"Pattern: Straight plank
+Plank size: 182 × 1220 mm
+Thickness: 5 mm
+Wear layer: 0.3 mm
+Core: Waterproof rigid SPC
+Fitting: Click-lock, fitted as a floating floor
+Underlay: Attached to the back
+Click system: Unilin UniClic"
+light-oak,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/IMG-5803.png?v=1789148398&width=1400,2,Light Oak warm beige click vinyl flooring with natural-looking grain in a customer's living room,,,,,,,
+light-oak,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/IMG-5802.png?v=1789148398&width=1400,3,Light Oak light brown click vinyl planks with subtle grain in a kitchen and dining area,,,,,,,
+light-oak,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/1FC57CCB-6EFF-4810-99C0-813B99F8B1D1.webp?v=1789148027&width=1400,4,Light Oak beige-brown click vinyl planks with natural grain in a customer's kitchen,,,,,,,
+light-oak,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/lesedi-p-dm-302-pl-image-1_287d2b80-bd66-48af-8876-f880ab607de9.jpg?v=1778348412&width=1400,5,"Light Oak click vinyl flooring close-up showing warm beige tones, fine grain and knots",,,,,,,
+light-oak-herringbone,Light Oak Herringbone,"<p>Light Oak Herringbone is a rigid-core SPC click vinyl floor with a light natural oak look. The underlay is already attached to the back, and the herringbone blocks click together. Each one is 150 × 750 mm, 5 mm thick.</p>",True Fit Flooring,Flooring,"range, Herringbone, Light",TRUE,Title,Default Title,0,shopify,0,deny,manual,0.00,FALSE,TRUE,https://www.kwikfloors.co.uk/cdn/shop/files/Shopify-Flooring-1000x1000.png?v=1792074299&width=1400,1,Light Oak golden-beige herringbone click vinyl flooring with varied oak grain in a customer's room,Light Oak Herringbone · True Fit Flooring,Light Oak Herringbone is a rigid-core SPC click vinyl floor with a light natural oak look.,active,Herringbone,Light,150 × 750 mm · 5 mm,"Pattern: Herringbone
+Plank size: 150 × 750 mm
+Thickness: 5 mm
+Wear layer: 0.3 mm
+Core: Waterproof rigid SPC
+Fitting: Click-lock, fitted as a floating floor
+Underlay: Attached to the back
+Click system: Unilin UniClic"
+light-oak-herringbone,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/Lesedi_Oak_Herringbone_Luxury_Click_Vinyl_Flooring_5mm_Lifestyle_Updated.png?v=1781646486&width=1400,2,Light Oak warm beige herringbone click vinyl flooring with soft grain in a hallway,,,,,,,
+light-oak-herringbone,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/lesedi-p-dm-302-hb-image-1_7ec4c6a5-d5e1-4380-8174-a0acdac4bd26.jpg?v=1778350635&width=1400,3,Light Oak herringbone click vinyl close-up showing beige-brown tones and subtle grain,,,,,,,
+amazon-oak-herringbone,Amazon Oak Herringbone,"<p>Amazon Oak Herringbone is a rigid-core SPC click vinyl floor with a sandy beige oak look. The underlay is already attached to the back, and the herringbone blocks click together. Each one is 150 × 750 mm, 5 mm thick.</p>",True Fit Flooring,Flooring,"range, Herringbone, Light",TRUE,Title,Default Title,0,shopify,0,deny,manual,0.00,FALSE,TRUE,https://www.kwikfloors.co.uk/cdn/shop/files/D595CE50-DC43-415D-A725-0368A9FEA222.png?v=1796568425&width=1400,1,Amazon Oak Herringbone click vinyl flooring in a room,Amazon Oak Herringbone · True Fit Flooring,Amazon Oak Herringbone is a rigid-core SPC click vinyl floor with a sandy beige oak look.,active,Herringbone,Light,150 × 750 mm · 5 mm,"Pattern: Herringbone
+Plank size: 150 × 750 mm
+Thickness: 5 mm
+Wear layer: 0.3 mm
+Core: Waterproof rigid SPC
+Fitting: Click-lock, fitted as a floating floor
+Underlay: Attached to the back
+Click system: Unilin UniClic"
+amazon-oak-herringbone,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/FD7E9978-DEE2-4455-94D4-844073475AF0.png?v=1796568425&width=1400,2,Amazon Oak Herringbone click vinyl flooring in a room,,,,,,,
+amazon-oak-herringbone,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/D415121E-80F5-452E-9A9B-BFED849C49B8.png?v=1796568425&width=1400,3,Amazon Oak Herringbone click vinyl flooring in a room,,,,,,,
+amazon-oak-herringbone,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/amazon-p-og-103-hb-image-1_184c241f-e71a-4de6-9927-289abb59ac3f.jpg?v=1778350658&width=1400,4,Amazon Oak herringbone click vinyl close-up showing sandy beige tones and subtle oak grain,,,,,,,
+canyon-oak,Canyon Oak,"<p>Canyon Oak is a rigid-core SPC click vinyl floor with a golden-brown oak look. The underlay is already attached to the back, and the planks click together. Each one is 228 × 1220 mm, 5.5 mm thick.</p>",True Fit Flooring,Flooring,"range, Straight Plank, Warm",TRUE,Title,Default Title,0,shopify,0,deny,manual,0.00,FALSE,TRUE,https://www.kwikfloors.co.uk/cdn/shop/files/canyons_314b2460-696b-4715-be22-96c0039fd2b3.png?v=1792073733&width=1400,1,Canyon Oak golden-brown straight-plank click vinyl flooring with rustic oak grain in a living room,Canyon Oak · True Fit Flooring,Canyon Oak is a rigid-core SPC click vinyl floor with a golden-brown oak look.,active,Straight Plank,Warm,228 × 1220 mm · 5.5 mm,"Pattern: Straight plank
+Plank size: 228 × 1220 mm
+Thickness: 5.5 mm
+Wear layer: 0.5 mm
+Core: Waterproof rigid SPC
+Fitting: Click-lock, fitted as a floating floor
+Underlay: Attached to the back
+Click system: Unilin UniClic"
+canyon-oak,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/canyon_0775ddf0-6743-481e-9e52-c1711aa8108f.png?v=1792073734&width=1400,2,Canyon Oak click vinyl close-up showing golden-brown planks with darker knots and weathered grain,,,,,,,
+canyon-oak-herringbone,Canyon Oak Herringbone,"<p>Canyon Oak Herringbone is a rigid-core SPC click vinyl floor with a sandy taupe oak look. The underlay is already attached to the back, and the herringbone blocks click together. Each one is 150 × 750 mm, 5.5 mm thick.</p>",True Fit Flooring,Flooring,"range, Herringbone, Warm",TRUE,Title,Default Title,0,shopify,0,deny,manual,0.00,FALSE,TRUE,https://www.kwikfloors.co.uk/cdn/shop/files/Elegant_Taupe_Herringbone_Bathroom.png?v=1793011783&width=1400,1,Canyon Oak sandy taupe-beige herringbone click vinyl flooring with darker rustic grain in a bathroom,Canyon Oak Herringbone · True Fit Flooring,Canyon Oak Herringbone is a rigid-core SPC click vinyl floor with a sandy taupe oak look.,active,Herringbone,Warm,150 × 750 mm · 5.5 mm,"Pattern: Herringbone
+Plank size: 150 × 750 mm
+Thickness: 5.5 mm
+Wear layer: 0.5 mm
+Core: Waterproof rigid SPC
+Fitting: Click-lock, fitted as a floating floor
+Underlay: Attached to the back
+Click system: Unilin UniClic"
+canyon-oak-herringbone,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/British_lounge_with_taupe_herringbone_floors.png?v=1793011782&width=1400,2,Canyon Oak warm beige herringbone click vinyl flooring with grey-brown grain in a living room,,,,,,,
+canyon-oak-herringbone,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/British_Kitchen_with_Taupe_Oak_Herringbone_Flooring.png?v=1793011831&width=1400,3,Canyon Oak sandy beige herringbone click vinyl flooring with darker grain in a cream kitchen,,,,,,,
+canyon-oak-herringbone,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/Bryce_Canyon_SPC_Herringbone_Flooring_Area_Floors_OG-101-HB.jpg?v=1793010030&width=1400,4,Canyon Oak herringbone click vinyl close-up showing sandy beige tones and weathered oak grain,,,,,,,
+melange-oak,Melange Oak,"<p>Melange Oak is a rigid-core SPC click vinyl floor with a beige-brown oak look. The underlay is already attached to the back, and the planks click together. Each one is 228 × 1220 mm, 5.5 mm thick.</p>",True Fit Flooring,Flooring,"range, Straight Plank, Warm",TRUE,Title,Default Title,0,shopify,0,deny,manual,0.00,FALSE,TRUE,https://www.kwikfloors.co.uk/cdn/shop/files/AC504-PL_Melange_Oak.jpg?v=1792073906&width=1400,1,Melange Oak beige-brown straight-plank click vinyl flooring with darker knots and grain in a living room,Melange Oak · True Fit Flooring,Melange Oak is a rigid-core SPC click vinyl floor with a beige-brown oak look.,active,Straight Plank,Warm,228 × 1220 mm · 5.5 mm,"Pattern: Straight plank
+Plank size: 228 × 1220 mm
+Thickness: 5.5 mm
+Wear layer: 0.5 mm
+Core: Waterproof rigid SPC
+Fitting: Click-lock, fitted as a floating floor
+Underlay: Attached to the back
+Click system: Unilin UniClic"
+melange-oak,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/MELANGE_OAK_AC-504-PL.jpg?v=1792073906&width=1400,2,Melange Oak click vinyl close-up showing beige-brown planks with dark knots and pale oak grain,,,,,,,
+melange-oak-herringbone,Melange Oak Herringbone,"<p>Melange Oak Herringbone is a rigid-core SPC click vinyl floor with a warm taupe-brown oak look. The underlay is already attached to the back, and the herringbone blocks click together. Each one is 150 × 750 mm, 5.5 mm thick.</p>",True Fit Flooring,Flooring,"range, Herringbone, Warm",TRUE,Title,Default Title,0,shopify,0,deny,manual,0.00,FALSE,TRUE,https://www.kwikfloors.co.uk/cdn/shop/files/Contemporary_bathroom_warm_taupe_herringbone.png?v=1793009958&width=1400,1,Melange Oak warm taupe-brown herringbone click vinyl flooring with varied grain and knots in a bathroom,Melange Oak Herringbone · True Fit Flooring,Melange Oak Herringbone is a rigid-core SPC click vinyl floor with a warm taupe-brown oak look.,active,Herringbone,Warm,150 × 750 mm · 5.5 mm,"Pattern: Herringbone
+Plank size: 150 × 750 mm
+Thickness: 5.5 mm
+Wear layer: 0.5 mm
+Core: Waterproof rigid SPC
+Fitting: Click-lock, fitted as a floating floor
+Underlay: Attached to the back
+Click system: Unilin UniClic"
+melange-oak-herringbone,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/Melange_oak_herringbone_kitchen_floor.png?v=1793009959&width=1400,2,Melange Oak warm beige-brown herringbone click vinyl flooring with contrasting grain in a white kitchen,,,,,,,
+melange-oak-herringbone,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/Warm_taupe_oak_herringbone_living_room.png?v=1793009958&width=1400,3,Melange Oak taupe-brown herringbone click vinyl flooring with darker knots in a sunlit living room,,,,,,,
+melange-oak-herringbone,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/Melange_Oak_SPC_Herringbone_Flooring_Area_Floors_AC-504-HB_1.jpg?v=1793009897&width=1400,4,"Melange Oak herringbone click vinyl close-up showing warm brown tones, dark knots and oak grain",,,,,,,
+halong-bay,Halong Bay,"<p>Halong Bay is a rigid-core SPC click vinyl floor with a dark charcoal wood look. The underlay is already attached to the back, and the planks click together. Each one is 228 × 1220 mm, 5.5 mm thick.</p>",True Fit Flooring,Flooring,"range, Straight Plank, Dark",TRUE,Title,Default Title,0,shopify,0,deny,manual,0.00,FALSE,TRUE,https://www.kwikfloors.co.uk/cdn/shop/files/Black_Ash_Wood_Effect_Flooring_Planks_Living_Room_bathroom.png?v=1781693767&width=1400,1,Halong Bay charcoal click vinyl planks with contrasting grey grain in a bathroom,Halong Bay · True Fit Flooring,Halong Bay is a rigid-core SPC click vinyl floor with a dark charcoal wood look.,active,Straight Plank,Dark,228 × 1220 mm · 5.5 mm,"Pattern: Straight plank
+Plank size: 228 × 1220 mm
+Thickness: 5.5 mm
+Wear layer: 0.5 mm
+Core: Waterproof rigid SPC
+Fitting: Click-lock, fitted as a floating floor
+Underlay: Attached to the back
+Click system: Unilin UniClic"
+halong-bay,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/Black_Ash_Wood_Effect_Flooring_Planks_kitchen.png?v=1781695468&width=1400,2,Halong Bay dark charcoal click vinyl flooring with lighter wood grain in a black kitchen,,,,,,,
+halong-bay,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/Black-Ash_1200x12d00_png.webp?v=1776846953&width=1400,3,Halong Bay charcoal-black click vinyl flooring with grey wood grain in a living room,,,,,,,
+halong-bay,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/halong-bay-p-og-107-pl-image-1_17f23233-88ac-49f3-881d-16e92d0bbd20.jpg?v=1778348490&width=1400,4,"Halong Bay click vinyl close-up showing near-black tones, fine grain and darker knots",,,,,,,
+caramel-oak,Caramel Oak,"<p>Caramel Oak is a rigid-core SPC click vinyl floor with a rich golden-brown oak look. The underlay is already attached to the back, and the planks click together. Each one is 228 × 1220 mm, 6 mm thick.</p>",True Fit Flooring,Flooring,"range, Straight Plank, Warm",TRUE,Title,Default Title,0,shopify,0,deny,manual,0.00,FALSE,TRUE,https://www.kwikfloors.co.uk/cdn/shop/files/Caramel_Oak_Luxury_Click_Vinyl_Flooring_6mm_3_new.png?v=1791381496,1,Caramel Oak rich golden-brown click vinyl flooring with oak grain and knots in a bathroom,Caramel Oak · True Fit Flooring,Caramel Oak is a rigid-core SPC click vinyl floor with a rich golden-brown oak look.,active,Straight Plank,Warm,228 × 1220 mm · 6 mm,"Pattern: Straight plank
+Plank size: 228 × 1220 mm
+Thickness: 6 mm
+Wear layer: 0.55 mm
+Core: Waterproof rigid SPC
+Fitting: Click-lock, fitted as a floating floor
+Underlay: Attached to the back
+Click system: Unilin UniClic"
+caramel-oak,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/Caramel_Oak_Luxury_Click_Vinyl_Flooring_6mm_2_new.png?v=1791381497,2,Caramel Oak warm golden-brown click vinyl planks with flowing oak grain in a hallway,,,,,,,
+caramel-oak,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/Caramel_Oak_Luxury_Click_Vinyl_Flooring_6mm_new.png?v=1791381498,3,Caramel Oak caramel-brown click vinyl flooring with pronounced grain in an open-plan kitchen,,,,,,,
+caramel-oak,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/caramel-classic.jpg?v=1791281627,4,Caramel Oak click vinyl close-up showing warm brown tones with flowing oak grain and subtle knots,,,,,,,
+blonde-oak,Blonde Oak,"<p>Blonde Oak is a rigid-core SPC click vinyl floor with a pale cream-beige oak look. The underlay is already attached to the back, and the planks click together. Each one is 228 × 1220 mm, 6 mm thick.</p>",True Fit Flooring,Flooring,"range, Straight Plank, Light",TRUE,Title,Default Title,0,shopify,0,deny,manual,0.00,FALSE,TRUE,https://www.kwikfloors.co.uk/cdn/shop/files/Blonde_Oak_Luxury_Click_Vinyl_Flooring_6mm_bathroom_3.png?v=1791379104,1,Blonde Oak pale cream-beige click vinyl flooring with delicate grain in a bright room,Blonde Oak · True Fit Flooring,Blonde Oak is a rigid-core SPC click vinyl floor with a pale cream-beige oak look.,active,Straight Plank,Light,228 × 1220 mm · 6 mm,"Pattern: Straight plank
+Plank size: 228 × 1220 mm
+Thickness: 6 mm
+Wear layer: 0.55 mm
+Core: Waterproof rigid SPC
+Fitting: Click-lock, fitted as a floating floor
+Underlay: Attached to the back
+Click system: Unilin UniClic"
+blonde-oak,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/Blonde_Oak_Luxury_Click_Vinyl_Flooring_6mm_bathroom.png?v=1791379106,2,Blonde Oak pale cream click vinyl planks with subtle wood grain in a green-tiled bathroom,,,,,,,
+blonde-oak,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/Blonde_Oak_Luxury_Click_Vinyl_Flooring_6mm.png?v=1791379105,3,Blonde Oak light cream-beige click vinyl flooring with fine grain running through a hallway,,,,,,,
+blonde-oak,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/Blonde_close.webp?v=1790607566,4,Blonde Oak click vinyl close-up showing pale cream planks with delicate golden wood grain,,,,,,,
+ivory,Ivory,"<p>Ivory is a rigid-core SPC click vinyl floor with a pale cream wood look. The underlay is already attached to the back, and the planks click together. Each one is 182 × 1220 mm, 5 mm thick.</p>",True Fit Flooring,Flooring,"range, Straight Plank, Light",TRUE,Title,Default Title,0,shopify,0,deny,manual,0.00,FALSE,TRUE,https://www.kwikfloors.co.uk/cdn/shop/files/Ivory_Luxury_Click_Vinyl_Flooring_5mm_Lifestyle_Updated.png?v=1784125497,1,Ivory pale cream click vinyl planks with subtle grey wood grain in a bright hallway,Ivory · True Fit Flooring,Ivory is a rigid-core SPC click vinyl floor with a pale cream wood look.,active,Straight Plank,Light,182 × 1220 mm · 5 mm,"Pattern: Straight plank
+Plank size: 182 × 1220 mm
+Thickness: 5 mm
+Wear layer: 0.3 mm
+Core: Waterproof rigid SPC
+Fitting: Click-lock, fitted as a floating floor
+Underlay: Attached to the back
+Click system: Unilin UniClic"
+ivory,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/unwatermarked_Gemini_Generated_Image_onpg3donpg3donpg.png?v=1769079608,2,Ivory pale cream click vinyl flooring with soft grey grain running through a white kitchen,,,,,,,
+ivory,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/unwatermarked_Gemini_Generated_Image_8pj4tu8pj4tu8pj4.png?v=1769079608,3,Ivory off-white click vinyl planks with gentle wood grain in an open-plan living room,,,,,,,
+ivory,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/Ivory_Luxury_Click_Vinyl_Flooring_5mm_new_lifestyle_set_3b691ab6-8100-4904-984a-3839ed8b0dc1.png?v=1784125544,4,Ivory pale cream wood-effect click vinyl flooring being mopped in a white kitchen,,,,,,,
+ivory,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/cappadocia-p-og-108-pl-image-1_bfa4a7f3-6d6d-40af-b341-77b9506c45f1.jpg?v=1778348448,5,Ivory off-white click vinyl flooring close-up with delicate grey wood grain,,,,,,,
+azure-grey,Azure Grey,"<p>Azure Grey is a rigid-core SPC click vinyl floor with a cool silver-grey wood look. The underlay is already attached to the back, and the planks click together. Each one is 182 × 1220 mm, 5 mm thick.</p>",True Fit Flooring,Flooring,"range, Straight Plank, Grey",TRUE,Title,Default Title,0,shopify,0,deny,manual,0.00,FALSE,TRUE,https://www.kwikfloors.co.uk/cdn/shop/files/unwatermarked_Gemini_Generated_Image_a9oxt4a9oxt4a9ox.png?v=1769019449,1,Azure Grey light grey click vinyl flooring with darker wood grain in a bathroom,Azure Grey · True Fit Flooring,Azure Grey is a rigid-core SPC click vinyl floor with a cool silver-grey wood look.,active,Straight Plank,Grey,182 × 1220 mm · 5 mm,"Pattern: Straight plank
+Plank size: 182 × 1220 mm
+Thickness: 5 mm
+Wear layer: 0.3 mm
+Core: Waterproof rigid SPC
+Fitting: Click-lock, fitted as a floating floor
+Underlay: Attached to the back
+Click system: Unilin UniClic"
+azure-grey,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/unwatermarked_Gemini_Generated_Image_j8uck4j8uck4j8uc.png?v=1769019473,2,Azure Grey pale silver-grey click vinyl planks with subtle wood grain in an open-plan kitchen,,,,,,,
+azure-grey,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/unwatermarked_Gemini_Generated_Image_p2157ap2157ap215.png?v=1769019480,3,Azure Grey cool grey wood-effect click vinyl flooring in a living room,,,,,,,
+azure-grey,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/Azure_Grey.png?v=1778349965,4,"Azure Grey click vinyl flooring close-up showing silver-grey tones, dark grain and knots",,,,,,,
+stone-grey,Stone Grey Oak,"<p>Stone Grey Oak is a rigid-core SPC click vinyl floor with a pale grey-beige oak look. The underlay is already attached to the back, and the planks click together. Each one is 228 × 1220 mm, 6 mm thick.</p>",True Fit Flooring,Flooring,"range, Straight Plank, Grey",TRUE,Title,Default Title,0,shopify,0,deny,manual,0.00,FALSE,TRUE,https://www.kwikfloors.co.uk/cdn/shop/files/Modern_Greige_Oak_Home_Study.png?v=1791300249,1,Stone Grey Oak pale grey-beige click vinyl planks with subtle oak grain in a home study,Stone Grey Oak · True Fit Flooring,Stone Grey Oak is a rigid-core SPC click vinyl floor with a pale grey-beige oak look.,active,Straight Plank,Grey,228 × 1220 mm · 6 mm,"Pattern: Straight plank
+Plank size: 228 × 1220 mm
+Thickness: 6 mm
+Wear layer: 0.55 mm
+Core: Waterproof rigid SPC
+Fitting: Click-lock, fitted as a floating floor
+Underlay: Attached to the back
+Click system: Unilin UniClic"
+stone-grey,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/Modern_Greige_Oak_Kitchen_1.png?v=1791299976,2,Stone Grey Oak light grey-beige click vinyl flooring with darker knots in a bright white kitchen,,,,,,,
+stone-grey,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/Modern_British_bathroom_with_oak_flooring.png?v=1791300277,3,Stone Grey Oak pale greige click vinyl planks with visible grain and small knots in a bathroom,,,,,,,
+stone-grey,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/stone_Grey.jpg?v=1791282401,4,Stone Grey Oak click vinyl close-up showing pale grey-beige tones with soft oak grain and knots,,,,,,,
+azure-grey-herringbone,Azure Grey Herringbone,"<p>Azure Grey Herringbone is a rigid-core SPC click vinyl floor with a cool silver-grey wood look. The underlay is already attached to the back, and the herringbone blocks click together. Each one is 150 × 750 mm, 5 mm thick.</p>",True Fit Flooring,Flooring,"range, Herringbone, Grey",TRUE,Title,Default Title,0,shopify,0,deny,manual,0.00,FALSE,TRUE,https://www.kwikfloors.co.uk/cdn/shop/files/Azure_Oak_Herringbone_lounge.png?v=1777678192,1,Azure Grey silver-grey herringbone click vinyl flooring with varied wood grain in a living room,Azure Grey Herringbone · True Fit Flooring,Azure Grey Herringbone is a rigid-core SPC click vinyl floor with a cool silver-grey wood look.,active,Herringbone,Grey,150 × 750 mm · 5 mm,"Pattern: Herringbone
+Plank size: 150 × 750 mm
+Thickness: 5 mm
+Wear layer: 0.3 mm
+Core: Waterproof rigid SPC
+Fitting: Click-lock, fitted as a floating floor
+Underlay: Attached to the back
+Click system: Unilin UniClic"
+azure-grey-herringbone,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/AzureGreyHerringboneKitchen.png?v=1777677970,2,Azure Grey cool grey herringbone click vinyl flooring with darker grain in a kitchen,,,,,,,
+azure-grey-herringbone,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/AzureGreyHerringboneBath.png?v=1777677969,3,Azure Grey silver-grey herringbone click vinyl flooring with visible oak-effect knots in a bathroom,,,,,,,
+azure-grey-herringbone,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/azure_heringbone.png?v=1778350343,4,"Azure Grey herringbone click vinyl close-up showing cool grey tones, darker knots and fine grain",,,,,,,
+gran-canaria-herringbone,Gran Canaria Herringbone,"<p>Gran Canaria Herringbone is a rigid-core SPC click vinyl floor with a light grey-beige wood look. The underlay is already attached to the back, and the herringbone blocks click together. Each one is 150 × 750 mm, 5 mm thick.</p>",True Fit Flooring,Flooring,"range, Herringbone, Grey",TRUE,Title,Default Title,0,shopify,0,deny,manual,0.00,FALSE,TRUE,https://www.kwikfloors.co.uk/cdn/shop/files/Gran_Canaria_Herringbone_Luxury_Click_Vinyl_Flooring_5mm_Lifestyle_Image_New_image_3_ace5ba16-3adc-4678-a0d0-c53c0f082471.png?v=1781114208,1,Gran Canaria pale grey-beige herringbone click vinyl flooring with subtle wood grain in a kitchen,Gran Canaria Herringbone · True Fit Flooring,Gran Canaria Herringbone is a rigid-core SPC click vinyl floor with a light grey-beige wood look.,active,Herringbone,Grey,150 × 750 mm · 5 mm,"Pattern: Herringbone
+Plank size: 150 × 750 mm
+Thickness: 5 mm
+Wear layer: 0.3 mm
+Core: Waterproof rigid SPC
+Fitting: Click-lock, fitted as a floating floor
+Underlay: Attached to the back
+Click system: Unilin UniClic"
+gran-canaria-herringbone,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/gran-canaria-p-og-106-hb-image-1_bbcb2ddc-e999-41c3-8a3f-0d5f9f5430eb.jpg?v=1778600307,2,Gran Canaria herringbone click vinyl close-up with light greige tones and fine wood grain,,,,,,,
+gran-canaria,Gran Canaria,"<p>Gran Canaria is a rigid-core SPC click vinyl floor with a light grey-beige wood look. The underlay is already attached to the back, and the planks click together. Each one is 182 × 1220 mm, 5 mm thick.</p>",True Fit Flooring,Flooring,"range, Straight Plank, Grey",TRUE,Title,Default Title,0,shopify,0,deny,manual,0.00,FALSE,TRUE,https://www.kwikfloors.co.uk/cdn/shop/files/Gran_Canaria_Luxury_Click_Vinyl_Flooring_5mm_flooring_bathroom.png?v=1784116136,1,Gran Canaria light grey-beige click vinyl flooring with fine wood grain in a bathroom,Gran Canaria · True Fit Flooring,Gran Canaria is a rigid-core SPC click vinyl floor with a light grey-beige wood look.,active,Straight Plank,Grey,182 × 1220 mm · 5 mm,"Pattern: Straight plank
+Plank size: 182 × 1220 mm
+Thickness: 5 mm
+Wear layer: 0.3 mm
+Core: Waterproof rigid SPC
+Fitting: Click-lock, fitted as a floating floor
+Underlay: Attached to the back
+Click system: Unilin UniClic"
+gran-canaria,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/Gran_Canaria_Luxury_Click_Vinyl_Flooring_5mm_flooring_hallway.png?v=1784116329,2,Gran Canaria pale grey click vinyl planks with subtle wood grain in a hallway,,,,,,,
+gran-canaria,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/64c8b42a-5348-4f74-99a8-fb71665aa9cc.jpg?v=1793714286,3,Gran Canaria silver-grey click vinyl planks with darker grain in a customer's kitchen,,,,,,,
+gran-canaria,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/65b05cc1-4256-4149-a2eb-0f86c5ee83d5.jpg?v=1793714286,4,Gran Canaria light grey click vinyl flooring with visible oak grain through a customer's kitchen,,,,,,,
+gran-canaria,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/e9d02ac5-96c0-437a-a8e7-e32a0823126b.jpg?v=1793714286,5,Gran Canaria pale grey click vinyl planks with darker knots across a newly fitted kitchen,,,,,,,
+gran-canaria,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/real-homes-gran-canaria-straight-plank-dec-2026.jpg?v=1796569099,6,Gran Canaria straight plank flooring fitted in a hallway,,,,,,,
+gran-canaria,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/gran-canaria-p-og-106-pl-image-1_d69d6cc2-db9e-4996-83e1-4f32d969fe5b.jpg?v=1778348467,7,Gran Canaria flooring sample close-up showing light grey-beige tones and delicate wood grain,,,,,,,
+ivory-herringbone,Ivory Herringbone,"<p>Ivory Herringbone is a rigid-core SPC click vinyl floor with a pale cream wood look. The underlay is already attached to the back, and the herringbone blocks click together. Each one is 150 × 750 mm, 5 mm thick.</p>",True Fit Flooring,Flooring,"range, Herringbone, Light",TRUE,Title,Default Title,0,shopify,0,deny,manual,0.00,FALSE,TRUE,https://www.kwikfloors.co.uk/cdn/shop/files/Ivory_Flooring_Herringbone.png?v=1778343808,1,Ivory off-white herringbone click vinyl flooring with subtle pale grey grain in a bathroom,Ivory Herringbone · True Fit Flooring,Ivory Herringbone is a rigid-core SPC click vinyl floor with a pale cream wood look.,active,Herringbone,Light,150 × 750 mm · 5 mm,"Pattern: Herringbone
+Plank size: 150 × 750 mm
+Thickness: 5 mm
+Wear layer: 0.3 mm
+Core: Waterproof rigid SPC
+Fitting: Click-lock, fitted as a floating floor
+Underlay: Attached to the back
+Click system: Unilin UniClic"
+ivory-herringbone,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/Ivory_Kitchen_Herringbone.png?v=1778344833,2,Ivory pale cream herringbone click vinyl flooring with delicate wood grain in an open-plan kitchen,,,,,,,
+ivory-herringbone,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/Ivory_Hallway_Herringbone.png?v=1778344832,3,Ivory pale cream herringbone click vinyl flooring with subtle wood grain in a bright hallway,,,,,,,
+ivory-herringbone,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/cappadocia-p-og-108-hb-image-1_b9180300-f8ed-4066-8b5a-48f688c1f0ae.jpg?v=1778348551,4,Ivory herringbone click vinyl flooring swatch showing a pale off-white finish with faint grey markings,,,,,,,
+black-ash-herringbone,Black Ash Herringbone,"<p>Black Ash Herringbone is a rigid-core SPC click vinyl floor with a near-black charcoal ash look. The underlay is already attached to the back, and the herringbone blocks click together. Each one is 150 × 750 mm, 5 mm thick.</p>",True Fit Flooring,Flooring,"range, Herringbone, Dark",TRUE,Title,Default Title,0,shopify,0,deny,manual,0.00,FALSE,TRUE,https://www.kwikfloors.co.uk/cdn/shop/files/Black_Ash_Herringbone_Luxury_Click_Vinyl_Flooring_5mm_New_roomset_image.png?v=1781113270,1,Black Ash charcoal-black herringbone click vinyl flooring with subtle wood grain in a bathroom,Black Ash Herringbone · True Fit Flooring,Black Ash Herringbone is a rigid-core SPC click vinyl floor with a near-black charcoal ash look.,active,Herringbone,Dark,150 × 750 mm · 5 mm,"Pattern: Herringbone
+Plank size: 150 × 750 mm
+Thickness: 5 mm
+Wear layer: 0.3 mm
+Core: Waterproof rigid SPC
+Fitting: Click-lock, fitted as a floating floor
+Underlay: Attached to the back
+Click system: Unilin UniClic"
+black-ash-herringbone,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/Black_Ash_Herringbone_Luxury_Click_Vinyl_Flooring_5mm_Lifestyle_Hallway_New_df75d4a2-3475-4a34-93fe-d4d40ccacb04.png?v=1781113781,2,Black Ash dark charcoal herringbone click vinyl flooring with soft grey grain in a hallway,,,,,,,
+black-ash-herringbone,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/Black_Ash_Herringbone_Luxury_Click_Vinyl_Flooring_5mm_Lifestyle_Hallway_New_Close_Up.png?v=1781113309,3,Black Ash charcoal herringbone click vinyl close-up showing fine ash grain beside a window,,,,,,,
+black-ash-herringbone,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/halong-bay-p-og-107-hb-image-1_ad3ea265-8cc2-432b-8090-8ba14f31fc8c.jpg?v=1778350593,4,Black Ash herringbone click vinyl flooring close-up showing near-black tones and subtle wood grain,,,,,,,
+golden-oak,Golden Oak,"<p>Golden Oak is a rigid-core SPC click vinyl floor with a light golden oak look. The underlay is already attached to the back, and the planks click together. Each one is 228 × 1220 mm, 6 mm thick.</p>",True Fit Flooring,Flooring,"range, Straight Plank, Light",TRUE,Title,Default Title,0,shopify,0,deny,manual,0.00,FALSE,TRUE,https://www.kwikfloors.co.uk/cdn/shop/files/Sunlit_Modern_Bathroom_with_Golden_Oak_Flooring.png?v=1791288756,1,Golden Oak light honey-beige click vinyl flooring with fine grain and scattered knots in a bathroom,Golden Oak · True Fit Flooring,Golden Oak is a rigid-core SPC click vinyl floor with a light golden oak look.,active,Straight Plank,Light,228 × 1220 mm · 6 mm,"Pattern: Straight plank
+Plank size: 228 × 1220 mm
+Thickness: 6 mm
+Wear layer: 0.55 mm
+Core: Waterproof rigid SPC
+Fitting: Click-lock, fitted as a floating floor
+Underlay: Attached to the back
+Click system: Unilin UniClic"
+golden-oak,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/Warm_British_Kitchen_with_Golden_Oak_Floors.png?v=1791288806,2,Golden Oak pale golden-beige click vinyl planks with visible oak grain in a cream kitchen,,,,,,,
+golden-oak,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/Modern_British_Bedroom_with_Golden_Oak_Floor.png?v=1791288877,3,Golden Oak light honey-beige click vinyl flooring with darker knots and grain in a bedroom,,,,,,,
+golden-oak,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/golden_oak.jpg?v=1791281905,4,Golden Oak click vinyl close-up showing pale golden planks with flowing oak grain and small knots,,,,,,,
+amazon-oak,Amazon Oak,"<p>Amazon Oak is a rigid-core SPC click vinyl floor with a soft beige oak look. The underlay is already attached to the back, and the planks click together. Each one is 182 × 1220 mm, 5 mm thick.</p>",True Fit Flooring,Flooring,"range, Straight Plank, Light",TRUE,Title,Default Title,0,shopify,0,deny,manual,0.00,FALSE,TRUE,https://www.kwikfloors.co.uk/cdn/shop/files/NEW_Amazon_Oak_Luxury_Click_Vinyl_Flooring_5mm_Lifestyle_Image_New.png?v=1781638701,1,Amazon Oak light beige click vinyl planks with soft oak grain in a sunlit living room,Amazon Oak · True Fit Flooring,Amazon Oak is a rigid-core SPC click vinyl floor with a soft beige oak look.,active,Straight Plank,Light,182 × 1220 mm · 5 mm,"Pattern: Straight plank
+Plank size: 182 × 1220 mm
+Thickness: 5 mm
+Wear layer: 0.3 mm
+Core: Waterproof rigid SPC
+Fitting: Click-lock, fitted as a floating floor
+Underlay: Attached to the back
+Click system: Unilin UniClic"
+amazon-oak,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/NEW_Amazon_Oak_Luxury_Click_Vinyl_Flooring_5mm_Lifestyle_Image_New_Bathroom_Image.png?v=1781691911,2,Amazon Oak warm beige click vinyl flooring with subtle oak grain in a bathroom,,,,,,,
+amazon-oak,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/Amazon_Oak_Real_Homes_1.png?v=1781642188,3,Amazon Oak pale greige click vinyl planks with darker knots in a customer's hallway,,,,,,,
+amazon-oak,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/Amazon_Oak_Real_Homes_2.png?v=1781643320,4,Amazon Oak beige-grey click vinyl flooring with long wood grain in a customer's kitchen,,,,,,,
+amazon-oak,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/amazon-p-og-103-pl-image-1_1c3d5a14-0e09-4979-bb93-b32d882281c5.jpg?v=1778350767,5,"Amazon Oak click vinyl close-up showing pale beige tones, varied grain and darker knots",,,,,,,
+natural-oak,Natural Oak,"<p>Natural Oak is a rigid-core SPC click vinyl floor with a warm honey-beige oak look. The underlay is already attached to the back, and the planks click together. Each one is 228 × 1220 mm, 6 mm thick.</p>",True Fit Flooring,Flooring,"range, Straight Plank, Warm",TRUE,Title,Default Title,0,shopify,0,deny,manual,0.00,FALSE,TRUE,https://www.kwikfloors.co.uk/cdn/shop/files/Warm_Scandinavian_Bathroom_Retreat.png?v=1791370051,1,Natural Oak golden-beige click vinyl flooring with darker knots and flowing oak grain in a bathroom,Natural Oak · True Fit Flooring,Natural Oak is a rigid-core SPC click vinyl floor with a warm honey-beige oak look.,active,Straight Plank,Warm,228 × 1220 mm · 6 mm,"Pattern: Straight plank
+Plank size: 228 × 1220 mm
+Thickness: 6 mm
+Wear layer: 0.55 mm
+Core: Waterproof rigid SPC
+Fitting: Click-lock, fitted as a floating floor
+Underlay: Attached to the back
+Click system: Unilin UniClic"
+natural-oak,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/Cozy_Scandinavian_Living_Room_Retreat.png?v=1791370048,2,Natural Oak warm honey-beige click vinyl planks with darker knots in a living room,,,,,,,
+natural-oak,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/Sunlit_Scandinavian_Kitchen_and_Garden_Dining_Space.png?v=1791370047,3,Natural Oak golden-beige click vinyl flooring with darker oak grain in an open-plan kitchen,,,,,,,
+natural-oak,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/Natural_Oak_Close.webp?v=1790607507,4,"Natural Oak click vinyl close-up showing honey-beige tones, fine oak grain and small knots",,,,,,,
+taupe-oak,Taupe Oak,"<p>Taupe Oak is a rigid-core SPC click vinyl floor with a warm beige-brown oak look. The underlay is already attached to the back, and the planks click together. Each one is 228 × 1220 mm, 6 mm thick.</p>",True Fit Flooring,Flooring,"range, Straight Plank, Warm",TRUE,Title,Default Title,0,shopify,0,deny,manual,0.00,FALSE,TRUE,https://www.kwikfloors.co.uk/cdn/shop/files/Taupe_Oak_Luxury_Click_Vinyl_Flooring_6mm_2_new.png?v=1791382462,1,Taupe Oak warm beige-brown click vinyl flooring with soft oak grain and small knots in a bathroom,Taupe Oak · True Fit Flooring,Taupe Oak is a rigid-core SPC click vinyl floor with a warm beige-brown oak look.,active,Straight Plank,Warm,228 × 1220 mm · 6 mm,"Pattern: Straight plank
+Plank size: 228 × 1220 mm
+Thickness: 6 mm
+Wear layer: 0.55 mm
+Core: Waterproof rigid SPC
+Fitting: Click-lock, fitted as a floating floor
+Underlay: Attached to the back
+Click system: Unilin UniClic"
+taupe-oak,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/Taupe_Oak_Luxury_Click_Vinyl_Flooring_6mm_3_new.png?v=1791382462,2,Taupe Oak honey-beige click vinyl planks with fine oak grain and subtle knots in a home office,,,,,,,
+taupe-oak,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/Taupe_Oak_Luxury_Click_Vinyl_Flooring_6mm_new.png?v=1791382462,3,Taupe Oak warm beige click vinyl flooring with soft brown grain in a green kitchen,,,,,,,
+taupe-oak,,,,,,,,,,,,,,,,,https://www.kwikfloors.co.uk/cdn/shop/files/heritage-oak.jpg?v=1791282052,4,Taupe Oak click vinyl close-up showing beige-brown planks with fine oak grain and scattered knots,,,,,,,

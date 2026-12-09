@@ -4,6 +4,7 @@
   <ul class="tf-usp page-width" role="list">
     {%- for block in section.blocks -%}
       <li class="tf-usp__item" {{ block.shopify_attributes }}>
+        <span class="tf-usp__tick" aria-hidden="true"><svg viewBox="0 0 12 12" width="11" height="11" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M2.5 6.3l2.3 2.3 4.7-5"/></svg></span>
         {%- if block.settings.url != blank -%}
           <a class="tf-usp__link" href="{{ block.settings.url }}">{{ block.settings.text | escape }}</a>
         {%- else -%}
@@ -25,7 +26,7 @@
       "type": "color_scheme",
       "id": "color_scheme",
       "label": "Color scheme",
-      "default": "scheme-2"
+      "default": "scheme-3"
     }
   ],
   "blocks": [
@@ -42,9 +43,9 @@
     {
       "name": "True Fit trust strip",
       "blocks": [
-        { "type": "item", "settings": { "text": "Free visit" } },
-        { "type": "item", "settings": { "text": "Measured and quoted on the day" } },
-        { "type": "item", "settings": { "text": "50% deposit confirms your fitting" } }
+        { "type": "item", "settings": { "text": "Free Home Visit" } },
+        { "type": "item", "settings": { "text": "Expert Fitting" } },
+        { "type": "item", "settings": { "text": "Written Quote" } }
       ]
     }
   ]

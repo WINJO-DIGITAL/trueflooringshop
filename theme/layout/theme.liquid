@@ -404,5 +404,11 @@
     {%- if settings.cart_type == 'drawer' -%}
       <script src="{{ 'cart-drawer.js' | asset_url }}" defer="defer"></script>
     {%- endif -%}
+    {%- unless request.page_type == 'cart' or request.page_type == 'password' or request.path contains '/pages/book' or request.path contains '/checkout' -%}
+      <div class="tf-sticky" data-tf-sticky aria-hidden="true">
+        <a href="{{ routes.root_url }}pages/book">Book a Free Home Visit</a>
+      </div>
+      <script src="{{ 'tf-sticky-cta.js' | asset_url }}" defer="defer"></script>
+    {%- endunless -%}
   </body>
 </html>

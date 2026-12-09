@@ -1,93 +1,406 @@
 {
   "sections": {
     "hero": {
-      "type": "tf-room-hero",
+      "type": "tf-hero-jobs",
       "blocks": {
-        "r1": {
-          "type": "room",
+        "grey-kitchen": {
+          "type": "job",
           "settings": {
-            "title": "Living Room",
-            "floor": "Honey Oak",
-            "fallback": "tf-room-living.webp"
-          }
-        },
-        "r2": {
-          "type": "room",
-          "settings": {
-            "title": "Hall",
-            "floor": "Pale Oak",
-            "fallback": "tf-room-hall.webp"
-          }
-        },
-        "r3": {
-          "type": "room",
-          "settings": {
-            "title": "Bedroom",
-            "floor": "Greige Oak",
-            "fallback": "tf-room-bedroom.webp"
-          }
-        },
-        "r4": {
-          "type": "room",
-          "settings": {
-            "title": "Kitchen",
             "floor": "Grey Herringbone",
-            "fallback": "tf-room-kitchen.webp"
+            "place": "Kitchen",
+            "fallback": "tf-work-herringbone-grey-kitchen.webp"
+          }
+        },
+        "brown-doors": {
+          "type": "job",
+          "settings": {
+            "floor": "Herringbone",
+            "place": "Rich Oak Finish",
+            "fallback": "tf-work-herringbone-brown-doors.webp"
+          }
+        },
+        "light-kitchen": {
+          "type": "job",
+          "settings": {
+            "floor": "Light Herringbone",
+            "place": "Kitchen",
+            "fallback": "tf-work-light-herringbone-kitchen.webp"
+          }
+        },
+        "grey-bedroom": {
+          "type": "job",
+          "settings": {
+            "floor": "Plank",
+            "place": "Bedroom",
+            "fallback": "tf-work-plank-grey-bedroom.webp"
+          }
+        },
+        "warm-hall": {
+          "type": "job",
+          "settings": {
+            "floor": "Herringbone",
+            "place": "Hall to Conservatory",
+            "fallback": "tf-work-herringbone-warm-hall.webp"
           }
         }
       },
       "block_order": [
-        "r1",
-        "r2",
-        "r3",
-        "r4"
+        "grey-kitchen",
+        "brown-doors",
+        "light-kitchen",
+        "grey-bedroom",
+        "warm-hall"
       ],
       "settings": {
-        "eyebrow": "Example Room, Not a Finished Job",
-        "heading": "See It in the Room",
-        "button_label": "Book An Appointment",
-        "button_url": "#booking",
+        "heading": "Beautiful Floors, Properly Fitted.",
+        "text": "Click vinyl and SPC flooring, supplied and fitted across Blackpool & the Fylde Coast.",
+        "button_label": "Book a Free Home Visit",
+        "button_url": "/pages/book",
+        "link_label": "Browse the looks",
+        "link_url": "/collections/range",
+        "caption_label": "Real rooms, real fits",
         "autoplay": true,
-        "autoplay_seconds": 6
+        "autoplay_seconds": 5
+      }
+    },
+    "usp": {
+      "type": "tf-usp",
+      "blocks": {
+        "u1": {
+          "type": "item",
+          "settings": {
+            "text": "Free Home Visit"
+          }
+        },
+        "u2": {
+          "type": "item",
+          "settings": {
+            "text": "Expert Fitting"
+          }
+        },
+        "u3": {
+          "type": "item",
+          "settings": {
+            "text": "Written Quote"
+          }
+        }
+      },
+      "block_order": [
+        "u1",
+        "u2",
+        "u3"
+      ],
+      "settings": {
+        "color_scheme": "scheme-3"
+      }
+    },
+    "gallery": {
+      "type": "tf-work-gallery",
+      "blocks": {
+        "brown-doors": {
+          "type": "photo",
+          "settings": {
+            "floor": "Herringbone",
+            "place": "Rich Oak Finish",
+            "fallback": "tf-work-herringbone-brown-doors.webp"
+          }
+        },
+        "warm-hall": {
+          "type": "photo",
+          "settings": {
+            "floor": "Herringbone",
+            "place": "Hall to Conservatory",
+            "fallback": "tf-work-herringbone-warm-hall.webp"
+          }
+        },
+        "grey-kitchen": {
+          "type": "photo",
+          "settings": {
+            "floor": "Grey Herringbone",
+            "place": "Kitchen",
+            "fallback": "tf-work-herringbone-grey-kitchen.webp"
+          }
+        },
+        "light-doors": {
+          "type": "photo",
+          "settings": {
+            "floor": "Light Herringbone",
+            "place": "Patio Doors",
+            "fallback": "tf-work-light-herringbone-doors.webp"
+          }
+        },
+        "grey-hall": {
+          "type": "photo",
+          "settings": {
+            "floor": "Grey Herringbone",
+            "place": "Hallway",
+            "fallback": "tf-work-herringbone-grey-hall.webp"
+          }
+        },
+        "light-hall": {
+          "type": "photo",
+          "settings": {
+            "floor": "Light Herringbone",
+            "place": "Hallway",
+            "fallback": "tf-work-light-herringbone-hall-stairs.webp"
+          }
+        },
+        "hall-lounge": {
+          "type": "photo",
+          "settings": {
+            "floor": "Herringbone",
+            "place": "Hall and Lounge",
+            "fallback": "tf-work-hall-to-lounge.webp"
+          }
+        },
+        "light-hall-kitchen": {
+          "type": "photo",
+          "settings": {
+            "floor": "Light Herringbone",
+            "place": "Hall to Kitchen",
+            "fallback": "tf-work-light-herringbone-hall-kitchen.webp"
+          }
+        },
+        "conservatory-view": {
+          "type": "photo",
+          "settings": {
+            "floor": "Herringbone",
+            "place": "Conservatory",
+            "fallback": "tf-work-conservatory-view.webp"
+          }
+        },
+        "light-kitchen": {
+          "type": "photo",
+          "settings": {
+            "floor": "Light Herringbone",
+            "place": "Kitchen",
+            "fallback": "tf-work-light-herringbone-kitchen.webp"
+          }
+        },
+        "grey-bedroom": {
+          "type": "photo",
+          "settings": {
+            "floor": "Plank",
+            "place": "Bedroom",
+            "fallback": "tf-work-plank-grey-bedroom.webp"
+          }
+        },
+        "lounge-through": {
+          "type": "photo",
+          "settings": {
+            "floor": "One Floor",
+            "place": "Lounge to Conservatory",
+            "fallback": "tf-work-lounge-through.webp"
+          }
+        },
+        "conservatory-detail": {
+          "type": "photo",
+          "settings": {
+            "floor": "Herringbone",
+            "place": "Close Up",
+            "fallback": "tf-work-conservatory-floor.webp"
+          }
+        }
+      },
+      "block_order": [
+        "brown-doors",
+        "warm-hall",
+        "grey-kitchen",
+        "light-doors",
+        "grey-hall",
+        "light-hall",
+        "hall-lounge",
+        "light-hall-kitchen",
+        "conservatory-view",
+        "light-kitchen",
+        "grey-bedroom",
+        "lounge-through",
+        "conservatory-detail"
+      ],
+      "settings": {
+        "heading": "Floors We’ve Fitted",
+        "anchor": "recent-fits",
+        "color_scheme": "scheme-1"
       }
     },
     "range": {
       "type": "tf-range-picks",
       "settings": {
-        "heading": "Range",
-        "collection": "range",
-        "limit": 8,
-        "browse_label": "Browse All",
+        "heading": "Click Vinyl Flooring",
+        "intro": "Waterproof SPC click vinyl with the underlay already attached.",
+        "collection": "featured",
+        "limit": 4,
+        "browse_label": "Shop Vinyl",
         "color_scheme": "scheme-1"
       }
     },
-    "booking": {
-      "type": "tf-booking-form",
+    "by_floor": {
+      "type": "tf-tiles",
+      "blocks": {
+        "t1": {
+          "type": "tile",
+          "settings": {
+            "label": "Herringbone",
+            "note": "",
+            "url": "/collections/range/herringbone",
+            "fallback": "tf-look-honey-herringbone.webp"
+          }
+        },
+        "t2": {
+          "type": "tile",
+          "settings": {
+            "label": "Straight Plank",
+            "note": "",
+            "url": "/collections/range/straight-plank",
+            "fallback": "tf-look-natural-oak.webp"
+          }
+        },
+        "t3": {
+          "type": "tile",
+          "settings": {
+            "label": "Duratek",
+            "note": "SPC click",
+            "url": "/collections/range/duratek",
+            "fallback": "tf-look-slate-grey.webp"
+          }
+        }
+      },
+      "block_order": [
+        "t1",
+        "t2",
+        "t3"
+      ],
       "settings": {
-        "heading": "Book An Appointment",
-        "intro": "Name, phone, postcode and what needs doing. We’ll call you to confirm.",
-        "success_message": "We’ll be in touch shortly to arrange your visit. You can also call 07396 984948.",
-        "color_scheme": "scheme-1",
-        "aside_heading": "",
-        "aside_text": ""
+        "heading": "Shop by Floor",
+        "style": "wide",
+        "color_scheme": "scheme-1"
       }
     },
-    "contact": {
-      "type": "tf-contact-cards",
+    "by_colour": {
+      "type": "tf-tiles",
+      "blocks": {
+        "t1": {
+          "type": "tile",
+          "settings": {
+            "label": "Light",
+            "note": "",
+            "url": "/collections/range/light",
+            "fallback": "tf-look-pale-oak.webp"
+          }
+        },
+        "t2": {
+          "type": "tile",
+          "settings": {
+            "label": "Warm",
+            "note": "",
+            "url": "/collections/range/warm",
+            "fallback": "tf-look-honey-oak.webp"
+          }
+        },
+        "t3": {
+          "type": "tile",
+          "settings": {
+            "label": "Grey",
+            "note": "",
+            "url": "/collections/range/grey",
+            "fallback": "tf-look-greige-oak.webp"
+          }
+        },
+        "t4": {
+          "type": "tile",
+          "settings": {
+            "label": "Dark",
+            "note": "",
+            "url": "/collections/range/dark",
+            "fallback": "tf-look-smoked-oak.webp"
+          }
+        }
+      },
+      "block_order": [
+        "t1",
+        "t2",
+        "t3",
+        "t4"
+      ],
       "settings": {
-        "heading": "Get in touch",
-        "instagram_name": "Truefitflooring1969",
-        "facebook_name": "True Fit Flooring",
-        "color_scheme": "scheme-1",
-        "padding_top": 32,
-        "padding_bottom": 32
+        "heading": "Shop by Colour",
+        "style": "round",
+        "color_scheme": "scheme-1"
+      }
+    },
+    "book": {
+      "type": "tf-book-box",
+      "settings": {
+        "heading": "Book a Free Home Visit",
+        "button_label": "Pick a Time",
+        "button_url": "/pages/book",
+        "color_scheme": "scheme-1"
+      }
+    },
+    "areas": {
+      "type": "tf-areas",
+      "settings": {
+        "heading": "Areas We Cover",
+        "intro": "We supply and fit click vinyl and SPC flooring across Blackpool and the Fylde Coast, including:",
+        "towns": "Blackpool, Bispham, Marton, Lytham, St Annes, Fleetwood, Cleveleys, Thornton, Poulton-le-Fylde, Carleton, Staining, Kirkham, Wesham, Freckleton, Warton, Wrea Green, Elswick, Great Eccleston, Singleton, Hambleton, Preesall, Knott End-on-Sea.",
+        "color_scheme": "scheme-1"
+      }
+    },
+    "faq": {
+      "type": "tf-faq",
+      "blocks": {
+        "f-what-is-lvt": {
+          "type": "faq",
+          "settings": {
+            "question": "What is LVT Flooring?",
+            "answer": "<p>LVT stands for luxury vinyl tile. It is a layered vinyl floor with a printed design layer and a clear wear layer on top, made to look like wood or stone. It comes as planks or tiles.</p><p>There are two main types. Glue-down LVT is stuck to a smooth, prepared subfloor. Click LVT, often with a rigid core, locks together and usually floats over an underlay. Feel, thickness and wear layer vary a lot between products, so check each product's specification.</p><p><a href=\"/collections/range\">Browse LVT</a></p>"
+          }
+        },
+        "f-what-is-spc": {
+          "type": "faq",
+          "settings": {
+            "question": "What is SPC Flooring, and How is it Different from LVT?",
+            "answer": "<p>SPC stands for stone plastic composite. It is a type of luxury vinyl floor with a rigid, solid core, a printed design layer and a clear wear layer on top. Most SPC is click-lock, so it floats over the subfloor, and many ranges come with the underlay already attached.</p><p>LVT is the wider name for luxury vinyl. Classic LVT is thinner and more flexible, and is often glued down to a very smooth subfloor. SPC is thicker and more rigid, so it copes better with small imperfections in a sound, level base. Our Duratek range is SPC click vinyl, in straight plank and herringbone.</p><p><a href=\"/collections/range\">Browse Vinyl Flooring</a></p>"
+          }
+        },
+        "f-how-much": {
+          "type": "faq",
+          "settings": {
+            "question": "How Much Flooring Do I Need?",
+            "answer": "<p>Measure the length and width of each room in metres at the widest points, multiply them to get square metres (m²), and add the rooms together. Then add extra for cuts and waste: around 10% for most straight-laid rooms, and 15% or more for herringbone, chevron or rooms with lots of corners.</p><p>Flooring is sold in whole packs, so divide the total by the coverage of one pack and round up. The calculator on each product page does this for you. For a supply-and-fit job we measure on site and confirm the figure in your quote.</p>"
+          }
+        },
+        "f-areas-covered": {
+          "type": "faq",
+          "settings": {
+            "question": "Which Areas Do You Cover?",
+            "answer": "<p>We supply and fit flooring across Blackpool and the Fylde Coast, including Blackpool, Bispham, Marton, Lytham, St Annes, Fleetwood, Cleveleys, Thornton, Poulton-le-Fylde, Carleton, Staining, Kirkham, Wesham, Freckleton, Warton, Wrea Green, Elswick, Great Eccleston, Singleton, Hambleton, Preesall and Knott End-on-Sea.</p><p><a href=\"/pages/book\">Book a Free Home Visit</a></p>"
+          }
+        }
+      },
+      "block_order": [
+        "f-what-is-lvt",
+        "f-what-is-spc",
+        "f-how-much",
+        "f-areas-covered"
+      ],
+      "settings": {
+        "heading": "Common Questions",
+        "link_label": "All Guides and FAQs",
+        "link_url": "/pages/guides",
+        "color_scheme": "scheme-1"
       }
     }
   },
   "order": [
     "hero",
+    "usp",
+    "gallery",
     "range",
-    "booking",
-    "contact"
+    "by_floor",
+    "by_colour",
+    "book",
+    "areas",
+    "faq"
   ]
 }

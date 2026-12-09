@@ -1,0 +1,35 @@
+<div class="tf-cols color-{{ section.settings.color_scheme }} gradient">
+  <div class="page-width">
+    <div class="tf-cols__grid tf-cols__grid--{{ section.blocks.size }}">
+      {%- for block in section.blocks -%}
+        <div class="tf-cols__col" {{ block.shopify_attributes }}>
+          <h2 class="tf-cols__title">{{ block.settings.heading | escape }}</h2>
+          <div class="tf-cols__body rte">{{ block.settings.text }}</div>
+        </div>
+      {%- endfor -%}
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "True Fit text columns",
+  "tag": "section",
+  "class": "section",
+  "max_blocks": 3,
+  "settings": [
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" }
+  ],
+  "blocks": [
+    {
+      "type": "column",
+      "name": "Column",
+      "settings": [
+        { "type": "text", "id": "heading", "label": "Heading", "default": "What We Fit" },
+        { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Write here.</p>" }
+      ]
+    }
+  ],
+  "presets": [{ "name": "True Fit text columns", "blocks": [{ "type": "column" }, { "type": "column" }] }]
+}
+{% endschema %}

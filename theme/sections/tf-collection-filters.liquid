@@ -1,0 +1,89 @@
+{%- comment -%}
+  Chip rows to narrow the vinyl range by floor type and by colour. Uses the collection's own tags, so no app is needed:
+  /collections/range/herringbone, /collections/range/light, or both together (/collections/range/light+herringbone).
+{%- endcomment -%}
+{%- liquid
+  assign tf_floor_tags = section.settings.floor_tags | split: ','
+  assign tf_colour_tags = section.settings.colour_tags | split: ','
+  assign tf_current = current_tags
+-%}
+<div class="tf-filters color-{{ section.settings.color_scheme }} gradient">
+  <div class="page-width">
+    <nav class="tf-filters__nav" aria-label="Filter the range">
+      {%- for group in (1..2) -%}
+        {%- liquid
+          if group == 1
+            assign tf_tags = tf_floor_tags
+            assign tf_other = tf_colour_tags
+            assign tf_label = 'Floor'
+            assign tf_all_label = 'All Vinyl'
+          else
+            assign tf_tags = tf_colour_tags
+            assign tf_other = tf_floor_tags
+            assign tf_label = 'Colour'
+            assign tf_all_label = 'Any Colour'
+          endif
+          assign tf_kept = ''
+          for tag in tf_current
+            for o in tf_other
+              assign o_clean = o | strip
+              if tag == o_clean
+                assign tf_kept = tag
+              endif
+            endfor
+          endfor
+          assign tf_any_active = false
+          for tag in tf_current
+            for t in tf_tags
+              assign t_clean = t | strip
+              if tag == t_clean
+                assign tf_any_active = true
+              endif
+            endfor
+          endfor
+        -%}
+        <div class="tf-filters__group" role="group" aria-label="{{ tf_label }}">
+          {%- if tf_kept != blank -%}
+            {%- assign tf_kept_handle = tf_kept | handle -%}
+            {%- assign tf_all_url = collection.url | append: '/' | append: tf_kept_handle -%}
+          {%- else -%}
+            {%- assign tf_all_url = collection.url -%}
+          {%- endif -%}
+          <a class="tf-chip{% unless tf_any_active %} is-active{% endunless %}" href="{{ tf_all_url }}"{% unless tf_any_active %} aria-current="true"{% endunless %}>{{ tf_all_label }}</a>
+          {%- for t in tf_tags -%}
+            {%- liquid
+              assign t_clean = t | strip
+              assign tf_is_active = false
+              if tf_current contains t_clean
+                assign tf_is_active = true
+              endif
+              assign tf_a = t_clean | handle
+              if tf_kept != blank
+                assign tf_b = tf_kept | handle
+                assign tf_target = tf_a | append: '+' | append: tf_b
+              else
+                assign tf_target = tf_a
+              endif
+            -%}
+            {%- if collection.all_tags contains t_clean -%}
+              <a class="tf-chip{% if tf_is_active %} is-active{% endif %}" href="{{ collection.url }}/{{ tf_target }}"{% if tf_is_active %} aria-current="true"{% endif %}>{{ t_clean | escape }}</a>
+            {%- endif -%}
+          {%- endfor -%}
+        </div>
+      {%- endfor -%}
+    </nav>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "True Fit range filters",
+  "tag": "section",
+  "class": "section tf-section-flush",
+  "settings": [
+    { "type": "text", "id": "floor_tags", "label": "Floor type tags (comma separated)", "default": "Herringbone, Straight Plank, Duratek" },
+    { "type": "text", "id": "colour_tags", "label": "Colour tags (comma separated)", "default": "Light, Warm, Grey, Dark" },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" }
+  ]
+}
+{% endschema %}

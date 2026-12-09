@@ -50,16 +50,48 @@ mutation {
   }
 }
 
+# ---- 1d. Specifications (shown as a table on the product page) ----------------
+# One "Label: value" per line, e.g. "Thickness: 6.5mm"
+mutation {
+  metafieldDefinitionCreate(definition: {
+    name: "Specifications"
+    namespace: "custom"
+    key: "specifications"
+    description: "One 'Label: value' per line, shown as a table on the product page"
+    type: "multi_line_text_field"
+    ownerType: PRODUCT
+    pin: false
+  }) {
+    createdDefinition { id name }
+    userErrors { field message code }
+  }
+}
+
 # ---- 2. The "range" collection (run AFTER importing products.csv) -------------
 # Automated collection: every product tagged "range". Handle becomes /collections/range.
 mutation {
   collectionCreate(input: {
-    title: "Our Range"
+    title: "Vinyl Flooring"
     handle: "range"
-    descriptionHtml: "<p>Eight floors in straight plank and herringbone, from pale oak to dark grey. Ask for a sample visit or book a free visit to see them in your room.</p>"
+    descriptionHtml: "<p>Click vinyl and SPC flooring in herringbone and straight plank. Book a free home visit to see them in your room.</p>"
     ruleSet: {
       appliedDisjunctively: false
       rules: [{ column: TAG, relation: EQUALS, condition: "range" }]
+    }
+  }) {
+    collection { id handle title }
+    userErrors { field message }
+  }
+}
+
+# ---- 3. The "featured" collection (the four floors on the home page) ----------
+mutation {
+  collectionCreate(input: {
+    title: "Featured"
+    handle: "featured"
+    ruleSet: {
+      appliedDisjunctively: false
+      rules: [{ column: TAG, relation: EQUALS, condition: "featured" }]
     }
   }) {
     collection { id handle title }

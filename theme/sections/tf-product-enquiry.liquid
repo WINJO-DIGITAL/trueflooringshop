@@ -1,0 +1,118 @@
+{%- liquid
+  assign tf_privacy_url = shop.privacy_policy.url
+  if tf_privacy_url == blank
+    assign tf_privacy_url = routes.root_url | append: 'policies/privacy-policy'
+  endif
+-%}
+<div id="ask" class="tf-ask color-{{ section.settings.color_scheme }} gradient">
+  <div class="page-width tf-ask__grid">
+    <div class="tf-ask__card">
+      {%- form 'contact', id: 'TfAskForm', class: 'tf-form' -%}
+        {%- if form.posted_successfully? -%}
+          <div class="tf-booking__success" role="status" tabindex="-1" id="TfAskSuccess">
+            <p class="tf-booking__success-title">Thank you.</p>
+            <p>{{ section.settings.success_message | escape }}</p>
+          </div>
+          <script>document.getElementById('TfAskSuccess').focus();</script>
+        {%- else -%}
+          <h2 class="tf-ask__title">{{ section.settings.heading | escape }}</h2>
+          {%- if product != blank -%}
+            <p class="tf-ask__about">About: <strong>{{ product.title | escape }}</strong></p>
+            <input type="hidden" name="contact[Floor]" value="{{ product.title | escape }}">
+          {%- endif -%}
+          <input type="hidden" name="contact[Enquiry type]" value="True Fit Flooring product enquiry">
+          {%- if form.errors -%}
+            <div class="tf-form__summary" role="alert" tabindex="-1">
+              <p class="tf-form__summary-title">Your message has not been sent</p>
+              <ul>
+                {%- for field in form.errors -%}
+                  <li>{%- if field == 'form' -%}{{ form.errors.messages[field] }}{%- else -%}{{ form.errors.translated_fields[field] | capitalize }} {{ form.errors.messages[field] }}{%- endif -%}</li>
+                {%- endfor -%}
+              </ul>
+            </div>
+          {%- endif -%}
+          <div class="tf-form__grid">
+            <div class="tf-field tf-field--wide">
+              <label class="tf-field__label" for="TfAsk-need">What do you need?</label>
+              <select class="field__input" id="TfAsk-need" name="contact[What do you need]">
+                <option>A quote for supply and fit</option>
+                <option>Fitting only, I have my floor</option>
+                <option>A sample</option>
+                <option>A question</option>
+              </select>
+            </div>
+            <div class="tf-field tf-field--wide">
+              <label class="tf-field__label" for="TfAsk-name">Your name <span class="tf-field__req" aria-hidden="true">*</span></label>
+              <input class="field__input" type="text" id="TfAsk-name" name="contact[name]" value="{{ form.name }}" autocomplete="name" required aria-required="true">
+            </div>
+            <div class="tf-field">
+              <label class="tf-field__label" for="TfAsk-phone">Phone <span class="tf-field__req" aria-hidden="true">*</span></label>
+              <input class="field__input" type="tel" id="TfAsk-phone" name="contact[phone]" value="{{ form.phone }}" autocomplete="tel" inputmode="tel" required aria-required="true">
+            </div>
+            <div class="tf-field">
+              <label class="tf-field__label" for="TfAsk-email">Email <span class="tf-field__req" aria-hidden="true">*</span></label>
+              <input class="field__input" type="email" id="TfAsk-email" name="contact[email]" value="{{ form.email }}" autocomplete="email" required aria-required="true">
+            </div>
+            <div class="tf-field">
+              <label class="tf-field__label" for="TfAsk-postcode">Postcode</label>
+              <input class="field__input" type="text" id="TfAsk-postcode" name="contact[Postcode]" autocomplete="postal-code" autocapitalize="characters">
+            </div>
+            <div class="tf-field">
+              <label class="tf-field__label" for="TfAsk-area">Area (m², if known)</label>
+              <input class="field__input" type="text" id="TfAsk-area" name="contact[Area m2]" inputmode="decimal">
+            </div>
+            <div class="tf-field tf-field--wide">
+              <label class="tf-field__label" for="TfAsk-rooms">Rooms</label>
+              <input class="field__input" type="text" id="TfAsk-rooms" name="contact[Rooms]" placeholder="Kitchen and Hall">
+            </div>
+            <div class="tf-field tf-field--wide">
+              <label class="tf-field__label" for="TfAsk-body">Your message</label>
+              <textarea class="text-area field__input" id="TfAsk-body" name="contact[body]" rows="4" placeholder="Tell us about the room, the subfloor if you know it, and when you would like the work done."></textarea>
+            </div>
+            <div class="tf-field tf-field--wide">
+              <label class="tf-field__label" for="TfAsk-reply">Best way to reply</label>
+              <select class="field__input" id="TfAsk-reply" name="contact[Preferred contact]">
+                <option>Phone</option>
+                <option>Email</option>
+                <option>Either</option>
+              </select>
+            </div>
+            <div class="tf-field tf-field--wide">
+              <label class="tf-choice tf-choice--consent" for="TfAsk-consent">
+                <input type="checkbox" id="TfAsk-consent" name="contact[Consent]" value="Agreed" required aria-required="true">
+                <span>I agree that True Fit Flooring can use these details to reply. See the <a href="{{ tf_privacy_url }}">privacy policy</a>.</span>
+              </label>
+            </div>
+          </div>
+          <button type="submit" class="button tf-form__submit">{{ section.settings.button_label | escape }}</button>
+        {%- endif -%}
+      {%- endform -%}
+    </div>
+    <aside class="tf-ask__aside">
+      <h2 class="tf-ask__aside-title">{{ section.settings.aside_heading | escape }}</h2>
+      <p>{{ section.settings.aside_text | escape }}</p>
+      {%- if section.settings.aside_url != blank -%}
+        <a class="tf-ask__aside-link" href="{{ section.settings.aside_url }}">{{ section.settings.aside_link_label | escape }}</a>
+      {%- endif -%}
+    </aside>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "True Fit ask about floor",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Ask About This Floor or Get a Fitted Price" },
+    { "type": "text", "id": "button_label", "label": "Button text", "default": "Send" },
+    { "type": "text", "id": "success_message", "label": "Message after the form is sent", "default": "We’ll come back to you shortly. You can also call 07396 984948." },
+    { "type": "text", "id": "aside_heading", "label": "Side note heading", "default": "Supply and Fit" },
+    { "type": "textarea", "id": "aside_text", "label": "Side note text", "default": "We measure, check the subfloor and give you a written quote before any work starts." },
+    { "type": "text", "id": "aside_link_label", "label": "Side note link text", "default": "How Supply and Fit Works" },
+    { "type": "url", "id": "aside_url", "label": "Side note link" },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" }
+  ],
+  "presets": [{ "name": "True Fit ask about floor" }]
+}
+{% endschema %}

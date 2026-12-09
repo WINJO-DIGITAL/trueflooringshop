@@ -1,0 +1,156 @@
+{
+  "sections": {
+    "faq": {
+      "type": "tf-faq",
+      "blocks": {
+        "g1": {
+          "type": "group",
+          "settings": {
+            "title": "Choosing Your Floor",
+            "intro": "Straight answers to the questions we are asked most when people start looking."
+          }
+        },
+        "f-what-is-lvt": {
+          "type": "faq",
+          "settings": {
+            "question": "What is LVT Flooring?",
+            "answer": "<p>LVT stands for luxury vinyl tile. It is a layered vinyl floor with a printed design layer and a clear wear layer on top, made to look like wood or stone. It comes as planks or tiles.</p><p>There are two main types. Glue-down LVT is stuck to a smooth, prepared subfloor. Click LVT, often with a rigid core, locks together and usually floats over an underlay. Feel, thickness and wear layer vary a lot between products, so check each product's specification.</p><p><a href=\"/collections/range\">Browse LVT</a></p>"
+          }
+        },
+        "f-what-is-spc": {
+          "type": "faq",
+          "settings": {
+            "question": "What is SPC Flooring, and How is it Different from LVT?",
+            "answer": "<p>SPC stands for stone plastic composite. It is a type of luxury vinyl floor with a rigid, solid core, a printed design layer and a clear wear layer on top. Most SPC is click-lock, so it floats over the subfloor, and many ranges come with the underlay already attached.</p><p>LVT is the wider name for luxury vinyl. Classic LVT is thinner and more flexible, and is often glued down to a very smooth subfloor. SPC is thicker and more rigid, so it copes better with small imperfections in a sound, level base. Our Duratek range is SPC click vinyl, in straight plank and herringbone.</p><p><a href=\"/collections/range\">Browse Vinyl Flooring</a></p>"
+          }
+        },
+        "f-lvt-vs-laminate": {
+          "type": "faq",
+          "settings": {
+            "question": "What is the Difference Between LVT and Laminate?",
+            "answer": "<p>Both give a wood or stone look at a lower cost than the real thing. Laminate has a wood-fibre core with a printed, hard-wearing top layer. LVT is made mainly of vinyl.</p><p>In practice, LVT is generally warmer and quieter underfoot and copes better with moisture, which is why it is often chosen for kitchens and hallways. Laminate is often a little cheaper and is well suited to living rooms and bedrooms. Many laminates should not be used in bathrooms. The exact water resistance of any floor depends on the product, so we always check the manufacturer's guidance for the room you have in mind.</p><p><a href=\"/collections/range\">Browse Vinyl Flooring</a></p>"
+          }
+        },
+        "f-lvt-kitchens": {
+          "type": "faq",
+          "settings": {
+            "question": "Is LVT Suitable for Kitchens?",
+            "answer": "<p>Many LVT floors are designed for kitchens: they are comfortable to stand on, easy to clean and handle everyday spills when wiped up. Suitability still depends on the specific product and on a sound, level, dry subfloor.</p><p>Each product page lists the rooms it is recommended for once we have confirmed this with the supplier. If a product does not say, ask us before you buy.</p>"
+          }
+        },
+        "f-best-for-room": {
+          "type": "faq",
+          "settings": {
+            "question": "Which Flooring is Best for My Room?",
+            "answer": "<p>Kitchens and hallways: a hard-wearing floor that is easy to clean, which often means LVT or tile. Living rooms and bedrooms: LVT or laminate both work well; laminate can be the budget-friendly choice. Bathrooms: choose a product the manufacturer says is suitable for bathrooms, or tile. Busy households with pets and children: look for a thicker wear layer and a textured finish that hides marks.</p><p>If you are unsure, book a free home visit. We look at the room, the subfloor and how you use the space, then recommend options.</p><p><a href=\"/collections/range\">Shop by Room</a></p>"
+          }
+        },
+        "f-before-buying": {
+          "type": "faq",
+          "settings": {
+            "question": "What Should I Consider Before Buying Flooring?",
+            "answer": "<p>The room and how it is used, the condition of the subfloor (concrete, boards, old tiles), underfloor heating, door heights and thresholds, the look and finish you want, and your total budget including underlay, trims, preparation and fitting.</p><p>Order everything from the same batch and allow extra for cuts. If you are fitting it yourself, read the manufacturer's installation instructions first.</p>"
+          }
+        },
+        "g2": {
+          "type": "group",
+          "settings": {
+            "title": "Measuring and Ordering",
+            "intro": "How to work out what you need and how ordering works."
+          }
+        },
+        "f-how-much": {
+          "type": "faq",
+          "settings": {
+            "question": "How Much Flooring Do I Need?",
+            "answer": "<p>Measure the length and width of each room in metres at the widest points, multiply them to get square metres (m²), and add the rooms together. Then add extra for cuts and waste: around 10% for most straight-laid rooms, and 15% or more for herringbone, chevron or rooms with lots of corners.</p><p>Flooring is sold in whole packs, so divide the total by the coverage of one pack and round up. The calculator on each product page does this for you. For a supply-and-fit job we measure on site and confirm the figure in your quote.</p>"
+          }
+        },
+        "f-samples": {
+          "type": "faq",
+          "settings": {
+            "question": "Can I See Samples?",
+            "answer": "<p>Yes. Ask about a sample on any product page, or book a free home visit and we will bring options to look at in your own light.</p><p><a href=\"/pages/contact\">Ask for a Sample</a></p>"
+          }
+        },
+        "g3": {
+          "type": "group",
+          "settings": {
+            "title": "Fitting and Quotes",
+            "intro": "What happens when you want True Fit Flooring to do the work."
+          }
+        },
+        "f-installation": {
+          "type": "faq",
+          "settings": {
+            "question": "Does True Fit Flooring Offer Installation?",
+            "answer": "<p>Yes. We supply and fit click vinyl and SPC flooring, and we can also fit flooring you have already bought, such as laminate or tiles. A fitted job covers checking and preparing the subfloor, underlay where needed, fitting, trims and thresholds, and leaving the room tidy.</p><p><a href=\"/pages/supply-fit\">How Supply and Fit Works</a></p>"
+          }
+        },
+        "f-quotation": {
+          "type": "faq",
+          "settings": {
+            "question": "How Do I Get a Flooring Quotation?",
+            "answer": "<p>Book a free home visit, or send us a message with your rooms and measurements. After measuring we send you a written quote that lists the flooring, preparation, underlay, trims and labour. Nothing is booked or charged until you accept.</p><p><a href=\"/pages/book\">Book a Free Home Visit</a> · <a href=\"/pages/contact\">Ask for a Quote</a></p>"
+          }
+        },
+        "f-areas-covered": {
+          "type": "faq",
+          "settings": {
+            "question": "Which Areas Do You Cover?",
+            "answer": "<p>We supply and fit flooring across Blackpool and the Fylde Coast, including Blackpool, Bispham, Marton, Lytham, St Annes, Fleetwood, Cleveleys, Thornton, Poulton-le-Fylde, Carleton, Staining, Kirkham, Wesham, Freckleton, Warton, Wrea Green, Elswick, Great Eccleston, Singleton, Hambleton, Preesall and Knott End-on-Sea.</p><p><a href=\"/pages/book\">Book a Free Home Visit</a></p>"
+          }
+        },
+        "f-subfloor": {
+          "type": "faq",
+          "settings": {
+            "question": "Does My Subfloor Need Preparing?",
+            "answer": "<p>Usually some preparation is needed. Click floors need a flat, sound base; glue-down LVT needs a very smooth one, often achieved with a levelling compound or plywood. Old floor coverings may need removing. We check this on the visit and include it in the quote so there are no surprises.</p>"
+          }
+        },
+        "g4": {
+          "type": "group",
+          "settings": {
+            "title": "Looking After Your Floor",
+            "intro": "Simple care that keeps floors looking good."
+          }
+        },
+        "f-cleaning": {
+          "type": "faq",
+          "settings": {
+            "question": "How Do I Clean LVT and Laminate?",
+            "answer": "<p>Sweep or vacuum regularly to remove grit, then clean with a damp, well-wrung mop and a cleaner suitable for the floor. Avoid steam mops, harsh chemicals and standing water unless the manufacturer says otherwise. Felt pads under furniture and a mat at the door help prevent scratches.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "g1",
+        "f-what-is-lvt",
+        "f-what-is-spc",
+        "f-lvt-vs-laminate",
+        "f-lvt-kitchens",
+        "f-best-for-room",
+        "f-before-buying",
+        "g2",
+        "f-how-much",
+        "f-samples",
+        "g3",
+        "f-installation",
+        "f-quotation",
+        "f-areas-covered",
+        "f-subfloor",
+        "g4",
+        "f-cleaning"
+      ],
+      "settings": {
+        "heading": "Flooring Guides and FAQs",
+        "page_title": true,
+        "intro": "Straight answers to the questions we are asked most.",
+        "color_scheme": "scheme-1"
+      }
+    }
+  },
+  "order": [
+    "faq"
+  ]
+}
