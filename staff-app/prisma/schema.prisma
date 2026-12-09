@@ -1,0 +1,178 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+// Note that some adapters may set a maximum length for the String type by default, please ensure your strings are long
+// enough when changing adapters.
+// See https://www.prisma.io/docs/orm/reference/prisma-schema-reference#string for more information
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Session {
+  id            String    @id
+  shop          String
+  state         String
+  isOnline      Boolean   @default(false)
+  scope         String?
+  expires       DateTime?
+  accessToken   String
+  userId        BigInt?
+  firstName     String?
+  lastName      String?
+  email         String?
+  accountOwner  Boolean   @default(false)
+  locale        String?
+  collaborator  Boolean?  @default(false)
+  emailVerified Boolean?  @default(false)
+  refreshToken        String?
+  refreshTokenExpires DateTime?
+}
+
+// ---- True Fit Flooring staff area (everything below is owned by the shop, keyed by shop domain) ----
+
+model Staff {
+  id        String   @id @default(cuid())
+  shop      String
+  // Shopify staff member id (gid) or email; owner is whoever installed the app.
+  email     String
+  name      String   @default("")
+  role      String   @default("staff") // "owner" | "staff"
+  active    Boolean  @default(true)
+  createdAt DateTime @default(now())
+
+  @@unique([shop, email])
+}
+
+model Customer {
+  id        String    @id @default(cuid())
+  shop      String
+  name      String
+  email     String    @default("")
+  phone     String    @default("")
+  address   String    @default("")
+  postcode  String    @default("")
+  shopifyCustomerId String?
+  createdAt DateTime  @default(now())
+  enquiries Enquiry[]
+  quotes    Quote[]
+
+  @@index([shop, email])
+}
+
+model Enquiry {
+  id          String   @id @default(cuid())
+  shop        String
+  customerId  String
+  customer    Customer @relation(fields: [customerId], references: [id])
+  status      String   @default("new") // new|contacted|visit_offered|visit_booked|quoted|won|lost
+  lostReason  String   @default("")
+  source      String   @default("website") // website|phone|walk_in|referral|facebook|instagram|other
+  kind        String   @default("fit")     // fit | supply | callback
+  description String   @default("")
+  roomCount   Int?
+  dedupeKey   String
+  consentText Boolean  @default(false)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  notes       Note[]
+  slots       VisitSlot[]
+  quotes      Quote[]
+
+  @@unique([shop, dedupeKey])
+  @@index([shop, status, createdAt])
+}
+
+model Note {
+  id        String   @id @default(cuid())
+  enquiryId String
+  enquiry   Enquiry  @relation(fields: [enquiryId], references: [id], onDelete: Cascade)
+  author    String   @default("")
+  body      String
+  createdAt DateTime @default(now())
+}
+
+model VisitSlot {
+  id        String   @id @default(cuid())
+  shop      String
+  enquiryId String?
+  enquiry   Enquiry? @relation(fields: [enquiryId], references: [id])
+  startsAt  DateTime
+  endsAt    DateTime
+  status    String   @default("offered") // offered|booked|done|cancelled
+  token     String   @unique @default(cuid())
+  createdAt DateTime @default(now())
+
+  @@index([shop, startsAt])
+}
+
+model Quote {
+  id            String      @id @default(cuid())
+  shop          String
+  enquiryId     String?
+  enquiry       Enquiry?    @relation(fields: [enquiryId], references: [id])
+  customerId    String
+  customer      Customer    @relation(fields: [customerId], references: [id])
+  status        String      @default("draft") // draft|sent|accepted|declined|expired
+  vatBps        Int         @default(0)
+  depositPence  Int         @default(0)
+  expiryDate    String?     // YYYY-MM-DD (London)
+  token         String      @unique @default(cuid())
+  shopifyDraftOrderId String?
+  invoiceUrl    String?
+  sentAt        DateTime?
+  createdAt     DateTime    @default(now())
+  updatedAt     DateTime    @updatedAt
+  items         QuoteItem[]
+
+  @@index([shop, status])
+}
+
+model QuoteItem {
+  id            String @id @default(cuid())
+  quoteId       String
+  quote         Quote  @relation(fields: [quoteId], references: [id], onDelete: Cascade)
+  kind          String @default("item") // item | discount (owner-only)
+  description   String
+  quantityMilli Int    @default(1000)
+  unitPence     Int    @default(0)
+  sort          Int    @default(0)
+}
+
+model Message {
+  id        String    @id @default(cuid())
+  shop      String
+  channel   String    // email | sms
+  purpose   String    // service | followup | internal
+  toAddress String
+  subject   String    @default("")
+  body      String
+  status    String    @default("pending") // pending|opened|sent|skipped
+  reason    String    @default("")
+  enquiryId String?
+  createdAt DateTime  @default(now())
+  sentAt    DateTime?
+
+  @@index([shop, status, channel])
+}
+
+model Suppression {
+  id         String   @id @default(cuid())
+  shop       String
+  identifier String   // normalised email or phone
+  scope      String   // followup | all
+  createdAt  DateTime @default(now())
+
+  @@unique([shop, identifier])
+}
+
+model Setting {
+  shop  String
+  key   String
+  value String
+  @@id([shop, key])
+}
