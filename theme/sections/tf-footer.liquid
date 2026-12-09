@@ -1,0 +1,96 @@
+{%- liquid
+  assign tf_tel = settings.tf_phone_tel | default: '07396984948'
+  assign tf_disp = settings.tf_phone_display | default: '07396 984948'
+-%}
+<footer class="tf-footer">
+  <div class="tf-footer__inner page-width">
+    <div class="tf-footer__brand">
+      <a class="tf-footer__logo" href="{{ routes.root_url }}">
+        <img src="{{ 'tf-logo.jpg' | asset_url }}" alt="{{ settings.tf_business_name | default: shop.name | escape }}" width="160" height="66" loading="lazy" decoding="async">
+      </a>
+      {%- if section.settings.blurb != blank -%}
+        <p class="tf-footer__blurb">{{ section.settings.blurb | escape }}</p>
+      {%- endif -%}
+    </div>
+
+    <div class="tf-footer__col">
+      <p class="tf-footer__title">{{ section.settings.links_heading | escape }}</p>
+      <ul class="tf-footer__list" role="list">
+        {%- for block in section.blocks -%}
+          {%- if block.type == 'link' -%}
+            <li {{ block.shopify_attributes }}><a href="{{ block.settings.url | default: routes.root_url }}">{{ block.settings.label | escape }}</a></li>
+          {%- endif -%}
+        {%- endfor -%}
+      </ul>
+    </div>
+
+    <div class="tf-footer__col">
+      <ul class="tf-footer__list tf-footer__contact" role="list">
+        <li>
+          <a href="tel:{{ tf_tel }}">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+            {{ tf_disp }}
+          </a>
+        </li>
+        {%- if settings.tf_email != blank -%}
+          <li>
+            <a href="mailto:{{ settings.tf_email }}">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              {{ settings.tf_email | escape }}
+            </a>
+          </li>
+        {%- endif -%}
+        {%- if section.settings.instagram_handle != blank -%}
+          <li>
+            <a href="https://www.instagram.com/{{ section.settings.instagram_handle | remove: '@' | escape }}" rel="noopener" target="_blank">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg>
+              {{ section.settings.instagram_handle | escape }}
+            </a>
+          </li>
+        {%- endif -%}
+        {%- if section.settings.facebook_url != blank -%}
+          <li>
+            <a href="{{ section.settings.facebook_url }}" rel="noopener" target="_blank">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg>
+              {{ section.settings.facebook_label | escape }}
+            </a>
+          </li>
+        {%- endif -%}
+      </ul>
+    </div>
+
+    <ul class="tf-footer__legal" role="list">
+      {%- if shop.privacy_policy != blank -%}<li><a href="{{ shop.privacy_policy.url }}">Privacy Policy</a></li>{%- endif -%}
+      {%- if shop.terms_of_service != blank -%}<li><a href="{{ shop.terms_of_service.url }}">Order Terms</a></li>{%- endif -%}
+      {%- if settings.tf_staff_signin_url != blank -%}<li><a href="{{ settings.tf_staff_signin_url }}">Staff Sign-In</a></li>{%- endif -%}
+    </ul>
+  </div>
+</footer>
+
+{% schema %}
+{
+  "name": "True Fit footer",
+  "class": "tf-footer-section",
+  "max_blocks": 8,
+  "settings": [
+    { "type": "textarea", "id": "blurb", "label": "Short intro", "default": "Click vinyl and SPC flooring, supplied and professionally fitted. Got your own floor? We can fit that too. Ask a question or book a free home visit." },
+    { "type": "text", "id": "links_heading", "label": "Links heading", "default": "Flooring" },
+    { "type": "text", "id": "instagram_handle", "label": "Instagram name", "default": "truefitflooring1969" },
+    { "type": "url", "id": "facebook_url", "label": "Facebook page link" },
+    { "type": "text", "id": "facebook_label", "label": "Facebook name", "default": "True Fit Flooring" }
+  ],
+  "blocks": [
+    {
+      "type": "link",
+      "name": "Link",
+      "settings": [
+        { "type": "text", "id": "label", "label": "Label", "default": "Shop All Flooring" },
+        { "type": "url", "id": "url", "label": "Link" }
+      ]
+    }
+  ],
+  "default": {
+    "blocks": [{ "type": "link" }]
+  }
+}
+{% endschema %}

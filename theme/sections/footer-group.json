@@ -3,46 +3,57 @@
   "type": "footer",
   "sections": {
     "footer": {
-      "type": "footer",
+      "type": "tf-footer",
       "blocks": {
-        "about": {
-          "type": "text",
+        "shop": {
+          "type": "link",
           "settings": {
-            "heading": "True Fit Flooring",
-            "subtext": "<p>Free visits, measured and quoted on the day. Call us or send a quick enquiry and we will call you back.</p>"
+            "label": "Shop All Flooring",
+            "url": "/collections/range"
           }
         },
-        "contact": {
-          "type": "tf_contact",
+        "vinyl": {
+          "type": "link",
           "settings": {
-            "heading": "Get in touch"
+            "label": "Vinyl Flooring",
+            "url": "/collections/range"
           }
         },
-        "legal": {
-          "type": "tf_legal",
+        "supply": {
+          "type": "link",
           "settings": {
-            "heading": "Information"
+            "label": "Supply & Fit",
+            "url": "/pages/supply-fit"
+          }
+        },
+        "guides": {
+          "type": "link",
+          "settings": {
+            "label": "Guides & FAQs",
+            "url": "/pages/guides"
+          }
+        },
+        "ask": {
+          "type": "link",
+          "settings": {
+            "label": "Ask a Question",
+            "url": "/pages/contact"
           }
         }
       },
       "block_order": [
-        "about",
-        "contact",
-        "legal"
+        "shop",
+        "vinyl",
+        "supply",
+        "guides",
+        "ask"
       ],
       "settings": {
-        "color_scheme": "scheme-3",
-        "newsletter_enable": false,
-        "newsletter_heading": "Subscribe to our emails",
-        "enable_follow_on_shop": false,
-        "show_social": true,
-        "enable_country_selector": false,
-        "enable_language_selector": false,
-        "payment_enable": false,
-        "show_policy": false,
-        "margin_top": 0,
-        "padding_top": 48,
-        "padding_bottom": 40
+        "blurb": "Click vinyl and SPC flooring, supplied and professionally fitted. Got your own floor? We can fit that too. Ask a question or book a free home visit.",
+        "links_heading": "Flooring",
+        "instagram_handle": "truefitflooring1969",
+        "facebook_url": "https://www.facebook.com/truefitflooring",
+        "facebook_label": "True Fit Flooring"
       }
     }
   },

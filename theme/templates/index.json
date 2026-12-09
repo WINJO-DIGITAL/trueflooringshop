@@ -91,7 +91,7 @@
         "u3"
       ],
       "settings": {
-        "color_scheme": "scheme-3"
+        "color_scheme": "scheme-4"
       }
     },
     "gallery": {
@@ -218,7 +218,7 @@
         "conservatory-detail"
       ],
       "settings": {
-        "heading": "Floors We’ve Fitted",
+        "heading": "Floors We\u2019ve Fitted",
         "anchor": "recent-fits",
         "color_scheme": "scheme-1"
       }
@@ -367,7 +367,7 @@
           "type": "faq",
           "settings": {
             "question": "How Much Flooring Do I Need?",
-            "answer": "<p>Measure the length and width of each room in metres at the widest points, multiply them to get square metres (m²), and add the rooms together. Then add extra for cuts and waste: around 10% for most straight-laid rooms, and 15% or more for herringbone, chevron or rooms with lots of corners.</p><p>Flooring is sold in whole packs, so divide the total by the coverage of one pack and round up. The calculator on each product page does this for you. For a supply-and-fit job we measure on site and confirm the figure in your quote.</p>"
+            "answer": "<p>Measure the length and width of each room in metres at the widest points, multiply them to get square metres (m\u00b2), and add the rooms together. Then add extra for cuts and waste: around 10% for most straight-laid rooms, and 15% or more for herringbone, chevron or rooms with lots of corners.</p><p>Flooring is sold in whole packs, so divide the total by the coverage of one pack and round up. The calculator on each product page does this for you. For a supply-and-fit job we measure on site and confirm the figure in your quote.</p>"
           }
         },
         "f-areas-covered": {

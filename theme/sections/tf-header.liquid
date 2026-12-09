@@ -1,0 +1,75 @@
+{%- liquid
+  assign tf_tel = settings.tf_phone_tel | default: '07396984948'
+  assign tf_disp = settings.tf_phone_display | default: '07396 984948'
+  assign tf_menu = section.settings.menu
+  assign tf_book = routes.root_url | append: 'pages/book'
+-%}
+<script src="{{ 'tf-header.js' | asset_url }}" defer></script>
+
+<header class="tf-header" data-tf-header>
+  <div class="tf-header__bar page-width">
+    <a class="tf-header__logo" href="{{ routes.root_url }}">
+      {%- if settings.logo != blank -%}
+        {{ settings.logo | image_url: width: 600 | image_tag: class: 'tf-header__logo-img', widths: '200, 300, 400', sizes: '160px', alt: settings.tf_business_name, loading: 'eager' }}
+      {%- else -%}
+        <img class="tf-header__logo-img" src="{{ 'tf-logo.jpg' | asset_url }}" alt="{{ settings.tf_business_name | default: shop.name | escape }}" width="160" height="66" decoding="async" fetchpriority="high">
+      {%- endif -%}
+    </a>
+
+    <nav class="tf-header__nav" aria-label="{{ 'sections.header.menu' | t }}">
+      <ul class="tf-header__list" role="list">
+        {%- if tf_menu != blank and tf_menu.links.size > 0 -%}
+          {%- for link in tf_menu.links -%}
+            <li><a href="{{ link.url }}"{% if link.current %} aria-current="page"{% endif %}>{{ link.title | escape }}</a></li>
+          {%- endfor -%}
+        {%- else -%}
+          <li><a href="{{ routes.collections_url }}">Shop</a></li>
+          <li><a href="{{ routes.root_url }}pages/supply-fit">Supply &amp; Fit</a></li>
+          <li><a href="{{ routes.root_url }}pages/guides">Guides</a></li>
+          <li><a href="{{ routes.root_url }}pages/contact">Contact</a></li>
+        {%- endif -%}
+      </ul>
+    </nav>
+
+    <div class="tf-header__actions">
+      <a class="tf-header__call" href="tel:{{ tf_tel }}">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+        <span class="tf-header__call-short">Call</span>
+        <span class="tf-header__call-full">{{ tf_disp }}</span>
+      </a>
+      <button type="button" class="tf-header__burger" aria-expanded="false" aria-controls="TfMenu-{{ section.id }}" aria-label="Menu" data-tf-menu-toggle>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="tf-header__drawer" id="TfMenu-{{ section.id }}" data-tf-menu hidden>
+    <div class="page-width">
+      <ul class="tf-header__drawer-list" role="list">
+        {%- if tf_menu != blank and tf_menu.links.size > 0 -%}
+          {%- for link in tf_menu.links -%}
+            <li><a href="{{ link.url }}">{{ link.title | escape }}</a></li>
+          {%- endfor -%}
+        {%- else -%}
+          <li><a href="{{ routes.collections_url }}">Shop</a></li>
+          <li><a href="{{ routes.root_url }}pages/supply-fit">Supply &amp; Fit</a></li>
+          <li><a href="{{ routes.root_url }}pages/guides">Guides</a></li>
+          <li><a href="{{ routes.root_url }}pages/contact">Contact</a></li>
+        {%- endif -%}
+      </ul>
+      <a class="tf-header__drawer-book" href="{{ tf_book }}">{{ section.settings.button_label | escape }}</a>
+      <a class="tf-header__drawer-call" href="tel:{{ tf_tel }}">Call {{ tf_disp }}</a>
+    </div>
+  </div>
+</header>
+
+{% schema %}
+{
+  "name": "True Fit header",
+  "class": "tf-header-section",
+  "settings": [
+    { "type": "link_list", "id": "menu", "label": "Menu", "default": "main-menu" },
+    { "type": "text", "id": "button_label", "label": "Menu booking button", "default": "Book a Free Home Visit" }
+  ]
+}
+{% endschema %}

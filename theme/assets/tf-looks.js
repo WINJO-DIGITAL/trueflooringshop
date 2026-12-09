@@ -12,7 +12,8 @@
     document.querySelectorAll('[data-tf-pick]').forEach(function (b) {
       var on = list.indexOf(b.dataset.tfPick) > -1;
       b.setAttribute('aria-pressed', on ? 'true' : 'false');
-      b.textContent = on ? 'Remove' : 'Add to my looks';
+      if (b.hasAttribute('data-tf-icon')) b.setAttribute('aria-label', (on ? 'Remove ' : 'Add ') + b.dataset.tfPick + (on ? ' from my looks' : ' to my looks'));
+      else b.textContent = on ? 'Remove' : 'Add to my looks';
       b.disabled = !on && list.length >= MAX;
     });
     document.querySelectorAll('[data-tf-tray]').forEach(function (t) {
